@@ -26,7 +26,7 @@ export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
       "@type": "ListItem",
       position: i + 1,
       name: item.name,
-      item: `${SITE_CONTACT.siteUrl}${item.path}`,
+      item: absoluteCanonical(item.path),
     })),
   };
 }
@@ -130,6 +130,106 @@ export function serviceOfferCatalogJsonLd(opts: {
         },
       })),
     },
+  };
+}
+
+/** Cities named in Pakistan service-area markup, plus international coverage. */
+export function pakistanAndInternationalAreaServed() {
+  return [
+    { "@type": "Country", name: "Pakistan" },
+    ...["Islamabad", "Lahore", "Karachi"].map((name) => ({
+      "@type": "City",
+      name,
+      containedInPlace: { "@type": "Country", name: "Pakistan" },
+    })),
+    { "@type": "Place", name: "International" },
+  ];
+}
+
+function withoutContext<T extends { "@context": string }>(node: T): Omit<T, "@context"> {
+  const { "@context": context, ...rest } = node;
+  void context;
+  return rest;
+}
+
+/**
+ * One JSON-LD graph: breadcrumbs, FAQ, the Service, and the studio as a
+ * ProfessionalService / LocalBusiness (both are Organization subtypes).
+ */
+export function serviceLandingJsonLd(opts: {
+  serviceName: string;
+  description: string;
+  path: string;
+  email: string;
+  serviceType: string;
+  knowsAbout: string[];
+  services: { name: string; description: string }[];
+  breadcrumbs: { name: string; path: string }[];
+  faqs: FaqItem[];
+}) {
+  const url = absoluteCanonical(opts.path);
+  const orgId = `${url}#organization`;
+  const areaServed = pakistanAndInternationalAreaServed();
+  const logo = `${SITE_CONTACT.siteUrl}/images/logo-trimmed.png`;
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      withoutContext(breadcrumbJsonLd(opts.breadcrumbs)),
+      {
+        "@type": ["ProfessionalService", "LocalBusiness"],
+        "@id": orgId,
+        name: SITE_SEO.name,
+        legalName: SITE_SEO.legalName,
+        description: opts.description,
+        url,
+        image: logo,
+        logo,
+        email: opts.email,
+        founder: {
+          "@type": "Person",
+          name: "Muhammad Afzal",
+          alternateName: "Tony",
+          jobTitle: "Rust & Python Automation Engineer",
+          url: "https://github.com/mafzalkalwardev",
+        },
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Islamabad",
+          addressCountry: "PK",
+        },
+        areaServed,
+        knowsAbout: opts.knowsAbout,
+        parentOrganization: {
+          "@type": "Organization",
+          name: SITE_SEO.name,
+          url: SITE_CONTACT.siteUrl,
+        },
+      },
+      {
+        "@type": "Service",
+        "@id": `${url}#service`,
+        name: opts.serviceName,
+        serviceType: opts.serviceType,
+        description: opts.description,
+        url,
+        areaServed,
+        provider: { "@id": orgId },
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: opts.serviceName,
+          itemListElement: opts.services.map((service) => ({
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: service.name,
+              description: service.description,
+            },
+          })),
+        },
+      },
+      withoutContext(faqPageJsonLd(opts.faqs)),
+    ],
   };
 }
 

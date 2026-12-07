@@ -33,7 +33,20 @@
 ## Pricing snapshot
 - DOM Starter $29/mo · Multi-Slot $79/mo · AI Agent Solo $99/mo · Enterprise AI Multi-Slot $199/mo
 
+## Pakistan telecom and business calling
+- https://www.induswebagency.com/pakistan-telecom-solutions
+INDUS Web Agency, founded by Muhammad Afzal in Islamabad, builds auto dialers, call center software, PTCL dialers, GSM gateways for Jazz, Zong, Ufone, and Telenor, business phone systems, and SMS gateways for companies operating in Pakistan and for foreign teams calling Pakistani customers. Setups follow Pakistan Telecommunication Authority (PTA) rules and use the client’s own registered business numbers for ordinary inbound and outbound business calls. The studio does not build grey traffic routes, call termination, or bulk unsolicited calling.
+Proof, GitHub only, no live sites or phone numbers: https://github.com/mafzalkalwardev/agent-line (Agent Line, multi-agent portal with Asterisk, a browser phone, and a 10-SIM GSM gateway), https://github.com/mafzalkalwardev/ptcl-dialer, https://github.com/mafzalkalwardev/sim-desk, https://github.com/mafzalkalwardev/rabtelo (Rabtelo, a private calling desk and customer workspace for Pakistani ecommerce teams; no public demo).
+Inquiries for this page: info@mail.induswebagency.com
+
+## Custom Rust and Python automation
+- https://www.induswebagency.com/python-rust-automation
+Muhammad Afzal (Tony) is a Rust and Python automation engineer and the founder of INDUS Web Agency in Islamabad. The page covers custom Python automation, Rust development, web scraping and data pipelines, workflow and CRM automation, email verification (MailForge), API integrations, bots, back-office automation, and AI agent workflows. Project links are GitHub repositories only. Cyberunity is the repository only, never a live site.
+Proof: https://github.com/mafzalkalwardev/mailforge, https://github.com/mafzalkalwardev/rustforge-ai, https://github.com/mafzalkalwardev/omni-harness, https://github.com/mafzalkalwardev/langgraph-agentic-workflow-demo, https://github.com/mafzalkalwardev/fmcsa-safer-scraper, https://github.com/mafzalkalwardev/laneora-rust, https://github.com/mafzalkalwardev/cyberunity
+Inquiries for this page: info@mail.induswebagency.com
+
 ## Contact
 - Islamabad, Pakistan · Remote worldwide
+- Service pages above: info@mail.induswebagency.com
 - induswebagency@gmail.com
 - WhatsApp +923079670503

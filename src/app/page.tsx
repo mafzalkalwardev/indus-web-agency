@@ -9,6 +9,7 @@ import { LIVE_PRODUCTS } from "@/lib/products";
 import { Button } from "@/components/ui/button";
 import { href } from "@/lib/paths";
 import { ServiceCardsGrid, PortfolioPreviewGrid } from "@/components/agency/HomeMotionBlocks";
+import { FeaturedServiceBand } from "@/components/services/ServiceLanding";
 import type { Metadata } from "next";
 import { selfReferencingMeta } from "@/lib/seo-meta";
 
@@ -69,6 +70,10 @@ export default function HomePage() {
         </FadeIn>
 
         <ServiceCardsGrid />
+      </section>
+
+      <section className="border-t border-line bg-paper-sunk/40">
+        <FeaturedServiceBand />
       </section>
 
       {/* Selected work — dark section */}

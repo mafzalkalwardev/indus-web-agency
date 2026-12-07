@@ -31,6 +31,16 @@ const links = [
     body: "AI agent custom auto dialers with CRMs and fully custom CRM projects.",
   },
   {
+    href: "/pakistan-telecom-solutions",
+    title: "Pakistan telecom and business calling",
+    body: "Auto dialers, PTCL and GSM lines, business phone systems, and SMS for teams operating in Pakistan.",
+  },
+  {
+    href: "/python-rust-automation",
+    title: "Custom Rust and Python automation",
+    body: "Web scraping, workflow automation, email verification, and AI agent workflows from the Islamabad studio.",
+  },
+  {
     href: "/start-project",
     title: "Start a project",
     body: "Quote for websites, apps, dialers, or bespoke CRMs.",
