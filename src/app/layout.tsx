@@ -69,15 +69,12 @@ const organizationJsonLd = {
   legalName: SITE_SEO.legalName,
   url: SITE_CONTACT.siteUrl,
   logo: `${SITE_CONTACT.siteUrl}/images/logo-trimmed.png`,
-  email: SITE_CONTACT.email,
-  telephone: SITE_CONTACT.whatsapp,
-  sameAs: [SITE_CONTACT.whatsappUrl],
+  email: "info@mail.induswebagency.com",
   contactPoint: [
     {
       "@type": "ContactPoint",
       contactType: "customer support",
-      email: SITE_CONTACT.email,
-      telephone: SITE_CONTACT.whatsapp,
+      email: "info@mail.induswebagency.com",
       availableLanguage: ["en"],
     },
   ],
