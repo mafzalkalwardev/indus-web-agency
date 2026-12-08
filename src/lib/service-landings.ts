@@ -193,7 +193,7 @@ export const PAKISTAN_TELECOM_PAGE: ServiceLanding = {
       heading: "Rabtelo",
       paragraphs: [
         "Rabtelo is a calling desk and customer workspace for Pakistani e-commerce teams. Staff work from assigned GSM lines, with customer and order records, call history, and follow-up notes in one Next.js portal. Asterisk handles call setup. The name is a working title from rabta, the word for connection, and telephone.",
-        "The repository is private, so this link opens only for people who already have access. There is no public Rabtelo demo URL. The description is taken from that repository.",
+        "The repository is public at https://github.com/mafzalkalwardev/rabtelo. There is no public Rabtelo demo URL. The description is taken from that repository.",
       ],
       repoUrl: "https://github.com/mafzalkalwardev/rabtelo",
       repoName: "mafzalkalwardev/rabtelo",
@@ -247,7 +247,7 @@ export const PAKISTAN_TELECOM_PAGE: ServiceLanding = {
     },
     {
       q: "What is Rabtelo?",
-      a: "Rabtelo is a calling desk and customer workspace for Pakistani e-commerce teams, with GSM lines, order records, call history, and follow-up notes in a Next.js portal connected to Asterisk. The GitHub repository is private, and there is no public demo link.",
+      a: "Rabtelo is a calling desk and customer workspace for Pakistani e-commerce teams, with GSM lines, order records, call history, and follow-up notes in a Next.js portal connected to Asterisk. The GitHub repository is public at https://github.com/mafzalkalwardev/rabtelo, and there is no public demo link.",
     },
     {
       q: "Do these setups follow PTA rules?",

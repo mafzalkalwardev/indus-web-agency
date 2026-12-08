@@ -36,7 +36,7 @@
 ## Pakistan telecom and business calling
 - https://www.induswebagency.com/pakistan-telecom-solutions
 INDUS Web Agency, founded by Muhammad Afzal in Islamabad, builds auto dialers, call center software, PTCL dialers, GSM gateways for Jazz, Zong, Ufone, and Telenor, business phone systems, and SMS gateways for companies operating in Pakistan and for foreign teams calling Pakistani customers. Setups follow Pakistan Telecommunication Authority (PTA) rules and use the client’s own registered business numbers for ordinary inbound and outbound business calls. The studio does not build grey traffic routes, call termination, or bulk unsolicited calling.
-Proof, GitHub only, no live sites or phone numbers: https://github.com/mafzalkalwardev/agent-line (Agent Line, multi-agent portal with Asterisk, a browser phone, and a 10-SIM GSM gateway), https://github.com/mafzalkalwardev/ptcl-dialer, https://github.com/mafzalkalwardev/sim-desk, https://github.com/mafzalkalwardev/rabtelo (Rabtelo, a private calling desk and customer workspace for Pakistani ecommerce teams; no public demo).
+Proof, GitHub only, no live sites or phone numbers: https://github.com/mafzalkalwardev/agent-line (Agent Line, multi-agent portal with Asterisk, a browser phone, and a 10-SIM GSM gateway), https://github.com/mafzalkalwardev/ptcl-dialer, https://github.com/mafzalkalwardev/sim-desk, https://github.com/mafzalkalwardev/rabtelo (Rabtelo, a public calling desk and customer workspace for Pakistani ecommerce teams; no public demo).
 Inquiries for this page: info@mail.induswebagency.com
 
 ## Custom Rust and Python automation
