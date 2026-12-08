@@ -1,7 +1,7 @@
 import { ProjectInquiryForm } from "@/components/agency/ProjectInquiryForm";
 import { FadeIn } from "@/components/agency/FadeIn";
 import { SITE_CONTACT } from "@/lib/site-config";
-import { Mail, MessageCircle } from "lucide-react";
+import { Mail } from "lucide-react";
 import { selfReferencingMeta } from "@/lib/seo-meta";
 
 export const metadata = {
@@ -50,12 +50,6 @@ export default function StartProjectPage() {
                 <Mail className="h-4 w-4 text-accent" />
                 <a href={`mailto:${SITE_CONTACT.email}`} className="text-ink hover:text-accent-strong">
                   {SITE_CONTACT.email}
-                </a>
-              </li>
-              <li className="flex items-center gap-2.5">
-                <MessageCircle className="h-4 w-4 text-accent" />
-                <a href={SITE_CONTACT.whatsappUrl} target="_blank" rel="noopener noreferrer" className="text-ink hover:text-accent-strong">
-                  WhatsApp {SITE_CONTACT.whatsapp}
                 </a>
               </li>
             </ul>

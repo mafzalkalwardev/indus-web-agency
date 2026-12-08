@@ -21,7 +21,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: "What is your refund policy?",
-    a: "Subscriptions are digital goods delivered immediately after approval. Refunds are considered within 7 days of purchase if the software was not successfully installed. Contact induswebagency@gmail.com with your account email and subscription ID.",
+    a: "Subscriptions are digital goods delivered immediately after approval. Refunds are considered within 7 days of purchase if the software was not successfully installed. Contact info@mail.induswebagency.com with your account email and subscription ID.",
   },
   {
     q: "Which auto dialer plan should I choose?",
@@ -29,6 +29,6 @@ export const FAQ_ITEMS = [
   },
   {
     q: "How do I contact support?",
-    a: "Email induswebagency@gmail.com or use WhatsApp at +92 307 967 0503. You can also use the INDUS Guide chat on the website for instant guided answers.",
+    a: "Email info@mail.induswebagency.com. You can also use the INDUS Guide chat on the website for instant guided answers.",
   },
 ] as const;

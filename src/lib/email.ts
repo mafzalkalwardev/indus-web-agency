@@ -286,7 +286,6 @@ export async function sendClientContactConfirmation(details: {
     <div style="font-family:sans-serif;max-width:560px">
       <h2 style="color:#0c2340">Thanks, ${details.name}!</h2>
       <p>We received your <strong>${details.topic}</strong> message. Our team typically responds within 24 hours on business days.</p>
-      <p>For urgent product support, you can also reach us on <a href="${SITE_CONTACT.whatsappUrl}">WhatsApp</a>.</p>
       <p style="color:#64748b;font-size:12px">INDUS Web Agency · ${SITE_CONTACT.email}</p>
     </div>
   `;

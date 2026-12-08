@@ -5,10 +5,8 @@ import { ALL_TELECOM_KEYWORDS, PRIMARY_FOCUS_KEYWORDS } from "@/lib/telecom-keyw
 export const CANONICAL_SITE_URL = "https://www.induswebagency.com";
 
 export const SITE_CONTACT = {
-  email: "induswebagency@gmail.com",
-  whatsapp: "+923079670503",
-  whatsappUrl: "https://wa.me/923079670503",
-  adminNotificationEmail: process.env.ADMIN_NOTIFICATION_EMAIL || "induswebagency@gmail.com",
+  email: "info@mail.induswebagency.com",
+  adminNotificationEmail: process.env.ADMIN_NOTIFICATION_EMAIL || "info@mail.induswebagency.com",
   siteUrl: CANONICAL_SITE_URL,
 } as const;
 

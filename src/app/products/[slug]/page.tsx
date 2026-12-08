@@ -6,7 +6,6 @@ import { getProduct, PRODUCTS, CATEGORY_LABELS } from "@/lib/products";
 import { getSetupGuide } from "@/lib/setup-guides";
 import { SubscribeButton } from "@/components/products/SubscribeButton";
 import { SetupGuidePanel } from "@/components/products/SetupGuidePanel";
-import { ProductWhatsAppCta } from "@/components/products/ProductWhatsAppCta";
 import { PageHero } from "@/components/agency/PageHero";
 import { SITE_CONTACT, SITE_SEO } from "@/lib/site-config";
 import { href } from "@/lib/paths";
@@ -97,7 +96,6 @@ export default async function ProductDetailPage({
 
   return (
     <div className="bg-paper">
-      <ProductWhatsAppCta productName={product.name} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}

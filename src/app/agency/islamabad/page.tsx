@@ -32,7 +32,6 @@ export default function IslamabadAgencyPage() {
       description: ISLAMABAD_AGENCY.description,
       url: `${SITE_CONTACT.siteUrl}/agency/islamabad`,
       email: SITE_CONTACT.email,
-      telephone: SITE_CONTACT.whatsapp,
       areaServed: [
         { "@type": "City", name: "Islamabad" },
         { "@type": "Country", name: "Pakistan" },
@@ -173,7 +172,6 @@ export default function IslamabadAgencyPage() {
         <div className="mt-10 rounded-2xl border border-cyan-200 bg-cyan-50/60 p-6">
           <p className="font-semibold text-[#0c2340]">Based in Islamabad · Serving the world</p>
           <p className="mt-2 text-sm text-muted">
-            WhatsApp {SITE_CONTACT.whatsapp} ·{" "}
             <a href={`mailto:${SITE_CONTACT.email}`} className="text-cyan-600 hover:underline">
               {SITE_CONTACT.email}
             </a>

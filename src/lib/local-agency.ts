@@ -54,7 +54,7 @@ export const ISLAMABAD_AGENCY = {
   ],
   whyLocal: [
     "Islamabad-based founders who ship on international product standards",
-    "WhatsApp-first support (+92) plus email for global clients",
+    "Email support for local and global clients",
     "Dual model: hire the studio or license ready software from $29/mo",
     "Deep telecom/outbound niche—not only brochure websites",
     "Portfolio of dialers, Mailforge, scrapers, and marketplace platforms",
