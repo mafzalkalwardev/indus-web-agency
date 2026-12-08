@@ -80,8 +80,7 @@ export default function PakistanAgencyPage() {
           Contact:{" "}
           <a href={`mailto:${SITE_CONTACT.email}`} className="text-cyan-600 hover:underline">
             {SITE_CONTACT.email}
-          </a>{" "}
-          · WhatsApp {SITE_CONTACT.whatsapp}
+          </a>
         </p>
       </article>
     </div>

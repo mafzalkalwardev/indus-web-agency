@@ -5,7 +5,7 @@ import { selfReferencingMeta } from "@/lib/seo-meta";
 import { SITE_CONTACT } from "@/lib/site-config";
 import { href } from "@/lib/paths";
 import Link from "next/link";
-import { Mail, MessageCircle, MapPin, Clock } from "lucide-react";
+import { Mail, MapPin, Clock } from "lucide-react";
 
 export const metadata = {
   title: "Contact Us",
@@ -39,15 +39,6 @@ export default function ContactPage() {
                     <p className="font-medium text-ink">Email</p>
                     <a href={`mailto:${SITE_CONTACT.email}`} className="text-muted hover:text-cyan-600">
                       {SITE_CONTACT.email}
-                    </a>
-                  </div>
-                </li>
-                <li className="flex items-start gap-3">
-                  <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-cyan-600" />
-                  <div>
-                    <p className="font-medium text-ink">WhatsApp</p>
-                    <a href={SITE_CONTACT.whatsappUrl} target="_blank" rel="noopener noreferrer" className="text-muted hover:text-cyan-600">
-                      {SITE_CONTACT.whatsapp}
                     </a>
                   </div>
                 </li>

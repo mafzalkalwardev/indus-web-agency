@@ -68,7 +68,7 @@ export function GuideChat({ open, onClose }: { open: boolean; onClose: () => voi
     } catch {
       setMessages((m) => [
         ...m,
-        { role: "assistant", content: "Network error. Email us at induswebagency@gmail.com or use /contact." },
+        { role: "assistant", content: "Network error. Email us at info@mail.induswebagency.com or use /contact." },
       ]);
     } finally {
       setLoading(false);

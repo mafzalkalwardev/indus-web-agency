@@ -85,7 +85,7 @@ export default function DialerComparisonPrintPage() {
             <Link href={href("/tools/dialer-calculator")} className="text-cyan-600 underline print:text-[#0c2340]">
               dialer calculator
             </Link>{" "}
-            or contact {SITE_CONTACT.email} · WhatsApp {SITE_CONTACT.whatsapp}
+            or contact {SITE_CONTACT.email}
           </p>
           <p className="mt-2 text-xs text-slate-500">© {new Date().getFullYear()} INDUS Web Agency. All rights reserved.</p>
         </div>

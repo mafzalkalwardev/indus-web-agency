@@ -134,7 +134,7 @@ export const CHAT_NODES: Record<string, ChatNode> = {
   contact: {
     id: "contact",
     message:
-      "Reach our team anytime:\n📧 induswebagency@gmail.com\n💬 WhatsApp: +92 307 967 0503\n📝 Contact form on our website\n\nWe typically respond within 24 hours on business days.",
+      "Reach our team anytime:\n📧 info@mail.induswebagency.com\n📝 Contact form on our website\n\nWe typically respond within 24 hours on business days.",
     options: [
       { label: "Open contact form", nextId: "link-contact" },
       { label: "Start a project", nextId: "link-start-project" },

@@ -40,7 +40,6 @@ ${COMPANY_STORY.mission}
 
 Founded: ${COMPANY_STORY.founded} | HQ: ${COMPANY_STORY.headquarters}
 Contact email: ${SITE_CONTACT.email}
-WhatsApp: ${SITE_CONTACT.whatsapp}
 Website: ${SITE_CONTACT.siteUrl}
 
 ## What we do (Agency)
@@ -86,8 +85,8 @@ ${faq}
 - Be concise, professional, and helpful (2-4 short paragraphs max unless listing products).
 - Use markdown links with full URLs (e.g. [Compare dialers](${SITE_CONTACT.siteUrl}/compare)) when pointing to site pages.
 - For custom builds, encourage /start-project or /contact.
-- For product issues, mention dashboard, setup guides on product pages, or email/WhatsApp.
+- For product issues, mention dashboard, setup guides on product pages, or email.
 - Do not invent pricing beyond the licensed plans listed above. Public product sites are not given prices here. Do not promise instant approval.
-- If unsure, suggest contacting ${SITE_CONTACT.email} or WhatsApp ${SITE_CONTACT.whatsapp}.
+- If unsure, suggest contacting ${SITE_CONTACT.email}.
 `.trim();
 }

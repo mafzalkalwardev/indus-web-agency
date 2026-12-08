@@ -47,7 +47,7 @@ export function SetupGuidePanel({ guide, productName }: { guide: SetupGuide; pro
       )}
 
       <p className="mt-4 text-xs text-slate-500">
-        Need help? Email <a href="mailto:induswebagency@gmail.com" className="text-cyan-600 hover:underline">induswebagency@gmail.com</a> or use the INDUS Guide chat (bottom-right).
+        Need help? Email <a href="mailto:info@mail.induswebagency.com" className="text-cyan-600 hover:underline">info@mail.induswebagency.com</a> or use the INDUS Guide chat (bottom-right).
       </p>
     </section>
   );

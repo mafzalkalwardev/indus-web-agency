@@ -29,7 +29,7 @@ function fallbackReply(message: string): string {
     return "INDUS Web Agency is founded by Muhammad Afzal Kalwar — Full-Stack Developer & Python Automation Engineer based in Islamabad, Pakistan. Learn more at /about or his portfolio at mafzalkalwardev.github.io.";
   }
   if (q.includes("contact") || q.includes("whatsapp") || q.includes("email us") || q.includes("support")) {
-    return "Reach us at induswebagency@gmail.com, WhatsApp +92 307 967 0503, or the contact form at /contact.";
+    return "Reach us at info@mail.induswebagency.com or the contact form at /contact.";
   }
 
   return "I'm the INDUS Assistant. I can help with custom projects, our software products, subscriptions, and support. Try asking about dialers, email tools, pricing, or how to start a project — or visit /contact to talk to the team.";
