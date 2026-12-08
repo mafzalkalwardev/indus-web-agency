@@ -5,6 +5,7 @@ import { FadeIn } from "@/components/agency/FadeIn";
 import { Button } from "@/components/ui/button";
 import { href } from "@/lib/paths";
 import { ServicesPageContent } from "@/components/agency/ServicesPageContent";
+import { FeaturedServiceBand } from "@/components/services/ServiceLanding";
 import { FaqSection } from "@/components/seo/FaqSection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { AGENCY_SERVICES, SERVICE_FAQS } from "@/lib/agency-services";
@@ -84,6 +85,7 @@ export default function ServicesPage() {
           </FadeIn>
         </div>
       </section>
+      <FeaturedServiceBand />
       <ServicesPageContent />
       <section className="mx-auto max-w-7xl px-5 pb-20 sm:px-8">
         <FaqSection faqs={[...SERVICE_FAQS]} />

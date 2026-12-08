@@ -81,6 +81,12 @@ export default function TelecomPillarPage() {
               title="Dialer calculator"
               body="Answer two questions; get a recommended plan."
             />
+            <HubCard
+              href="/pakistan-telecom-solutions"
+              icon={<MapPin className="h-5 w-5 text-cyan-600" />}
+              title="Pakistan business calling"
+              body="Auto dialers, PTCL, GSM gateways, and SMS on the company’s own lines."
+            />
           </div>
         </div>
       </section>

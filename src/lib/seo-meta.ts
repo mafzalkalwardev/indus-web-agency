@@ -61,9 +61,12 @@ export function pageSocialMeta(opts: {
   description: string;
   path: string;
   keywords?: string[];
+  /** Alt text for the generated Open Graph and Twitter image. */
+  imageAlt?: string;
 }): Pick<Metadata, "openGraph" | "twitter" | "keywords" | "alternates"> {
   const path = canonicalPath(opts.path);
   const ogUrl = `${SITE_CONTACT.siteUrl}/api/og?title=${encodeURIComponent(opts.title)}&subtitle=${encodeURIComponent(opts.description.slice(0, 120))}`;
+  const imageAlt = opts.imageAlt ?? opts.title;
   return {
     keywords: opts.keywords,
     alternates: { canonical: path },
@@ -73,13 +76,13 @@ export function pageSocialMeta(opts: {
       siteName: SITE_SEO.name,
       title: opts.title,
       description: opts.description,
-      images: [{ url: ogUrl, width: 1200, height: 630, alt: opts.title }],
+      images: [{ url: ogUrl, width: 1200, height: 630, alt: imageAlt }],
     },
     twitter: {
       card: "summary_large_image",
       title: opts.title,
       description: opts.description,
-      images: [ogUrl],
+      images: [{ url: ogUrl, alt: imageAlt }],
     },
   };
 }

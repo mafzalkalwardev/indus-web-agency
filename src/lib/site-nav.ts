@@ -2,6 +2,8 @@
 
 export const STUDIO_NAV = [
   { href: "/services", label: "Services", hint: "Custom dev & design" },
+  { href: "/pakistan-telecom-solutions", label: "Pakistan telecom", hint: "Business calling in Pakistan" },
+  { href: "/python-rust-automation", label: "Rust & Python", hint: "Custom automation" },
   { href: "/work", label: "Work", hint: "Portfolio & case studies" },
   { href: "/start-project", label: "Start a project", hint: "Request a quote" },
 ] as const;
@@ -28,6 +30,8 @@ export const FOOTER_PRODUCT_LINKS = [
 
 export const FOOTER_STUDIO_LINKS = [
   { href: "/services", label: "Agency services" },
+  { href: "/pakistan-telecom-solutions", label: "Pakistan telecom solutions" },
+  { href: "/python-rust-automation", label: "Python and Rust automation" },
   { href: "/work", label: "Selected work" },
   { href: "/start-project", label: "Project inquiry" },
   { href: "/about", label: "About the studio" },
