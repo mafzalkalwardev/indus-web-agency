@@ -1,7 +1,10 @@
 import type { FaqItem } from "@/lib/schema";
 
-/** Inquiry address for these two service pages. Do not substitute the studio Gmail. */
+/** Inquiry address for the service landing pages. Do not substitute the studio Gmail. */
 export const SERVICE_INQUIRY_EMAIL = "info@mail.induswebagency.com";
+
+/** Display form of the studio WhatsApp number. The wa.me link lives in site config. */
+export const SERVICE_INQUIRY_WHATSAPP = "+92 307 9670503";
 
 export interface LandingSection {
   id: string;
@@ -36,6 +39,8 @@ export interface ServiceLanding {
   projects: LandingProject[];
   compliance?: { title: string; body: string };
   cross: { href: string; title: string; body: string };
+  /** Extra in-site links after the primary related card. */
+  also?: { href: string; title: string; body: string }[];
   faqs: FaqItem[];
 }
 
@@ -461,4 +466,174 @@ export const PYTHON_RUST_PAGE: ServiceLanding = {
   ],
 };
 
-export const SERVICE_LANDINGS = [PAKISTAN_TELECOM_PAGE, PYTHON_RUST_PAGE] as const;
+export const VOICE_AI_TTS_PAGE: ServiceLanding = {
+  path: "/voice-ai-tts",
+  title: "Voice AI and Custom TTS",
+  description:
+    "Self-hosted Kokoro and Piper text-to-speech, brand voice files, and AI agents for Google Voice, SIP, and CRM.",
+  imageAlt:
+    "Open Graph card for INDUS Web Agency voice AI and custom text-to-speech, covering self-hosted Kokoro and Piper voices and Google Voice agents.",
+  logoAlt: "INDUS Web Agency logo on the voice AI and custom text-to-speech page.",
+  eyebrow: "Islamabad · Voice and TTS",
+  h1: "Voice AI and custom text-to-speech",
+  hero:
+    "Local Kokoro and Piper voices, an AI agent on the connected call, and the audio path into Google Voice, SIP, or a CRM.",
+  summary:
+    "INDUS Web Agency, founded by Muhammad Afzal in Islamabad, builds voice agents and text-to-speech for teams that already place or answer business calls. The public reference builds are Routelix and the Google Voice dispatch agent. Routelix speaks with Kokoro or Piper on the machine that owns the call, so a local campaign does not add a per-minute TTS API bill. The dispatch agent is the outbound Google Voice console, with call-state detection, frame-based voice activity detection, and Edge TTS when a networked neural voice is acceptable. This page links those GitHub repositories. It does not add a client count, a latency guarantee, or a case study.",
+  cardTitle: "Voice AI and custom TTS",
+  cardBlurb:
+    "Self-hosted Kokoro and Piper speech, brand voice files, and AI agents on Google Voice, SIP, and a CRM.",
+  keywords: [
+    "self-hosted text to speech",
+    "custom TTS",
+    "Kokoro TTS",
+    "Piper TTS",
+    "AI voice agent",
+    "Google Voice AI dialer",
+    "voicemail detection",
+    "barge-in voice agent",
+    "on-prem voice AI",
+    "voice agent CRM",
+    "INDUS Web Agency",
+  ],
+  serviceType: "Voice AI and custom text-to-speech",
+  sections: [
+    {
+      id: "self-hosted-tts",
+      heading: "Self-hosted text-to-speech on your machine",
+      paragraphs: [
+        "Self-hosted text-to-speech loads a voice model from disk and plays audio on the computer that owns the call. Routelix does this with Kokoro, selected by a voice id (the console default is af_heart), and with Piper, which loads one ONNX file such as en_US-lessac-medium.onnx. Neither engine adds a per-minute third-party TTS bill. The shipped console is a Windows app. The same ONNX files can sit on a Windows PC, a Linux host, or a GPU you already run.",
+        "Edge TTS and Groq are optional network steps in the same family of code. Edge TTS calls Microsoft neural voices, including en-US-GuyNeural, and needs the internet. Groq is a separate API account for speech-to-text or the reply model. Windows SAPI through pyttsx3 is the local fallback when that fallback is turned on. Short repeated lines, including the opening line and fillers such as “Got it”, are synthesized before the dial and served from a cache.",
+      ],
+    },
+    {
+      id: "brand-voice",
+      heading: "Brand and founder voice variants",
+      paragraphs: [
+        "A brand voice here is a model file you keep, not a seat on a TTS vendor. Kokoro takes a voice id, a speed, and sentence and clause pauses. Piper takes one ONNX voice plus length and noise settings that change pace and variation. When the Google Voice dispatch agent uses Edge TTS, the voice named for Tony’s natural male read is en-US-GuyNeural, with ChristopherNeural as the backup male voice.",
+        "A calmer read is a slower pace and longer pauses. A more direct read is a faster pace and a shorter voice. That is a variant of a published voice model. This page does not describe a neural clone made from a recording of a founder or a customer.",
+      ],
+    },
+    {
+      id: "voice-agents",
+      heading: "Outbound and inbound voice agents",
+      paragraphs: [
+        "The outbound agent dials through Google Voice in Chrome and does not speak until the call is connected. AI Agent Solo is the one-line licensed product. Enterprise AI Multi-Slot dials up to five Google Voice slots and lets the agent speak on the call that was picked. Each simultaneous conversation needs its own playback and capture devices, because one TTS stream would otherwise go into every live call.",
+        "On a connected call the agent listens and answers. Routelix does not ship a separate inbound queue. Inbound to a number the business publishes is the phone system: a queue, an IVR, and a browser phone. That work is on the Pakistan telecom page, including Asterisk, SIP, a PTCL landline, and a GSM gateway on SIMs registered to the business. The same capture and TTS loop can sit on that answer path when the phone system is part of the build.",
+      ],
+    },
+    {
+      id: "dialer-crm",
+      heading: "Dialers, Google Voice, SIP, and CRM",
+      paragraphs: [
+        "The licensed AI dialers and Routelix use the operator’s own Google Voice account as the line. INDUS Web Agency does not resell phone minutes. A SIP or carrier path uses the phone system the business already has. Agent Line, linked from the Pakistan telecom page, is the public multi-agent portal: a browser phone, Asterisk, and a GSM gateway on the office network.",
+        "Each finished call can store the outcome, the transcript, and the recording on that machine. Routelix files the row into its carrier CRM. Copying the same row into a CRM the client already runs is a separate integration, scoped to the fields that CRM accepts. The custom dialer and CRM process page is where the license-versus-build choice is written down.",
+      ],
+    },
+    {
+      id: "realtime-pipeline",
+      heading: "Streaming audio, VAD, barge-in, and voicemail detection",
+      paragraphs: [
+        "Caller audio is captured in frames. Replies are split into sentences, synthesized, and played to a virtual audio cable so Google Voice hears the agent as its microphone. On the Windows console that cable is VB-CABLE: agent playback to CABLE Input, Chrome’s microphone on CABLE Output. That is the streaming path in the current build. It is not a separate WebRTC media server.",
+        "Voice activity detection in this build is two frame counts in the dialer config, vad_speech_frames and vad_silence_frames. Playback can be stopped immediately, which is how a new utterance from the caller cuts the agent line instead of waiting for the sentence to finish. The Routelix README lists Silero VAD as a later upgrade. This page is describing the frame counter that is in the build.",
+        "Answering-machine detection runs only after the call is connected. A beep or a mailbox phrase is treated as voicemail. A short live “hello” stays a person, including when a saved greeting fingerprint looks similar. The opening line does not play while the call is still ringing. min_ring_seconds has to pass before a connected, ended, or voicemail state is accepted.",
+      ],
+    },
+    {
+      id: "hosting-privacy",
+      heading: "Where the audio lives",
+      paragraphs: [
+        "When speech-to-text, the language model, and TTS are the local engines, Routelix keeps speech, answers, and transcripts on that computer. Recordings, logs, and the Chrome profile are runtime files on the same machine. They are not part of the public repository.",
+        "Edge TTS and Groq leave the machine for that step: text or audio goes to the provider on that account. A deployment note should say which of those switches are on. On-prem here means the PC or server you control. This page does not add a compliance certificate.",
+      ],
+    },
+  ],
+  projectsIntro:
+    "Proof is the repository. These cards do not link a live product site, a phone number, or a customer result.",
+  projects: [
+    {
+      id: "routelix",
+      heading: "Routelix",
+      paragraphs: [
+        "Routelix is the public self-hosted AI auto dialer and carrier CRM. Kokoro or Piper speaks, faster-whisper can transcribe, and a local GGUF model can answer, so a campaign can run without a per-minute voice API. The line is the operator’s Google Voice account. Call logs, transcripts, recordings, and the carrier CRM are written from the same run.",
+      ],
+      repoUrl: "https://github.com/mafzalkalwardev/Routelix",
+      repoName: "mafzalkalwardev/Routelix",
+    },
+    {
+      id: "google-voice-dispatch-agent",
+      heading: "Google Voice dispatch agent",
+      paragraphs: [
+        "The dispatch agent is the public outbound console for Google Voice in Chrome: call-state detection, frame voice activity detection, Groq speech-to-text and replies, and Edge TTS with an immediate stop. en-US-GuyNeural is the named natural male voice used for Tony when Edge TTS is on. That engine needs the network. The offline Kokoro and Piper path is the Routelix repository above.",
+      ],
+      repoUrl: "https://github.com/mafzalkalwardev/google-voice-dispatch-agent",
+      repoName: "mafzalkalwardev/google-voice-dispatch-agent",
+    },
+  ],
+  compliance: {
+    title: "Lawful calling, and what these systems are not",
+    body: "These systems place real phone calls. They are for calls the business has a lawful reason to make. The operator handles consent, do-not-call lists, accurate caller ID, and a recording disclosure where the law requires one. The call-state gate does not play the agent while the far end is still ringing, and voicemail audio waits for a beep, a mailbox phrase, or other hard evidence. INDUS Web Agency does not build grey traffic routes, call termination, or systems for bulk unsolicited calling.",
+  },
+  cross: {
+    href: "/products/dialer-ai-agent",
+    title: "AI Agent Solo",
+    body: "The licensed one-line Google Voice agent. Local text-to-speech, voicemail handling, and call outcome logging are on that product page.",
+  },
+  also: [
+    {
+      href: "/products/dialer-ai-multi-slot",
+      title: "Enterprise AI Multi-Slot",
+      body: "Up to five Google Voice slots, with the agent speaking on the call that was picked, plus AMD and the CRM module.",
+    },
+    {
+      href: "/pakistan-telecom-solutions",
+      title: "Pakistan telecom and business calling",
+      body: "SIP and Asterisk, PTCL landlines, and GSM gateways for inbound and outbound calls on the business’s own numbers.",
+    },
+    {
+      href: "/process/custom-dialer-crm",
+      title: "Custom dialer and CRM process",
+      body: "How a licensed dialer and a custom CRM are scoped, including the timeline already published for that work.",
+    },
+  ],
+  faqs: [
+    {
+      q: "What does self-hosted TTS cost compared with a cloud TTS API?",
+      a: "Kokoro and Piper run on the machine you control, so speech is not billed per minute by a TTS vendor. You pay for that computer, and for the Google Voice line you already have. INDUS Web Agency does not resell minutes. Edge TTS, used by the dispatch agent for voices such as en-US-GuyNeural, needs a network call and is not the offline path. Groq, if you enable it for speech-to-text or replies, is a separate API account. A cloud TTS product that charges per character or per minute is the bill this setup is built to avoid.",
+    },
+    {
+      q: "Does a self-hosted voice agent keep call audio on our own servers?",
+      a: "Yes, when speech-to-text, the language model, and TTS are the local engines. Routelix then keeps speech, answers, and transcripts on that computer, and recordings stay in local runtime folders. If Edge TTS or Groq is on, that step sends text or audio to that provider. On-prem means the PC or server you control. Say which of those switches must stay off before a campaign starts.",
+    },
+    {
+      q: "How do you host a custom brand or founder voice?",
+      a: "The voice is a file on your machine. Kokoro uses a voice id, with af_heart as the console default, plus speed and pause settings. Piper loads one ONNX model, such as en_US-lessac-medium, and length and noise settings change the delivery. The dispatch agent’s natural male voice for Tony is en-US-GuyNeural when Edge TTS is selected, which needs the network. A calmer or more direct read is a different voice file and a different pace. This is not a clone synthesized from a recording of a person.",
+    },
+    {
+      q: "What latency should we plan for?",
+      a: "The agent does not speak until the call is connected. Short repeated lines are synthesized before the dial and played from a cache. Local Kokoro or Piper avoids the network hop that Edge TTS needs. There is no millisecond service level on this page. The first check is a call to a number you own, so you can hear the gap between the caller’s last word and the reply on your audio route.",
+    },
+    {
+      q: "Can the voice agent connect to our dialer, Google Voice, SIP trunk, or CRM?",
+      a: "Google Voice is the line on AI Agent Solo, Enterprise AI Multi-Slot, and Routelix. SIP, Asterisk, a PTCL landline, and a GSM gateway are the phone-system work on the Pakistan telecom page. The agent already stores the outcome, transcript, and recording, and Routelix files that row in its carrier CRM. Writing the same row into a CRM you already run is scoped as an integration, after the field list is known.",
+    },
+    {
+      q: "Do you build inbound voice agents as well as outbound?",
+      a: "The shipped agent listens and answers on a connected call, including after someone picks up an outbound dial. It does not ship a separate inbound queue. Inbound to a published business number is a queue and a browser phone on the phone system. The same capture, voice-activity, and TTS loop can be placed on that answer when the phone system is in the project.",
+    },
+    {
+      q: "How do VAD, barge-in, and voicemail detection work?",
+      a: "Voice activity detection here is a speech-frame count and a silence-frame count in the dialer config. Playback can be stopped immediately, so the caller can talk over the agent and the current sentence ends. Voicemail is accepted only after the call is connected and there is a beep, a mailbox phrase, or other hard evidence. A short “hello” is treated as a person. The opening line does not play during ringing.",
+    },
+    {
+      q: "How long does a voice AI or custom TTS deployment take?",
+      a: "A licensed AI dialer follows the same range as the custom dialer and CRM process page: days, once the Google Voice profile and the audio route are in place. Swapping a Kokoro or Piper voice and the campaign script sits on that dialer. A hybrid of a dialer plus a slim custom CRM is typically 3–6 weeks, which is the figure already published on that process page. An inbound queue or a SIP trunk that is not already connected is scoped after you name the phone system. There is no fixed package length for that path.",
+    },
+    {
+      q: "How do I hire INDUS Web Agency for voice AI or custom TTS?",
+      a: "Email info@mail.induswebagency.com or WhatsApp +92 307 9670503. Say whether speech must stay on your machine, which phone line the calls use, and which CRM should receive the outcome. Muhammad Afzal replies from INDUS Web Agency in Islamabad. The proof on this page is the GitHub repositories.",
+    },
+  ],
+};
+
+export const SERVICE_LANDINGS = [PAKISTAN_TELECOM_PAGE, PYTHON_RUST_PAGE, VOICE_AI_TTS_PAGE] as const;

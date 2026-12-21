@@ -1,9 +1,11 @@
-import { ArrowUpRight } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { AGENCY_SERVICES, TECH_STACK_SUGGESTIONS } from "@/lib/agency-services";
 import { LIVE_PRODUCTS } from "@/lib/products";
 import { FadeIn } from "@/components/agency/FadeIn";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { href } from "@/lib/paths";
 
 function relatedProducts(ids?: readonly string[]) {
   if (!ids?.length) return [];
@@ -44,6 +46,15 @@ export function ServicesPageContent() {
                       <Badge key={t} variant="secondary">{t}</Badge>
                     ))}
                   </div>
+                  {service.landingPath && (
+                    <Link
+                      href={href(service.landingPath)}
+                      className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-cyan-700 hover:underline"
+                    >
+                      {service.landingLabel ?? "Service page"}
+                      <ArrowRight className="h-3.5 w-3.5" aria-hidden />
+                    </Link>
+                  )}
                   {related.length > 0 && (
                     <div className="mt-5 border-t border-line pt-4">
                       <p className="text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-muted">

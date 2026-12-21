@@ -30,6 +30,9 @@ export interface AgencyService {
   technologies: string[];
   /** Ids from LIVE_PRODUCTS. */
   relatedProductIds?: string[];
+  /** In-site service landing, when this card has a dedicated page. */
+  landingPath?: string;
+  landingLabel?: string;
 }
 
 export const AGENCY_SERVICES: AgencyService[] = [
@@ -155,6 +158,8 @@ export const AGENCY_SERVICES: AgencyService[] = [
     icon: PhoneCall,
     technologies: ["Google Voice", "Local speech", "Groq"],
     relatedProductIds: ["routelix"],
+    landingPath: "/voice-ai-tts",
+    landingLabel: "Voice AI and custom TTS",
   },
   {
     id: "crm-development",

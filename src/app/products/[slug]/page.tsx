@@ -177,6 +177,11 @@ export default async function ProductDetailPage({
                 <Link href={href("/compare")} className="font-medium text-cyan-600 hover:underline">
                   Compare plans
                 </Link>
+                {(product.slug === "dialer-ai-agent" || product.slug === "dialer-ai-multi-slot") && (
+                  <Link href={href("/voice-ai-tts")} className="font-medium text-cyan-600 hover:underline">
+                    Voice AI and custom TTS
+                  </Link>
+                )}
               </div>
             </div>
           )}

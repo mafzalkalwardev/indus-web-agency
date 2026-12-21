@@ -41,6 +41,11 @@ const links = [
     body: "Web scraping, workflow automation, email verification, and AI agent workflows from the Islamabad studio.",
   },
   {
+    href: "/voice-ai-tts",
+    title: "Voice AI and custom TTS",
+    body: "Self-hosted Kokoro and Piper speech, brand voice files, and AI agents on Google Voice, SIP, and a CRM.",
+  },
+  {
     href: "/start-project",
     title: "Start a project",
     body: "Quote for websites, apps, dialers, or bespoke CRMs.",

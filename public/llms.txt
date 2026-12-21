@@ -29,6 +29,7 @@
 - https://www.induswebagency.com/work/custom-outbound-crm
 - https://www.induswebagency.com/telecom/best-auto-dialers
 - https://www.induswebagency.com/start-project
+- https://www.induswebagency.com/voice-ai-tts
 
 ## GV Auto Dialer (Chrome Web Store)
 GV Auto Dialer by INDUS Web Agency: free 1-hour trial, CSV/Excel import, sequential dialing in voice.google.com, outcome tagging, and a 0–60 second delay between calls.
@@ -48,6 +49,17 @@ Inquiries for this page: info@mail.induswebagency.com
 Muhammad Afzal (Tony) is a Rust and Python automation engineer and the founder of INDUS Web Agency in Islamabad. The page covers custom Python automation, Rust development, web scraping and data pipelines, workflow and CRM automation, email verification (MailForge), API integrations, bots, back-office automation, and AI agent workflows. Project links are GitHub repositories only. Cyberunity is the repository only, never a live site.
 Proof: https://github.com/mafzalkalwardev/mailforge, https://github.com/mafzalkalwardev/rustforge-ai, https://github.com/mafzalkalwardev/omni-harness, https://github.com/mafzalkalwardev/langgraph-agentic-workflow-demo, https://github.com/mafzalkalwardev/fmcsa-safer-scraper, https://github.com/mafzalkalwardev/laneora-rust, https://github.com/mafzalkalwardev/cyberunity
 Inquiries for this page: info@mail.induswebagency.com
+
+## Services
+- https://www.induswebagency.com/pakistan-telecom-solutions — Pakistan telecom and business calling (section above)
+- https://www.induswebagency.com/python-rust-automation — Custom Rust and Python automation (section above)
+- https://www.induswebagency.com/voice-ai-tts — Voice AI and custom TTS (section below)
+
+## Voice AI and custom TTS
+- https://www.induswebagency.com/voice-ai-tts
+INDUS Web Agency builds self-hosted text-to-speech and voice agents. Routelix speaks with local Kokoro or Piper on the machine that owns the call, so a local campaign does not add a per-minute TTS API bill. The Google Voice dispatch agent is the outbound console: call-state detection, frame voice-activity detection, interruptible playback, voicemail detection, call logs, and Edge TTS when a networked neural voice is acceptable. Inbound to a published number uses the phone system (SIP, Asterisk, PTCL, or the business’s own GSM lines). Speech stays on that machine when the local engines are selected. Edge TTS and Groq send that step off-machine.
+Proof, GitHub only: https://github.com/mafzalkalwardev/Routelix, https://github.com/mafzalkalwardev/google-voice-dispatch-agent
+Inquiries: info@mail.induswebagency.com · WhatsApp +92 307 9670503
 
 ## Contact
 - Islamabad, Pakistan · Remote worldwide

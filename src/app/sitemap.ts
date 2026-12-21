@@ -32,6 +32,7 @@ const staticRoutes: {
   { path: "/services", priority: 0.95, changeFrequency: "weekly" as const },
   { path: "/pakistan-telecom-solutions", priority: 0.92, changeFrequency: "weekly" as const },
   { path: "/python-rust-automation", priority: 0.92, changeFrequency: "weekly" as const },
+  { path: "/voice-ai-tts", priority: 0.92, changeFrequency: "weekly" as const },
   { path: "/work", priority: 0.9, changeFrequency: "weekly" as const },
   { path: "/about", priority: 0.85, changeFrequency: "monthly" as const },
   { path: "/contact", priority: 0.85, changeFrequency: "monthly" as const },
