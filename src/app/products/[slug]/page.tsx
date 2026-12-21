@@ -10,6 +10,7 @@ import { ProductWhatsAppCta } from "@/components/products/ProductWhatsAppCta";
 import { PageHero } from "@/components/agency/PageHero";
 import { SITE_CONTACT, SITE_SEO } from "@/lib/site-config";
 import { href } from "@/lib/paths";
+import { GvAutoDialerCta } from "@/components/products/GvAutoDialerCta";
 
 export async function generateStaticParams() {
   return PRODUCTS.map((p) => ({ slug: p.slug }));
@@ -157,6 +158,8 @@ export default async function ProductDetailPage({
               Integration SDK for developers
             </a>
           </div>
+
+          {product.category === "dialer" && <GvAutoDialerCta />}
 
           {product.category === "dialer" && (
             <div className="mt-6 rounded-lg border border-line bg-white p-4 text-sm text-slate-700">

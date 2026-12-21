@@ -10,6 +10,7 @@ import { TELECOM_USE_CASES, getTelecomUseCase, getRelatedUseCases } from "@/lib/
 import { breadcrumbJsonLd, faqPageJsonLd } from "@/lib/schema";
 import { pageSocialMeta } from "@/lib/seo-meta";
 import { href } from "@/lib/paths";
+import { GvAutoDialerCta } from "@/components/products/GvAutoDialerCta";
 
 export function generateStaticParams() {
   return TELECOM_USE_CASES.map((u) => ({ slug: u.slug }));
@@ -67,6 +68,8 @@ export default async function TelecomUseCasePage({ params }: { params: Promise<{
           <h2 className="text-xl font-bold text-[#0c2340]">Who this is for</h2>
           <p className="mt-3 leading-relaxed text-muted">{uc.who}</p>
         </section>
+
+        {uc.slug === "google-voice" && <GvAutoDialerCta />}
 
         <section className="mt-10">
           <h2 className="text-xl font-bold text-[#0c2340]">How INDUS helps</h2>

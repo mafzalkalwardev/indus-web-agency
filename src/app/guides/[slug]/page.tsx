@@ -8,6 +8,7 @@ import { articleJsonLd, breadcrumbJsonLd, faqPageJsonLd } from "@/lib/schema";
 import { href } from "@/lib/paths";
 import { ArrowLeft } from "lucide-react";
 import { selfReferencingMeta } from "@/lib/seo-meta";
+import { GvAutoDialerCta } from "@/components/products/GvAutoDialerCta";
 
 export async function generateStaticParams() {
   return GUIDES.map((g) => ({ slug: g.slug }));
@@ -90,6 +91,10 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <div id="faq" className="scroll-mt-28">
             <FaqSection faqs={guide.faqs} />
           </div>
+        ) : null}
+
+        {guide.slug === "google-voice-auto-dialer-guide" || guide.slug === "google-voice-us-outbound-overview" ? (
+          <GvAutoDialerCta className="mt-12" />
         ) : null}
 
         <div className="mt-12 rounded-2xl border border-cyan-200 bg-cyan-50/60 p-6">

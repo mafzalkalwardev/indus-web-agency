@@ -30,6 +30,10 @@
 - https://www.induswebagency.com/telecom/best-auto-dialers
 - https://www.induswebagency.com/start-project
 
+## GV Auto Dialer (Chrome Web Store)
+GV Auto Dialer by INDUS Web Agency: free 1-hour trial, CSV/Excel import, sequential dialing in voice.google.com, outcome tagging, and a 0–60 second delay between calls.
+- https://chromewebstore.google.com/detail/gv-auto-dialer-by-indus-w/mhmfioegohbhejocblgpacabecelbkoi
+
 ## Pricing snapshot
 - DOM Starter $29/mo · Multi-Slot $79/mo · AI Agent Solo $99/mo · Enterprise AI Multi-Slot $199/mo
 
@@ -47,6 +51,6 @@ Inquiries for this page: info@mail.induswebagency.com
 
 ## Contact
 - Islamabad, Pakistan · Remote worldwide
-- Service pages above: info@mail.induswebagency.com
-- induswebagency@gmail.com
-- WhatsApp +923079670503
+- Email: info@mail.induswebagency.com
+- Phone: +92 307 9670503
+- WhatsApp: https://wa.me/923079670503
