@@ -9,6 +9,7 @@ import { LIVE_PRODUCTS, PRODUCT_FAQS } from "@/lib/products";
 import { breadcrumbJsonLd, faqPageJsonLd, softwareItemListJsonLd } from "@/lib/schema";
 import { pageSocialMeta } from "@/lib/seo-meta";
 import { href } from "@/lib/paths";
+import { GvAutoDialerCta } from "@/components/products/GvAutoDialerCta";
 
 const title = "Products we publish";
 const description =
@@ -68,6 +69,10 @@ export default function ProductsPage() {
           Descriptions follow each site&apos;s title and meta description. PakOption is marked Coming soon.
         </p>
       </PageHero>
+
+      <section className="mx-auto max-w-7xl px-5 pt-10 sm:px-8">
+        <GvAutoDialerCta className="mt-0" />
+      </section>
 
       <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8" aria-labelledby="published-products">
         <h2 id="published-products" className="sr-only">

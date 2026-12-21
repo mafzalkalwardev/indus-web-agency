@@ -4,8 +4,8 @@ import { SiteChrome } from "@/components/layout/SiteChrome";
 import { Footer } from "@/components/layout/Footer";
 import { SessionProvider } from "@/components/auth/SessionProvider";
 import { Analytics } from "@/components/analytics/Analytics";
-import { siteOpenGraph } from "@/lib/seo-meta";
-import { SITE_CONTACT, SITE_SEO } from "@/lib/site-config";
+import { defaultOgImage, siteOpenGraph } from "@/lib/seo-meta";
+import { ORGANIZATION_KNOWS_ABOUT, ORGANIZATION_SAME_AS, SITE_CONTACT, SITE_SEO } from "@/lib/site-config";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: SITE_SEO.title,
     description: SITE_SEO.description,
-    images: ["/images/logo-trimmed.png"],
+    images: [defaultOgImage],
   },
 };
 
@@ -71,7 +71,7 @@ const organizationJsonLd = {
   logo: `${SITE_CONTACT.siteUrl}/images/logo-trimmed.png`,
   email: SITE_CONTACT.email,
   telephone: SITE_CONTACT.whatsapp,
-  sameAs: [SITE_CONTACT.whatsappUrl],
+  sameAs: [...ORGANIZATION_SAME_AS],
   contactPoint: [
     {
       "@type": "ContactPoint",
@@ -81,7 +81,7 @@ const organizationJsonLd = {
       availableLanguage: ["en"],
     },
   ],
-  knowsAbout: SITE_SEO.keywords,
+  knowsAbout: [...ORGANIZATION_KNOWS_ABOUT],
   areaServed: "Worldwide",
   knowsLanguage: ["en"],
 };

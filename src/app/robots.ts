@@ -6,7 +6,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/admin/", "/dashboard/", "/api/", "/login", "/signup"],
+      // Paths are prefixes. `/admin` and `/dashboard` cover the bare path and the trailing-slash form.
+      disallow: ["/admin", "/admin/", "/dashboard", "/dashboard/", "/api/", "/login", "/signup"],
     },
     sitemap: `${SITE_CONTACT.siteUrl}/sitemap.xml`,
     host: SITE_CONTACT.siteUrl,

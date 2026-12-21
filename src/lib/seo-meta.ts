@@ -23,20 +23,32 @@ export function absoluteCanonical(path: string): string {
   return `${SITE_CONTACT.siteUrl}${canonical}`;
 }
 
+/**
+ * Absolute `/api/og` URL on the canonical host.
+ * The GitHub Pages workflow deletes `src/app/api` before static export, so
+ * cards point at www.induswebagency.com instead of a Pages-relative path.
+ */
+export function ogImageUrl(title: string, subtitle: string): string {
+  return `${SITE_CONTACT.siteUrl}/api/og?title=${encodeURIComponent(title)}&subtitle=${encodeURIComponent(subtitle.slice(0, 140))}`;
+}
+
+export const DEFAULT_OG_TITLE = "INDUS Web Agency";
+export const DEFAULT_OG_SUBTITLE = "Outbound auto dialers, custom CRMs, and web software";
+
+export const defaultOgImage = {
+  url: ogImageUrl(DEFAULT_OG_TITLE, DEFAULT_OG_SUBTITLE),
+  width: 1200,
+  height: 630,
+  alt: "INDUS Web Agency — outbound auto dialers, custom CRMs, and web software",
+};
+
 /** Open Graph defaults shared by the root layout and pages that only override the URL. */
 export const siteOpenGraph: Metadata["openGraph"] = {
   type: "website",
   siteName: SITE_SEO.name,
   title: SITE_SEO.title,
   description: SITE_SEO.description,
-  images: [
-    {
-      url: "/images/logo-trimmed.png",
-      width: 1200,
-      height: 630,
-      alt: "INDUS Web Agency business automation software",
-    },
-  ],
+  images: [defaultOgImage],
 };
 
 /**
@@ -65,7 +77,7 @@ export function pageSocialMeta(opts: {
   imageAlt?: string;
 }): Pick<Metadata, "openGraph" | "twitter" | "keywords" | "alternates"> {
   const path = canonicalPath(opts.path);
-  const ogUrl = `${SITE_CONTACT.siteUrl}/api/og?title=${encodeURIComponent(opts.title)}&subtitle=${encodeURIComponent(opts.description.slice(0, 120))}`;
+  const ogUrl = ogImageUrl(opts.title, opts.description.slice(0, 120));
   const imageAlt = opts.imageAlt ?? opts.title;
   return {
     keywords: opts.keywords,

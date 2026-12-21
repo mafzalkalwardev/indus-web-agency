@@ -69,17 +69,6 @@ export default async function TelecomMarketPage({ params }: { params: Promise<{ 
         </section>
 
         <section className="mt-10">
-          <h2 className="text-xl font-bold text-[#0c2340]">Popular searches we target</h2>
-          <ul className="mt-3 flex flex-wrap gap-2">
-            {market.primaryKeywords.map((kw) => (
-              <li key={kw} className="rounded-md bg-slate-100 px-2.5 py-1 text-xs text-slate-600">
-                {kw}
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        <section className="mt-10">
           <h2 className="text-xl font-bold text-[#0c2340]">Start here</h2>
           <ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-muted">
             <li>

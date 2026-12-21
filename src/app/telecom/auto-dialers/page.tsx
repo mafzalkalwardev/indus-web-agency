@@ -8,6 +8,7 @@ import { TELECOM_DIALERS_HUB, DIALER_PRODUCT_CARDS } from "@/lib/telecom-seo";
 import { breadcrumbJsonLd, faqPageJsonLd, howToJsonLd } from "@/lib/schema";
 import { href } from "@/lib/paths";
 import { selfReferencingMeta } from "@/lib/seo-meta";
+import { GvAutoDialerCta } from "@/components/products/GvAutoDialerCta";
 
 export const metadata: Metadata = {
   title: "Google Voice Auto Dialers — Plans, CRM & AI",
@@ -66,6 +67,8 @@ export default function TelecomDialersPage() {
             </Link>
           ))}
         </div>
+
+        <GvAutoDialerCta />
 
         <div className="mt-10 flex flex-wrap gap-4 text-sm">
           <Link href={href("/compare")} className="font-semibold text-cyan-600 hover:underline">

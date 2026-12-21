@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { PRODUCTS, getProductsByCategory } from "@/lib/products";
+import { GvAutoDialerCta } from "@/components/products/GvAutoDialerCta";
 import { selfReferencingMeta } from "@/lib/seo-meta";
 
 export const metadata: Metadata = {
@@ -67,6 +68,7 @@ export default function PricingPage() {
         with Mailforge available as the full email operations bundle.
       </p>
 
+      <GvAutoDialerCta />
       <PricingSection title="Auto Dialers" products={dialers} />
       <PricingSection title="Email Tools" products={email} />
       <PricingSection title="Web Scrapers" products={scrapers} />
