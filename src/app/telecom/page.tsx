@@ -8,7 +8,7 @@ import { TELECOM_CRM_TYPES } from "@/lib/telecom-crm";
 import { TELECOM_PILLAR, DIALER_PRODUCT_CARDS } from "@/lib/telecom-seo";
 import { breadcrumbJsonLd, faqPageJsonLd } from "@/lib/schema";
 import { href } from "@/lib/paths";
-import { ArrowRight, Phone, Database, MapPin } from "lucide-react";
+import { ArrowRight, Phone, Database, MapPin, Mic } from "lucide-react";
 import { selfReferencingMeta } from "@/lib/seo-meta";
 
 export const metadata: Metadata = {
@@ -86,6 +86,12 @@ export default function TelecomPillarPage() {
               icon={<MapPin className="h-5 w-5 text-cyan-600" />}
               title="Pakistan business calling"
               body="Auto dialers, PTCL, GSM gateways, and SMS on the company’s own lines."
+            />
+            <HubCard
+              href="/voice-ai-tts"
+              icon={<Mic className="h-5 w-5 text-cyan-600" />}
+              title="Voice AI and custom TTS"
+              body="Self-hosted Kokoro and Piper speech, voice agents, and the audio path into a dialer or CRM."
             />
           </div>
         </div>

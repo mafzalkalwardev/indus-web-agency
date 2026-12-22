@@ -4,8 +4,10 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { PageHero } from "@/components/agency/PageHero";
 import { FaqSection } from "@/components/seo/FaqSection";
 import { basePath, href } from "@/lib/paths";
+import { SITE_CONTACT } from "@/lib/site-config";
 import {
   SERVICE_INQUIRY_EMAIL,
+  SERVICE_INQUIRY_WHATSAPP,
   SERVICE_LANDINGS,
   type ServiceLanding as ServiceLandingContent,
 } from "@/lib/service-landings";
@@ -30,6 +32,15 @@ function InquiryActions({ tone }: { tone: "dark" | "light" }) {
       <Link href={href("/contact")} className={secondary}>
         Contact
       </Link>
+      <a
+        href={SITE_CONTACT.whatsappUrl}
+        className={secondary}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        WhatsApp {SERVICE_INQUIRY_WHATSAPP}
+        <span className="sr-only"> (opens in a new tab)</span>
+      </a>
     </div>
   );
 }
@@ -107,17 +118,22 @@ export function ServiceLanding({ page }: { page: ServiceLandingContent }) {
         </section>
 
         <section className="mt-12 scroll-mt-40">
-          <h2 className="text-2xl font-bold text-[#0c2340]">Related service</h2>
-          <Link
-            href={href(page.cross.href)}
-            className="mt-4 block rounded-xl border border-line bg-white p-5 transition hover:border-cyan-200"
-          >
-            <h3 className="font-bold text-[#0c2340]">{page.cross.title}</h3>
-            <p className="mt-2 text-sm leading-relaxed text-muted">{page.cross.body}</p>
-            <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-cyan-700">
-              Open page <ArrowRight className="h-4 w-4" aria-hidden />
-            </span>
-          </Link>
+          <h2 className="text-2xl font-bold text-[#0c2340]">
+            {page.also?.length ? "Related pages" : "Related service"}
+          </h2>
+          {[page.cross, ...(page.also ?? [])].map((item) => (
+            <Link
+              key={item.href}
+              href={href(item.href)}
+              className="mt-4 block rounded-xl border border-line bg-white p-5 transition hover:border-cyan-200"
+            >
+              <h3 className="font-bold text-[#0c2340]">{item.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted">{item.body}</p>
+              <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-cyan-700">
+                Open page <ArrowRight className="h-4 w-4" aria-hidden />
+              </span>
+            </Link>
+          ))}
         </section>
 
         <FaqSection faqs={page.faqs} />
@@ -125,8 +141,8 @@ export function ServiceLanding({ page }: { page: ServiceLandingContent }) {
         <div className="mt-10 rounded-2xl border border-cyan-200 bg-cyan-50/60 p-6">
           <h2 className="text-xl font-bold text-[#0c2340]">Talk to the studio</h2>
           <p className="mt-2 text-sm leading-relaxed text-muted">
-            Email {SERVICE_INQUIRY_EMAIL}, or use the project inquiry and the contact form. Muhammad Afzal
-            replies from INDUS Web Agency in Islamabad.
+            Email {SERVICE_INQUIRY_EMAIL} or WhatsApp {SERVICE_INQUIRY_WHATSAPP}, or use the project
+            inquiry and the contact form. Muhammad Afzal replies from INDUS Web Agency in Islamabad.
           </p>
           <div className="mt-4">
             <InquiryActions tone="light" />
@@ -142,12 +158,13 @@ export function FeaturedServiceBand() {
     <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8">
       <p className="eyebrow text-accent">Service pages</p>
       <h2 className="mt-4 max-w-2xl text-3xl font-bold tracking-tight text-[#0c2340] sm:text-4xl">
-        Pakistan calling, and custom automation
+        Pakistan calling, voice, and custom automation
       </h2>
       <p className="mt-3 max-w-2xl text-muted">
-        Two service pages from the Islamabad studio: business calling for Pakistan, and Rust and Python systems.
+        Service pages from the Islamabad studio: business calling for Pakistan, self-hosted voice and
+        text-to-speech, and Rust and Python systems.
       </p>
-      <div className="mt-8 grid gap-4 md:grid-cols-2">
+      <div className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         {SERVICE_LANDINGS.map((page) => (
           <Link
             key={page.path}
