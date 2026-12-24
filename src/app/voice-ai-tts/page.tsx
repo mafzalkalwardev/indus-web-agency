@@ -50,7 +50,7 @@ export default function VoiceAiTtsPage() {
       { name: "Services", path: "/services" },
       { name: "Voice AI and custom TTS", path: page.path },
     ],
-    faqs: page.faqs,
+    faqs: [...(page.directAnswers ?? []), ...page.faqs],
   });
 
   return (

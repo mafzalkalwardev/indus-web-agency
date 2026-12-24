@@ -42,6 +42,8 @@ export interface ServiceLanding {
   /** Extra in-site links after the primary related card. */
   also?: { href: string; title: string; body: string }[];
   faqs: FaqItem[];
+  /** 40–60 word answers under question H2s. */
+  directAnswers?: FaqItem[];
 }
 
 export const PAKISTAN_TELECOM_PAGE: ServiceLanding = {
@@ -604,6 +606,25 @@ export const VOICE_AI_TTS_PAGE: ServiceLanding = {
       href: "/ai-agents",
       title: "Custom AI agents",
       body: "DWS agents, automation agents, gateways, and online or offline chatbots from the same studio.",
+    },
+    {
+      href: "/compare/self-hosted-tts-vs-cloud-voice-apis",
+      title: "Self-hosted TTS vs cloud voice APIs",
+      body: "Cost structure, latency path, voice files, privacy, and operations for Kokoro or Piper versus cloud TTS.",
+    },
+  ],
+  directAnswers: [
+    {
+      q: "What is the difference between self-hosted TTS and cloud voice APIs?",
+      a: "Self-hosted TTS loads Kokoro or Piper on the machine that owns the call, so speech is not billed per minute by a TTS vendor. Cloud voice APIs send text off-machine and typically charge per character or per minute. Edge TTS is the networked neural option in the dispatch agent. A longer comparison covers cost, latency, privacy, and operations.",
+    },
+    {
+      q: "Does call audio stay on our machine?",
+      a: "Yes, when speech-to-text, the language model, and TTS are the local engines. Routelix then keeps speech, answers, and transcripts on that computer. Edge TTS and Groq send that step to the provider. On-prem means the PC or server you control. This page does not add a compliance certificate.",
+    },
+    {
+      q: "How do I hire INDUS Web Agency for voice AI or custom TTS?",
+      a: "Email info@mail.induswebagency.com or WhatsApp +92 307 9670503. Say whether speech must stay on your machine, which phone line the calls use, and which CRM should receive the outcome. Muhammad Afzal replies from INDUS Web Agency in Islamabad. Proof on this page is the GitHub repositories.",
     },
   ],
   faqs: [

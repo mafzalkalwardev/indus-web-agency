@@ -2,6 +2,8 @@
 
 > Islamabad-based web & software agency. Best AI agent custom auto dialers with CRMs, custom CRM development, Google Voice cold-calling dialers, and custom software—local Pakistan + worldwide.
 
+Full machine-readable reference (services, live pricing, GitHub proof, canonical URLs): https://www.induswebagency.com/llms-full.txt
+
 ## Local agency intents
 - best web agencies in Islamabad
 - web agencies in Islamabad
@@ -30,6 +32,8 @@
 - https://www.induswebagency.com/compare/ai-dialer-crm-vs-saas
 - https://www.induswebagency.com/compare/custom-crm-vs-off-the-shelf
 - https://www.induswebagency.com/compare/web-agency-islamabad
+- https://www.induswebagency.com/compare/gv-auto-dialer-vs-desktop-dialer
+- https://www.induswebagency.com/compare/self-hosted-tts-vs-cloud-voice-apis
 - https://www.induswebagency.com/telecom/use-cases/ai-custom-dialer-crm
 - https://www.induswebagency.com/work/ai-custom-dialer-crm
 - https://www.induswebagency.com/work/custom-outbound-crm
@@ -47,6 +51,8 @@ GV Auto Dialer by INDUS Web Agency: free 1-hour trial, CSV/Excel import, sequent
 
 ## Pricing snapshot
 - DOM Starter $29/mo · Multi-Slot $79/mo · AI Agent Solo $99/mo · Enterprise AI Multi-Slot $199/mo
+- Full plan table: https://www.induswebagency.com/llms-full.txt
+- GV Auto Dialer vs desktop dialers: https://www.induswebagency.com/compare/gv-auto-dialer-vs-desktop-dialer
 
 ## Pakistan telecom and business calling
 - https://www.induswebagency.com/pakistan-telecom-solutions
@@ -73,6 +79,7 @@ Inquiries for this page: info@mail.induswebagency.com
 - https://www.induswebagency.com/voice-ai-tts
 INDUS Web Agency builds self-hosted text-to-speech and voice agents. Routelix speaks with local Kokoro or Piper on the machine that owns the call, so a local campaign does not add a per-minute TTS API bill. The Google Voice dispatch agent is the outbound console: call-state detection, frame voice-activity detection, interruptible playback, voicemail detection, call logs, and Edge TTS when a networked neural voice is acceptable. Inbound to a published number uses the phone system (SIP, Asterisk, PTCL, or the business’s own GSM lines). Speech stays on that machine when the local engines are selected. Edge TTS and Groq send that step off-machine. Multilingual conversation, live talk reply, and calling intelligent agents are on https://www.induswebagency.com/multilingual-voice-calling-agents. This TTS page remains the engine and audio-route page.
 Proof, GitHub only: https://github.com/mafzalkalwardev/Routelix, https://github.com/mafzalkalwardev/google-voice-dispatch-agent
+Self-hosted TTS vs cloud voice APIs: https://www.induswebagency.com/compare/self-hosted-tts-vs-cloud-voice-apis
 Inquiries: info@mail.induswebagency.com · WhatsApp +92 307 9670503
 
 ## Custom AI agents

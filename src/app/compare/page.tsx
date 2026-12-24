@@ -9,7 +9,7 @@ import { selfReferencingMeta } from "@/lib/seo-meta";
 export const metadata: Metadata = {
   title: "Compare AI Auto Dialer Software Plans",
   description:
-    "Compare INDUS Web Agency auto dialer software plans, including DOM automation, Google Voice multi-slot dialing, AI agent calling, AMD, CRM, and admin dashboards. Plus AI dialer vs SaaS, custom CRM vs off-the-shelf, and Islamabad agency comparisons.",
+    "Compare INDUS Web Agency auto dialer software plans, including DOM automation, Google Voice multi-slot dialing, AI agent calling, AMD, CRM, and admin dashboards. Plus GV Auto Dialer vs desktop dialers, self-hosted TTS vs cloud voice APIs, AI dialer vs SaaS, custom CRM vs off-the-shelf, and Islamabad agency comparisons.",
   ...selfReferencingMeta("/compare"),
 };
 

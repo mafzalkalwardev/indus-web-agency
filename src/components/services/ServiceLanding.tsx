@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { PageHero } from "@/components/agency/PageHero";
+import { DirectAnswers } from "@/components/seo/DirectAnswers";
 import { FaqSection } from "@/components/seo/FaqSection";
 import { basePath, href } from "@/lib/paths";
 import { SITE_CONTACT } from "@/lib/site-config";
@@ -71,6 +72,8 @@ export function ServiceLanding({ page }: { page: ServiceLandingContent }) {
         <p id="summary" className="mt-8 text-lg leading-relaxed text-[#0c2340]">
           {page.summary}
         </p>
+
+        {page.directAnswers?.length ? <DirectAnswers items={page.directAnswers} className="mt-12" /> : null}
 
         {page.sections.map((section) => (
           <section key={section.id} id={section.id} className="mt-12 scroll-mt-40">

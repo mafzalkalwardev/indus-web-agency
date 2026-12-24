@@ -1,24 +1,48 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { Metadata } from "next";
 import { Play } from "lucide-react";
 import { PRODUCTS, CATEGORY_LABELS } from "@/lib/products";
 import { href } from "@/lib/paths";
-import { selfReferencingMeta } from "@/lib/seo-meta";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/schema";
+import { absoluteCanonical, pageSocialMeta } from "@/lib/seo-meta";
 
-export const metadata = {
-  title: "Live Demos",
-  description: "Preview screenshots and demos of our automation tools before you subscribe.",
-  ...selfReferencingMeta("/demos"),
+const title = "Live Demos";
+const description =
+  "Preview screenshots and demo videos of INDUS licensed automation tools before you subscribe.";
+
+export const metadata: Metadata = {
+  title,
+  description,
+  ...pageSocialMeta({
+    title,
+    description,
+    path: "/demos",
+    keywords: ["INDUS live demos", "auto dialer screenshots", "Mailforge demo"],
+  }),
+  alternates: { canonical: absoluteCanonical("/demos") },
 };
 
 export default function DemosPage() {
+  const jsonLd = breadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "Live demos", path: "/demos" },
+  ]);
+
   return (
     <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8">
+      <JsonLd data={jsonLd} />
       <div className="text-center">
         <span className="inline-flex items-center rounded-full border border-accent/25 bg-accent-tint/60 px-3 py-1 font-mono text-[0.68rem] font-medium uppercase tracking-[0.16em] text-accent-strong">Live Previews</span>
         <h1 className="mt-6 font-bold text-4xl font-medium tracking-tight sm:text-5xl">See our products in action</h1>
         <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-          Real screenshots and demo videos captured from each product. Licensed downloads are available from your dashboard after admin approval.
+          Real screenshots and demo videos captured from each licensed product. This page is the demo gallery.
+          The product catalog lives at{" "}
+          <Link href={href("/products")} className="font-semibold text-cyan-700 hover:underline">
+            /products
+          </Link>
+          . Licensed downloads are available from your dashboard after admin approval.
         </p>
       </div>
 

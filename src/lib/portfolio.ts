@@ -34,13 +34,13 @@ export const PORTFOLIO: PortfolioProject[] = [
       "Multi-line outbound dialer with AI voice on picked calls, CRM integration, and admin dashboards for high-volume dispatch.",
     results: [
       "5 parallel Google Voice lines per agent",
-      "~3.1× more live connects per hour vs single-line",
+      "Agent sees only the picked call",
       "AI opener on picked calls with CRM disposition sync",
     ],
     metrics: [
-      { value: "3.1×", label: "Connects per agent-hour" },
       { value: "5", label: "Parallel dial slots" },
-      { value: "<2s", label: "CRM write latency" },
+      { value: "AMD", label: "Voicemail detection" },
+      { value: "CRM", label: "Disposition sync" },
     ],
     technologies: ["Python", "React", "WebRTC", "OpenAI"],
     image: "/images/products/dialer-ai-multi-slot/hero.png",
@@ -67,14 +67,14 @@ export const PORTFOLIO: PortfolioProject[] = [
     summary:
       "Hybrid build: AI agent dialer engine licensed from INDUS, plus a custom CRM for campaign stages, AI transcripts, and multi-client reporting.",
     results: [
-      "AI handled first-pass qualification on ~68% of connects",
-      "Custom pipeline cut manual logging by ~80%",
-      "Managers saw per-client dial and close dashboards same day",
+      "AI first-pass qualification on connected calls",
+      "Custom pipeline for dispositions and transcripts",
+      "Per-client dial and close dashboards",
     ],
     metrics: [
-      { value: "68%", label: "Connects AI-qualified first" },
-      { value: "80%", label: "Less manual CRM entry" },
-      { value: "4 wks", label: "Dialer + CRM MVP live" },
+      { value: "AI", label: "First-pass qualification" },
+      { value: "CRM", label: "Custom pipeline" },
+      { value: "Hybrid", label: "Licensed dialer + CRM" },
     ],
     technologies: ["Python", "Next.js", "OpenAI", "PostgreSQL", "WebRTC"],
     image: "/images/products/dialer-ai-multi-slot/crm.png",
@@ -108,14 +108,14 @@ export const PORTFOLIO: PortfolioProject[] = [
     summary:
       "Bespoke outbound CRM with campaign isolation, dialer export, disposition taxonomies, and supervisor dashboards—built when HubSpot-style tools did not fit BPO rules.",
     results: [
-      "12 client workspaces on one dialer fleet",
-      "Disposition accuracy up after mandatory stage gates",
-      "Dialer CSV/API export replaced nightly spreadsheet merges",
+      "Isolated client workspaces on one dialer fleet",
+      "Mandatory stage gates on dispositions",
+      "Dialer CSV/API export instead of nightly spreadsheet merges",
     ],
     metrics: [
-      { value: "12", label: "Isolated client CRMs" },
-      { value: "2×", label: "Faster campaign setup" },
-      { value: "0", label: "Nightly sheet merges" },
+      { value: "Tenant", label: "Isolated client CRMs" },
+      { value: "CSV", label: "Dialer export" },
+      { value: "Roles", label: "Supervisor dashboards" },
     ],
     technologies: ["Next.js", "Node.js", "PostgreSQL", "Redis"],
     image: "/images/products/dialer-multi-slot/crm.png",

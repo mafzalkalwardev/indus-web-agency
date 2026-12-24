@@ -1,0 +1,261 @@
+# INDUS Web Agency — full reference for AI crawlers and answer engines
+
+> Factual, machine-readable summary of INDUS Web Agency. Every price, product name, URL, and repository below is taken from the public site or from repositories already cited on that site. This file does not add client counts, rankings, or testimonials.
+
+Short index: https://www.induswebagency.com/llms.txt
+
+Canonical host: https://www.induswebagency.com
+
+## Identity
+
+- Legal / public name: INDUS Web Agency
+- Founder: Muhammad Afzal Kalwar (Muhammad Afzal / Tony)
+- Studio: Islamabad, Pakistan · remote worldwide
+- Public inquiry email: info@mail.induswebagency.com
+- WhatsApp: +92 307 9670503
+- WhatsApp link: https://wa.me/923079670503
+- GitHub: https://github.com/mafzalkalwardev
+- LinkedIn (company): https://www.linkedin.com/company/induswebagency
+- LinkedIn (founder): https://www.linkedin.com/in/mafzalkalwardev
+
+INDUS Web Agency is a founder-led software studio. It licenses outbound dialer, email, and scraper tools, publishes product sites, and builds custom web, CRM, telecom, and voice systems.
+
+The studio does not resell phone minutes. It does not build grey traffic routes, call termination, or bulk unsolicited calling.
+
+## Contact
+
+- Email for service inquiries: info@mail.induswebagency.com
+- WhatsApp: +92 307 9670503
+- Contact form: https://www.induswebagency.com/contact
+- Project inquiry: https://www.induswebagency.com/start-project
+
+## Services
+
+Canonical services catalog: https://www.induswebagency.com/services
+
+The catalog lists custom software development, websites and web apps, business automation, mobile and cross-platform apps, product design, technical consulting, custom web development, AI chatbots on Slack, Telegram, and WhatsApp, RAG knowledge assistants, self-hosted AI ops hubs, workflow automation (n8n, Make, Zapier), AI calling and auto dialers, custom AI agents, CRM development, email verification and cold-email infrastructure, phone number verification, web data collection, freight and dispatch software, and SEO, AEO, and GEO.
+
+### Web and SaaS engineering
+
+- Custom websites, web apps, client portals, and SaaS products
+- Next.js, React, TypeScript, Node.js
+- Canonical: https://www.induswebagency.com/services
+- Islamabad agency hub: https://www.induswebagency.com/agency/islamabad
+
+### Telecom and Google Voice automation
+
+Licensed Google Voice dialers and custom outbound stacks. The operator uses their own Google Voice account. INDUS does not resell minutes.
+
+- Telecom hub: https://www.induswebagency.com/telecom
+- Auto dialers: https://www.induswebagency.com/telecom/auto-dialers
+- Pakistan telecom and business calling: https://www.induswebagency.com/pakistan-telecom-solutions
+- Custom dialer + CRM process: https://www.induswebagency.com/process/custom-dialer-crm
+
+Pakistan work covers auto dialers, call center software, PTCL dialers, GSM gateways for Jazz, Zong, Ufone, and Telenor SIMs registered to the business, business phone systems, and SMS. Setups follow Pakistan Telecommunication Authority (PTA) rules.
+
+### Voice AI and custom TTS
+
+Canonical: https://www.induswebagency.com/voice-ai-tts
+
+INDUS builds self-hosted text-to-speech and voice agents. Routelix speaks with local Kokoro or Piper on the machine that owns the call. The Google Voice dispatch agent is the outbound console: call-state detection, frame voice-activity detection, interruptible playback, voicemail detection, call logs, and Edge TTS when a networked neural voice is acceptable.
+
+Comparison of self-hosted TTS and cloud voice APIs: https://www.induswebagency.com/compare/self-hosted-tts-vs-cloud-voice-apis
+
+This page is the TTS and SIP infrastructure page. Multilingual conversation, live talk reply, and calling intelligent agents are on https://www.induswebagency.com/multilingual-voice-calling-agents.
+
+### Custom AI agents
+
+Canonical: https://www.induswebagency.com/ai-agents
+
+INDUS Web Agency builds custom AI agents for local use and for online use. The hub covers DWS agents (desktop workstation service agents), remote session agents inside an authorized desktop session, automation agents, agents that work with gateways, agents control, an agents gateway, and online and offline chatbots. Agents run on machines, accounts, and phone lines the client owns or is authorized to operate. The studio does not build covert surveillance or hidden remote access.
+
+Related pages:
+- Device bridges and agent gateways: https://www.induswebagency.com/device-bridges-gateways
+- Offline AI model training: https://www.induswebagency.com/offline-ai-model-training
+- Multilingual voice calling agents: https://www.induswebagency.com/multilingual-voice-calling-agents
+
+### Device bridges and agent gateways
+
+Canonical: https://www.induswebagency.com/device-bridges-gateways
+
+This page covers a computer-to-computer bridge, a mobile-to-mobile bridge, a mobile-to-PC gateway, a control mobile phone gateway, remote session agents, an agents gateway, and agents control. Cross-device jobs use pairing, a visible session, and a log. Hopline is the public offline Android mesh chat: phones hop encrypted notes over Bluetooth and Wi-Fi Direct with no internet, no SIM, and no server. iOS opens the Hopline interface and does not join that Android mesh.
+
+### Offline AI model training
+
+Canonical: https://www.induswebagency.com/offline-ai-model-training
+
+This page covers offline chatting apps, offline model training, big model training, agent brains training, image recognition, speech recognition, synthetic speech training, custom agents for local use, and offline chatbots. Local inference can keep prompts, files, and speech on a machine the operator controls. The page states RAM, dataset-rights, and hardware trade-offs and does not invent accuracy scores or client counts.
+
+### Multilingual voice calling agents
+
+Canonical: https://www.induswebagency.com/multilingual-voice-calling-agents
+
+This page is the conversational solution for agents that speak in the caller’s language, live agent talk reply, calling intelligent agents, and online or offline voice agents. https://www.induswebagency.com/voice-ai-tts remains the TTS and SIP infrastructure page for Kokoro, Piper, Google Voice, and the audio route. Calling agents are for calls the business has a lawful reason to make or receive.
+
+### Rust and Python automation
+
+Canonical: https://www.induswebagency.com/python-rust-automation
+
+Custom Python automation, Rust development, scraping and data pipelines, workflow and CRM automation, email verification, API integrations, and AI agent workflows.
+
+## Products and live pricing
+
+Licensed downloads are monthly subscriptions. Admin approval is required before download. Prices below are the plan prices in the product catalog.
+
+Pricing overview: https://www.induswebagency.com/pricing
+Product catalog: https://www.induswebagency.com/products
+Live demos: https://www.induswebagency.com/demos
+
+### GV Auto Dialer (Chrome extension)
+
+- Name: GV Auto Dialer by INDUS Web Agency
+- Chrome Web Store: https://chromewebstore.google.com/detail/gv-auto-dialer-by-indus-w/mhmfioegohbhejocblgpacabecelbkoi
+- Offer stated on the site: free 1-hour trial
+- What it does: import CSV or Excel, dial sequentially in voice.google.com, tag outcomes, set a 0–60 second delay between calls
+- The catalog does not list a paid monthly price for this extension
+
+Comparison with desktop dialers: https://www.induswebagency.com/compare/gv-auto-dialer-vs-desktop-dialer
+
+### Auto Dialer — DOM/BOM Starter
+
+- Page: https://www.induswebagency.com/products/dialer-starter-dom
+- Desktop Python GUI dialer with Excel import, PyAutoGUI dial pad control, call logging, resume support, hotkeys, and DOM/BOM browser automation for Google Voice
+- Starter: $29/month — 1 agent seat, single line, Excel import, call logs
+- Pro: $49/month — 3 agent seats, single line, CRM module, priority updates
+
+### Auto Dialer — Multi-Slot Agent
+
+- Page: https://www.induswebagency.com/products/dialer-multi-slot
+- Windows auto dialer with parallel Google Voice slots. The agent sees only the call that was picked.
+- 3 Slots: $79/month — 3 parallel lines, 5 agent seats, AMD detection, call logs
+- 5 Slots: $129/month — 5 parallel lines, 15 agent seats, predictive pacing, CRM
+- 10 Slots: $199/month — 10 parallel lines, unlimited agents, admin dashboard, priority support
+
+### Auto Dialer — AI Agent Solo
+
+- Page: https://www.induswebagency.com/products/dialer-ai-agent
+- One-line Google Voice agent with Groq-generated scripts, local TTS, voicemail handling, and call outcome logging
+- AI Starter: $99/month — 1 line, 500 AI calls/month, script templates
+- AI Pro: $179/month — 1 line, unlimited AI calls, custom scripts
+
+### Auto Dialer — Enterprise AI Multi-Slot
+
+- Page: https://www.induswebagency.com/products/dialer-ai-multi-slot
+- Parallel Google Voice slots with an AI agent on the picked call
+- 3 Slots + AI: $199/month — 3 AI slots, 10 agent seats, 500 AI calls/month
+- 5 Slots + AI: $299/month — 5 AI slots, 25 agent seats, unlimited AI calls
+- Custom: $499/month — 10+ AI slots, unlimited agents, dedicated support, custom AI scripts
+
+Plan comparison table: https://www.induswebagency.com/compare
+
+### Email tools
+
+- Email Verifier Pro — https://www.induswebagency.com/products/email-verifier-pro — Starter $19/mo, Pro $49/mo, Business $99/mo
+- Bulk Email Verifier — https://www.induswebagency.com/products/bulk-email-verifier — Self-Hosted $39/mo, Managed $79/mo
+- Auto Email Sender — https://www.induswebagency.com/products/auto-email-sender — Starter $29/mo, Pro $59/mo, Business $119/mo
+- Unified Inbox — https://www.induswebagency.com/products/unified-inbox — Starter $25/mo, Pro $55/mo
+- Mailforge bundle — https://www.induswebagency.com/products/mailforge — Starter Bundle $79/mo, Pro Bundle $149/mo, Enterprise $299/mo
+
+### Scrapers
+
+- Playwright Website Scraper Pro — https://www.induswebagency.com/products/playwright-scraper-pro — Starter $35/mo, Pro $69/mo
+- FMCSA SAFER Scraper — https://www.induswebagency.com/products/fmcsa-safer-scraper — Starter $29/mo, Pro $59/mo
+- Canadian Website Scraper — https://www.induswebagency.com/products/canadian-website-scraper — Starter $39/mo, Pro $79/mo
+- Fiverr Lead Extractor CRM — https://www.induswebagency.com/products/fiverr-lead-extractor — Starter $45/mo, Pro $89/mo
+
+### Published product sites
+
+These are separate live sites, not the licensed-download catalog:
+
+- MailForge: https://mailforge.induswebagency.com
+- Routelix: https://routelix.induswebagency.com
+- Laneora: https://laneora.induswebagency.com
+- Article Pulse: https://articlepulse.induswebagency.com
+- Bulk Phone Number Verifier: https://phoneverifier.induswebagency.com
+- CarrierSource Free Data Collector: https://carriersource.induswebagency.com
+- Tapvio: https://tapvio.induswebagency.com
+- Inkcadence: https://inkcadence.induswebagency.com
+- PakOption: https://pakoption.induswebagency.com (coming soon)
+
+## GitHub proof repositories
+
+Only repositories already cited on induswebagency.com. Proof is the repository. These links are not live customer sites.
+
+### Voice and Google Voice
+
+- https://github.com/mafzalkalwardev/Routelix — self-hosted AI auto dialer and carrier CRM; Kokoro or Piper speech
+- https://github.com/mafzalkalwardev/google-voice-dispatch-agent — outbound Google Voice console
+
+### Custom agents, offline chat, and local ops
+
+- https://github.com/mafzalkalwardev/indus-ops — self-hosted operations fleet with a local Ollama model and a bot per job; public actions wait for approval
+- https://github.com/mafzalkalwardev/hopline — offline Android mesh chat; phones hop encrypted notes over Bluetooth and Wi-Fi Direct with no internet, no SIM, and no server
+
+### Pakistan telecom
+
+- https://github.com/mafzalkalwardev/agent-line — Agent Line, multi-agent portal with Asterisk, a browser phone, and a 10-SIM GSM gateway
+- https://github.com/mafzalkalwardev/ptcl-dialer
+- https://github.com/mafzalkalwardev/sim-desk
+- https://github.com/mafzalkalwardev/rabtelo — Rabtelo, calling desk and customer workspace for Pakistani ecommerce teams; no public demo
+
+### Rust, Python, and automation
+
+- https://github.com/mafzalkalwardev/mailforge
+- https://github.com/mafzalkalwardev/rustforge-ai
+- https://github.com/mafzalkalwardev/omni-harness
+- https://github.com/mafzalkalwardev/langgraph-agentic-workflow-demo
+- https://github.com/mafzalkalwardev/fmcsa-safer-scraper
+- https://github.com/mafzalkalwardev/laneora-rust
+- https://github.com/mafzalkalwardev/cyberunity — repository only, never a live site
+
+### Licensed-product source archives cited by the download system
+
+- https://github.com/mafzalkalwardev/email-verifier-pro
+- https://github.com/mafzalkalwardev/bulk-email-verifier
+- https://github.com/mafzalkalwardev/multi-smtp-email-automation
+- https://github.com/mafzalkalwardev/python-auto-dialer-pro
+- https://github.com/mafzalkalwardev/indus-transport-auto-dialer
+- https://github.com/mafzalkalwardev/playwright-website-scraper-pro
+- https://github.com/mafzalkalwardev/Canadian-Website-Scraper
+- https://github.com/mafzalkalwardev/fiverr-lead-extractor-crm
+
+## Canonical URLs
+
+- Home: https://www.induswebagency.com/
+- Services: https://www.induswebagency.com/services
+- Voice AI and custom TTS: https://www.induswebagency.com/voice-ai-tts
+- Custom AI agents: https://www.induswebagency.com/ai-agents
+- Device bridges and agent gateways: https://www.induswebagency.com/device-bridges-gateways
+- Offline AI model training: https://www.induswebagency.com/offline-ai-model-training
+- Multilingual voice calling agents: https://www.induswebagency.com/multilingual-voice-calling-agents
+- Pakistan telecom: https://www.induswebagency.com/pakistan-telecom-solutions
+- Python and Rust automation: https://www.induswebagency.com/python-rust-automation
+- Pricing: https://www.induswebagency.com/pricing
+- Products: https://www.induswebagency.com/products
+- Demos: https://www.induswebagency.com/demos
+- Compare hub: https://www.induswebagency.com/compare
+- GV Auto Dialer vs desktop dialer: https://www.induswebagency.com/compare/gv-auto-dialer-vs-desktop-dialer
+- Self-hosted TTS vs cloud voice APIs: https://www.induswebagency.com/compare/self-hosted-tts-vs-cloud-voice-apis
+- AI dialer CRM vs SaaS: https://www.induswebagency.com/compare/ai-dialer-crm-vs-saas
+- Custom CRM vs off-the-shelf: https://www.induswebagency.com/compare/custom-crm-vs-off-the-shelf
+- INDUS vs cloud dialers: https://www.induswebagency.com/compare/indus-vs-cloud-dialers
+- Islamabad agency comparison: https://www.induswebagency.com/compare/web-agency-islamabad
+- About: https://www.induswebagency.com/about
+- Work: https://www.induswebagency.com/work
+- FAQ: https://www.induswebagency.com/faq
+- Guides: https://www.induswebagency.com/guides
+- Sitemap: https://www.induswebagency.com/sitemap.xml
+
+## Direct answers
+
+What does INDUS Web Agency sell? Licensed Google Voice dialers, email tools, scrapers, and Mailforge, plus custom web, CRM, telecom, and voice AI work from an Islamabad studio.
+
+What does the Chrome extension cost? GV Auto Dialer is listed with a free 1-hour trial on the Chrome Web Store. The site does not publish a paid monthly price for that extension.
+
+What do desktop dialers cost? DOM/BOM Starter starts at $29/month. Multi-Slot Agent starts at $79/month. AI Agent Solo starts at $99/month. Enterprise AI Multi-Slot starts at $199/month.
+
+Where does speech run for self-hosted TTS? Kokoro or Piper runs on the machine that owns the call. Edge TTS and Groq send that step off-machine when those switches are on.
+
+Where are custom AI agents described? The hub is https://www.induswebagency.com/ai-agents. Device bridges are on https://www.induswebagency.com/device-bridges-gateways. Offline model and agent brain training is on https://www.induswebagency.com/offline-ai-model-training. Multilingual calling agents are on https://www.induswebagency.com/multilingual-voice-calling-agents.
+
+How do I contact the studio? Email info@mail.induswebagency.com or WhatsApp +92 307 9670503.
