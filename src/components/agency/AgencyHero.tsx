@@ -64,8 +64,8 @@ export function AgencyHero() {
 
           <div className="mt-14 grid max-w-lg grid-cols-3 gap-6 border-t border-white/10 pt-8">
             {[
-              ["50+", "Projects shipped"],
               ["13", "Licensed products"],
+              ["4", "Dialer tiers"],
               ["24h", "Response time"],
             ].map(([v, l]) => (
               <div key={l}>

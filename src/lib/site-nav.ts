@@ -53,6 +53,8 @@ export const RESOURCE_NAV = [
   { href: "/telecom/verticals/insurance", label: "Insurance vertical", hint: "Dialer + CRM" },
   { href: "/telecom/crm-types", label: "CRM types", hint: "Telecom taxonomy" },
   { href: "/compare/indus-vs-cloud-dialers", label: "vs cloud dialers", hint: "Orum/Mojo-style" },
+  { href: "/compare/gv-auto-dialer-vs-desktop-dialer", label: "Chrome vs desktop dialer", hint: "GV Auto Dialer" },
+  { href: "/compare/self-hosted-tts-vs-cloud-voice-apis", label: "TTS vs cloud APIs", hint: "Voice architecture" },
   { href: "/tools/dialer-calculator", label: "Dialer calculator", hint: "Free tool" },
   { href: "/resources/dialer-guide", label: "Comparison guide", hint: "Free download" },
 ] as const;

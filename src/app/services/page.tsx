@@ -6,9 +6,10 @@ import { Button } from "@/components/ui/button";
 import { href } from "@/lib/paths";
 import { ServicesPageContent } from "@/components/agency/ServicesPageContent";
 import { FeaturedServiceBand } from "@/components/services/ServiceLanding";
+import { DirectAnswers } from "@/components/seo/DirectAnswers";
 import { FaqSection } from "@/components/seo/FaqSection";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { AGENCY_SERVICES, SERVICE_FAQS } from "@/lib/agency-services";
+import { AGENCY_SERVICES, SERVICE_DIRECT_ANSWERS, SERVICE_FAQS } from "@/lib/agency-services";
 import { breadcrumbJsonLd, faqPageJsonLd, serviceOfferCatalogJsonLd } from "@/lib/schema";
 import { pageSocialMeta } from "@/lib/seo-meta";
 
@@ -56,7 +57,7 @@ export default function ServicesPage() {
         description: service.description,
       })),
     }),
-    faqPageJsonLd([...SERVICE_FAQS]),
+    faqPageJsonLd([...SERVICE_DIRECT_ANSWERS, ...SERVICE_FAQS]),
   ];
 
   return (
@@ -86,6 +87,20 @@ export default function ServicesPage() {
         </div>
       </section>
       <FeaturedServiceBand />
+      <section className="mx-auto max-w-3xl px-5 pt-4 sm:px-8">
+        <DirectAnswers items={SERVICE_DIRECT_ANSWERS} className="mt-4" />
+        <p className="mt-8 text-sm leading-relaxed text-muted">
+          Compare architectures on{" "}
+          <Link href={href("/compare/self-hosted-tts-vs-cloud-voice-apis")} className="font-semibold text-cyan-700 hover:underline">
+            self-hosted TTS vs cloud voice APIs
+          </Link>
+          , or read{" "}
+          <Link href={href("/voice-ai-tts")} className="font-semibold text-cyan-700 hover:underline">
+            voice AI and custom TTS
+          </Link>
+          .
+        </p>
+      </section>
       <ServicesPageContent />
       <section className="mx-auto max-w-7xl px-5 pb-20 sm:px-8">
         <FaqSection faqs={[...SERVICE_FAQS]} />
