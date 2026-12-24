@@ -233,6 +233,80 @@ export function serviceLandingJsonLd(opts: {
   };
 }
 
+/** Service, optional SoftwareApplication, FAQ, and breadcrumbs for a cluster page. */
+export function clusterPageJsonLd(opts: {
+  serviceName: string;
+  description: string;
+  path: string;
+  serviceType: string;
+  knowsAbout: string[];
+  services: { name: string; description: string }[];
+  breadcrumbs: { name: string; path: string }[];
+  faqs: FaqItem[];
+  software?: {
+    name: string;
+    description: string;
+    applicationCategory: string;
+    operatingSystem: string;
+  };
+}) {
+  const url = absoluteCanonical(opts.path);
+  const graph: object[] = [
+    withoutContext(breadcrumbJsonLd(opts.breadcrumbs)),
+    {
+      "@type": "Service",
+      "@id": `${url}#service`,
+      name: opts.serviceName,
+      serviceType: opts.serviceType,
+      description: opts.description,
+      url,
+      areaServed: pakistanAndInternationalAreaServed(),
+      provider: {
+        "@type": "Organization",
+        name: SITE_SEO.name,
+        url: SITE_CONTACT.siteUrl,
+      },
+      knowsAbout: opts.knowsAbout,
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: opts.serviceName,
+        itemListElement: opts.services.map((service) => ({
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: service.name,
+            description: service.description,
+          },
+        })),
+      },
+    },
+  ];
+
+  if (opts.software) {
+    graph.push({
+      "@type": "SoftwareApplication",
+      "@id": `${url}#software`,
+      name: opts.software.name,
+      description: opts.software.description,
+      url,
+      applicationCategory: opts.software.applicationCategory,
+      operatingSystem: opts.software.operatingSystem,
+      provider: {
+        "@type": "Organization",
+        name: SITE_SEO.name,
+        url: SITE_CONTACT.siteUrl,
+      },
+    });
+  }
+
+  graph.push(withoutContext(faqPageJsonLd(opts.faqs)));
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": graph,
+  };
+}
+
 export function howToJsonLd(opts: {
   name: string;
   description: string;

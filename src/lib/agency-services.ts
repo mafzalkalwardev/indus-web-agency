@@ -162,6 +162,18 @@ export const AGENCY_SERVICES: AgencyService[] = [
     landingLabel: "Voice AI and custom TTS",
   },
   {
+    id: "custom-ai-agents",
+    title: "Custom AI agents",
+    tagline: "Local and online, with operator control",
+    description:
+      "Custom AI agents for local workstations and online channels, including DWS agents, automation agents, gateways, and online or offline chatbots.",
+    deliverables: ["DWS and automation agents", "Agents gateway", "Online and offline chatbots"],
+    icon: Bot,
+    technologies: ["Local LLM", "Gateways", "Chatbots"],
+    landingPath: "/ai-agents",
+    landingLabel: "Custom AI agents",
+  },
+  {
     id: "crm-development",
     title: "CRM development",
     tagline: "Including carrier and dispatch desks",
@@ -231,7 +243,7 @@ export const AGENCY_SERVICES: AgencyService[] = [
 export const SERVICE_DIRECT_ANSWERS = [
   {
     q: "What services does INDUS Web Agency offer?",
-    a: "INDUS Web Agency builds custom software, websites, AI chatbots, RAG assistants, workflow automation, auto dialers, CRMs, email and phone verification, data collection, freight software, and SEO, AEO, and GEO pages. Dedicated pages cover Pakistan business calling, Rust and Python automation, and voice AI with custom text-to-speech.",
+    a: "INDUS Web Agency builds custom software, websites, AI chatbots, RAG assistants, workflow automation, auto dialers, CRMs, email and phone verification, data collection, freight software, and SEO, AEO, and GEO pages. Dedicated pages cover Pakistan business calling, Rust and Python automation, voice AI with custom text-to-speech, custom AI agents, device bridges, offline model training, and multilingual calling agents.",
   },
   {
     q: "Does INDUS build Google Voice automation and voice AI?",
@@ -259,6 +271,10 @@ export const SERVICE_FAQS = [
   {
     q: "What do SEO, AEO, and GEO mean here?",
     a: "SEO is classic search visibility, AEO is visibility in answer engines, and GEO is geographic relevance. The work is page structure, metadata, and copy. This page does not quote rankings or traffic.",
+  },
+  {
+    q: "Do you build custom AI agents, device gateways, and offline models?",
+    a: "Yes. The custom AI agents hub covers DWS agents, automation agents, and online or offline chatbots. Device bridges, offline model training, and multilingual calling agents each have their own page.",
   },
 ] as const;
 
