@@ -4,6 +4,7 @@ export interface ComparisonRow {
   feature: string;
   left: string;
   right: string;
+  extra?: string;
 }
 
 export interface ComparisonPage {
@@ -16,13 +17,17 @@ export interface ComparisonPage {
   eyebrow: string;
   leftLabel: string;
   rightLabel: string;
+  extraLabel?: string;
   answer: string;
   who: string;
   verdict: string;
   rows: ComparisonRow[];
-  relatedLinks: { href: string; label: string }[];
+  relatedLinks: { href: string; label: string; external?: boolean }[];
   faqs: FaqItem[];
   publishedAt: string;
+  /** 40–60 word answers under question H2s. */
+  directAnswers?: FaqItem[];
+  pickGuidance?: { title: string; body: string }[];
 }
 
 export const COMPARISONS: ComparisonPage[] = [
@@ -81,7 +86,7 @@ export const COMPARISONS: ComparisonPage[] = [
     ],
     relatedLinks: [
       { href: "/telecom/use-cases/ai-custom-dialer-crm", label: "AI custom dialer + CRM use case" },
-      { href: "/work/ai-custom-dialer-crm", label: "Metric case study" },
+      { href: "/work/ai-custom-dialer-crm", label: "AI dialer + CRM case study" },
       { href: "/compare", label: "INDUS plan comparison" },
       { href: "/start-project", label: "Start a hybrid project" },
     ],
@@ -310,6 +315,224 @@ export const COMPARISONS: ComparisonPage[] = [
       },
     ],
     publishedAt: "2026-04-26",
+  },
+  {
+    slug: "gv-auto-dialer-vs-desktop-dialer",
+    title: "GV Auto Dialer vs Desktop DOM/BOM Starter and Multi-Slot Agent",
+    metaTitle: "GV Auto Dialer vs Desktop Dialer — Comparison",
+    description:
+      "Compare GV Auto Dialer Chrome Extension with Auto Dialer DOM/BOM Starter and Multi-Slot Agent: trial, pricing, parallel slots, and which Google Voice dialer to pick.",
+    primaryKeyword: "GV Auto Dialer vs desktop dialer",
+    secondaryKeywords: [
+      "GV Auto Dialer Chrome extension",
+      "DOM BOM Starter dialer",
+      "Multi-Slot Agent Google Voice",
+      "Chrome extension vs Windows dialer",
+    ],
+    eyebrow: "Chrome extension vs desktop dialer",
+    leftLabel: "GV Auto Dialer (Chrome)",
+    rightLabel: "DOM/BOM Starter",
+    extraLabel: "Multi-Slot Agent",
+    answer:
+      "GV Auto Dialer is a Chrome extension that dials sequentially in voice.google.com after a free 1-hour trial. Auto Dialer — DOM/BOM Starter is a Windows desktop dialer from $29/month. Auto Dialer — Multi-Slot Agent is the Windows plan for parallel Google Voice slots, from $79/month.",
+    who: "Operators choosing between the Chrome Web Store extension and the licensed Windows dialers on the INDUS pricing page.",
+    verdict:
+      "Install GV Auto Dialer to try sequential browser dialing. License DOM/BOM Starter for a single-line desktop workflow. License Multi-Slot Agent when one agent needs parallel Google Voice lines and should only handle the picked call.",
+    rows: [
+      {
+        feature: "Where it runs",
+        left: "Chrome extension on voice.google.com",
+        right: "Windows desktop app (Python, PyQt6)",
+        extra: "Windows desktop app (Python, PyQt6)",
+      },
+      {
+        feature: "How dialing works",
+        left: "Sequential dialing in the browser",
+        right: "Single line, DOM/BOM and PyAutoGUI",
+        extra: "3, 5, or 10 parallel Google Voice slots",
+      },
+      {
+        feature: "List import",
+        left: "CSV or Excel",
+        right: "Excel contact import",
+        extra: "Campaign lists on the licensed app",
+      },
+      {
+        feature: "Pacing and outcomes",
+        left: "0–60 second delay; outcome tagging",
+        right: "Call logging and CSV export",
+        extra: "Agent sees only the picked call; AMD",
+      },
+      {
+        feature: "Price on this site",
+        left: "Free 1-hour trial on the Chrome Web Store",
+        right: "Starter $29/mo · Pro $49/mo",
+        extra: "3 slots $79/mo · 5 slots $129/mo · 10 slots $199/mo",
+      },
+      {
+        feature: "Best fit",
+        left: "Try sequential Google Voice dialing in Chrome",
+        right: "One-line desktop calling with Excel and logs",
+        extra: "Parallel lines; agent handles the live pickup",
+      },
+    ],
+    relatedLinks: [
+      { href: "/pricing", label: "Software pricing" },
+      {
+        href: "https://chromewebstore.google.com/detail/gv-auto-dialer-by-indus-w/mhmfioegohbhejocblgpacabecelbkoi",
+        label: "GV Auto Dialer on the Chrome Web Store",
+        external: true,
+      },
+      { href: "/products/dialer-starter-dom", label: "DOM/BOM Starter product page" },
+      { href: "/products/dialer-multi-slot", label: "Multi-Slot Agent product page" },
+      { href: "/compare", label: "All dialer plans" },
+    ],
+    faqs: [
+      {
+        q: "Is GV Auto Dialer the same product as DOM/BOM Starter?",
+        a: "No. GV Auto Dialer is the Chrome extension. DOM/BOM Starter is the licensed Windows desktop dialer. Multi-Slot Agent is a separate Windows plan for parallel slots.",
+      },
+      {
+        q: "Where do I see desktop dialer prices?",
+        a: "On /pricing and on each product page. DOM/BOM Starter starts at $29/month. Multi-Slot Agent starts at $79/month for 3 slots.",
+      },
+    ],
+    publishedAt: "2026-12-24",
+    directAnswers: [
+      {
+        q: "What is GV Auto Dialer by INDUS Web Agency?",
+        a: "GV Auto Dialer is a Chrome extension from INDUS Web Agency. It offers a free 1-hour trial, imports a CSV or Excel list, dials contacts sequentially in voice.google.com, tags each outcome, and waits 0 to 60 seconds between calls. It runs in Chrome on the operator’s Google Voice session. It is not the Windows desktop dialer line.",
+      },
+      {
+        q: "What is Auto Dialer — DOM/BOM Starter?",
+        a: "Auto Dialer — DOM/BOM Starter is a licensed Windows desktop dialer. It loads Excel contacts, drives the Google Voice dial pad with PyAutoGUI, and uses DOM/BOM browser automation. The Starter plan is $29 a month for one agent seat and a single line. The Pro plan is $49 a month and adds a CRM module. It is not a Chrome extension.",
+      },
+      {
+        q: "What is Auto Dialer — Multi-Slot Agent?",
+        a: "Auto Dialer — Multi-Slot Agent is a Windows dialer that runs parallel Google Voice slots. The agent sees only the call that was picked. Plans are $79 a month for 3 slots, $129 for 5 slots, and $199 for 10 slots. AMD voicemail detection is included. It is a licensed download after admin approval, not a Chrome Web Store extension.",
+      },
+      {
+        q: "Which dialer should I pick?",
+        a: "Pick GV Auto Dialer to try sequential calling in voice.google.com from Chrome. Pick DOM/BOM Starter for a single-line Windows desktop workflow with Excel import and call logs. Pick Multi-Slot Agent when one agent needs parallel Google Voice lines and should only handle the picked call. Desktop prices are listed on the pricing page.",
+      },
+    ],
+    pickGuidance: [
+      {
+        title: "Pick GV Auto Dialer",
+        body: "You want a Chrome Web Store install, a free 1-hour trial, CSV or Excel import, sequential dialing in voice.google.com, outcome tags, and a 0–60 second delay. You do not need a Windows desktop license for that trial.",
+      },
+      {
+        title: "Pick DOM/BOM Starter",
+        body: "You want a licensed Windows app, Excel import, PyAutoGUI dial pad control, call logs, and a single Google Voice line. Starter is $29/month. Pro is $49/month and adds a CRM module.",
+      },
+      {
+        title: "Pick Multi-Slot Agent",
+        body: "You want parallel Google Voice slots, AMD, and an agent view that shows only the picked call. Plans start at $79/month for 3 slots, then $129 for 5 slots and $199 for 10 slots.",
+      },
+    ],
+  },
+  {
+    slug: "self-hosted-tts-vs-cloud-voice-apis",
+    title: "Self-Hosted TTS vs Cloud Voice APIs for Outbound Agents",
+    metaTitle: "Self-Hosted TTS vs Cloud Voice APIs",
+    description:
+      "Compare self-hosted Kokoro and Piper TTS with cloud TTS APIs for outbound voice agents: cost structure, latency path, voice files, privacy, and operations.",
+    primaryKeyword: "self-hosted TTS vs cloud TTS",
+    secondaryKeywords: [
+      "Kokoro vs cloud TTS",
+      "Piper TTS outbound calling",
+      "on-prem voice agent TTS",
+      "cloud text to speech API calling",
+    ],
+    eyebrow: "Voice architecture comparison",
+    leftLabel: "Self-hosted Kokoro / Piper",
+    rightLabel: "Cloud TTS APIs",
+    answer:
+      "Self-hosted TTS loads Kokoro or Piper on the machine that owns the call, so that speech step is not billed per minute by a TTS vendor. Cloud TTS APIs send text to a provider and typically charge per character or per minute. INDUS uses both patterns: local engines on Routelix, and Edge TTS on the dispatch agent when a networked neural voice is acceptable.",
+    who: "Teams building outbound voice agents or high-volume calling who must choose where speech is synthesized, where audio lives, and who operates the voice stack.",
+    verdict:
+      "Choose self-hosted Kokoro or Piper when speech must stay on a machine you control and you can run that host. Choose a cloud TTS API when you want a vendor voice and accept a network hop plus a usage bill. Many INDUS builds keep local TTS as the default and treat Edge TTS or Groq as optional switches.",
+    rows: [
+      {
+        feature: "Cost structure",
+        left: "You pay for the computer that runs the model. No per-minute TTS vendor bill for that step.",
+        right: "Typically billed per character, per minute, or by API usage on the provider account.",
+      },
+      {
+        feature: "Latency path",
+        left: "Synthesis stays on the local machine. Short repeated lines can be cached before the dial.",
+        right: "Each request needs a network hop to the provider, then audio comes back to the call.",
+      },
+      {
+        feature: "Voice customization",
+        left: "Kokoro voice id, speed, and pauses. Piper ONNX file plus length and noise settings.",
+        right: "Vendor voice list. The dispatch agent names en-US-GuyNeural when Edge TTS is on.",
+      },
+      {
+        feature: "Privacy and residency",
+        left: "Speech can stay on the PC or server you control when local engines are selected.",
+        right: "Text or audio leaves the machine for that synthesis step.",
+      },
+      {
+        feature: "Operations",
+        left: "You host models, audio devices, and updates. Offline use is possible for local engines.",
+        right: "The vendor runs the model. You need network access, keys, and quota.",
+      },
+      {
+        feature: "INDUS reference",
+        left: "Routelix: Kokoro or Piper on the machine that owns the call.",
+        right: "Google Voice dispatch agent: Edge TTS when a networked neural voice is acceptable.",
+      },
+    ],
+    relatedLinks: [
+      { href: "/voice-ai-tts", label: "Voice AI and custom TTS" },
+      { href: "/services", label: "Agency services" },
+      { href: "/products/dialer-ai-agent", label: "AI Agent Solo" },
+      { href: "/start-project", label: "Start a voice project" },
+    ],
+    faqs: [
+      {
+        q: "Does self-hosted TTS remove every cloud dependency?",
+        a: "Not always. Local Kokoro or Piper keeps that speech step on the machine. Speech-to-text, the reply model, or Edge TTS can still be network services if those switches are on.",
+      },
+      {
+        q: "Does this page publish latency benchmarks?",
+        a: "No. The architectural difference is local synthesis versus a network hop. There is no millisecond service level here. A test call on your own audio route is the check.",
+      },
+    ],
+    publishedAt: "2026-12-24",
+    directAnswers: [
+      {
+        q: "What is self-hosted TTS for an outbound voice agent?",
+        a: "Self-hosted TTS loads a voice model from disk and plays audio on the computer that owns the call. INDUS reference builds use Kokoro, with a voice id such as af_heart, and Piper, which loads one ONNX file. That speech step does not add a per-minute third-party TTS bill. You still pay for the machine and the phone line.",
+      },
+      {
+        q: "What are cloud voice APIs in this comparison?",
+        a: "Cloud voice APIs synthesize speech on a provider’s servers. Text leaves your machine, audio returns over the network, and the provider typically bills per character or per minute. In the INDUS dispatch agent, Edge TTS is that kind of networked neural voice, including en-US-GuyNeural. Groq is a separate API account when it is enabled for speech-to-text or replies.",
+      },
+      {
+        q: "How do cost and operations differ?",
+        a: "Self-hosted TTS shifts cost to hardware, setup, and whoever keeps the model and audio route working. Cloud TTS shifts cost to usage fees and account limits, and the vendor runs the model. High-volume calling makes the per-minute API bill the line item local engines are meant to avoid. This page does not invent a dollar-per-hour savings figure.",
+      },
+      {
+        q: "How do latency, privacy, and voice control differ?",
+        a: "Local Kokoro or Piper avoids the network hop that a cloud TTS request needs. Short repeated lines can be synthesized before the dial and played from a cache. Cloud APIs add that hop and send text off-machine. Local voice control is a file and settings. Cloud control is the vendor voice list. No millisecond guarantee is published here.",
+      },
+      {
+        q: "Which option should an outbound calling team use?",
+        a: "Use self-hosted Kokoro or Piper when speech must stay on a machine you control and you can operate that host. Use a cloud TTS API when a vendor neural voice matters more than keeping that step local. INDUS voice work is described on the voice AI page, and custom engineering is scoped from the services catalog.",
+      },
+    ],
+    pickGuidance: [
+      {
+        title: "Pick self-hosted Kokoro or Piper",
+        body: "Speech should stay on the PC or server you control, a per-minute TTS bill is the cost you want to avoid, and you can run the audio route, cache, and model files. Routelix is the public reference for that path.",
+      },
+      {
+        title: "Pick a cloud TTS API",
+        body: "You want a networked neural voice, you accept that text or audio leaves the machine for that step, and usage billing is acceptable. The dispatch agent uses Edge TTS when that trade-off is acceptable.",
+      },
+    ],
   },
 ];
 

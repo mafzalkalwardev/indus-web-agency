@@ -33,17 +33,20 @@ export const metadata: Metadata = {
   publisher: SITE_SEO.name,
   // Do not set alternates.canonical here. Pages that omit it inherit this
   // value, so a root "/" canonical makes every subpage a homepage duplicate.
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-      "max-video-preview": -1,
-    },
-  },
+  robots:
+    process.env.GITHUB_PAGES === "true"
+      ? { index: false, follow: true }
+      : {
+          index: true,
+          follow: true,
+          googleBot: {
+            index: true,
+            follow: true,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+            "max-video-preview": -1,
+          },
+        },
   icons: {
     icon: "/images/favicon-32.png",
     apple: "/images/apple-icon.png",

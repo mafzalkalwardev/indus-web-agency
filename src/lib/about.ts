@@ -49,8 +49,8 @@ export const COMPANY_STORY = {
     },
   ],
   stats: [
-    { value: "50+", label: "Projects delivered" },
     { value: "13", label: "Licensed products" },
+    { value: "4", label: "Dialer tiers" },
     { value: "80+", label: "Open source repositories" },
     { value: "24h", label: "Typical inquiry response" },
   ],

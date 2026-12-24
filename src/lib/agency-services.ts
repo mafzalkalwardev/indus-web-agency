@@ -228,6 +228,21 @@ export const AGENCY_SERVICES: AgencyService[] = [
   },
 ];
 
+export const SERVICE_DIRECT_ANSWERS = [
+  {
+    q: "What services does INDUS Web Agency offer?",
+    a: "INDUS Web Agency builds custom software, websites, AI chatbots, RAG assistants, workflow automation, auto dialers, CRMs, email and phone verification, data collection, freight software, and SEO, AEO, and GEO pages. Dedicated pages cover Pakistan business calling, Rust and Python automation, and voice AI with custom text-to-speech.",
+  },
+  {
+    q: "Does INDUS build Google Voice automation and voice AI?",
+    a: "Yes. The studio licenses Google Voice dialers and builds voice agents that speak with local Kokoro or Piper, or with Edge TTS when a networked voice is acceptable. Routelix and the Google Voice dispatch agent are the public GitHub reference builds. Voice AI work is described on the voice AI and custom TTS page.",
+  },
+  {
+    q: "Where is INDUS Web Agency based, and how do I start a project?",
+    a: "INDUS Web Agency is based in Islamabad, Pakistan, and works with clients remotely worldwide. Muhammad Afzal Kalwar is the founder. Start a custom project from the project inquiry, email the studio, or use WhatsApp. Licensed products are subscribed from the products and pricing pages.",
+  },
+] as const;
+
 export const SERVICE_FAQS = [
   {
     q: "Do you build custom websites?",
