@@ -48,6 +48,14 @@ export const ORGANIZATION_KNOWS_ABOUT = [
   "Call center software",
   "Cold calling CRM integrations",
   "Business process automation",
+  "DWS agents",
+  "Remote session agents",
+  "Device bridges and mobile-to-PC gateways",
+  "Offline AI model and agent brain training",
+  "Image and speech recognition",
+  "Synthetic speech training",
+  "Multilingual live calling agents",
+  "Online and offline chatbots",
 ] as const;
 
 export const SITE_SEO = {

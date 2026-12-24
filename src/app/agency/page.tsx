@@ -46,6 +46,16 @@ const links = [
     body: "Self-hosted Kokoro and Piper speech, brand voice files, and AI agents on Google Voice, SIP, and a CRM.",
   },
   {
+    href: "/ai-agents",
+    title: "Custom AI agents",
+    body: "DWS agents, remote session agents, automation agents, gateways, and online or offline chatbots.",
+  },
+  {
+    href: "/multilingual-voice-calling-agents",
+    title: "Multilingual voice calling agents",
+    body: "Agents that speak in your own language, live talk reply, and calling intelligent agents.",
+  },
+  {
     href: "/start-project",
     title: "Start a project",
     body: "Quote for websites, apps, dialers, or bespoke CRMs.",

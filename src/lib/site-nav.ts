@@ -5,6 +5,7 @@ export const STUDIO_NAV = [
   { href: "/pakistan-telecom-solutions", label: "Pakistan telecom", hint: "Business calling in Pakistan" },
   { href: "/python-rust-automation", label: "Rust & Python", hint: "Custom automation" },
   { href: "/voice-ai-tts", label: "Voice AI", hint: "Custom TTS and voice agents" },
+  { href: "/ai-agents", label: "AI agents", hint: "Custom agents, gateways, and local models" },
   { href: "/work", label: "Work", hint: "Portfolio & case studies" },
   { href: "/start-project", label: "Start a project", hint: "Request a quote" },
 ] as const;
@@ -34,6 +35,10 @@ export const FOOTER_STUDIO_LINKS = [
   { href: "/pakistan-telecom-solutions", label: "Pakistan telecom solutions" },
   { href: "/python-rust-automation", label: "Python and Rust automation" },
   { href: "/voice-ai-tts", label: "Voice AI and custom TTS" },
+  { href: "/ai-agents", label: "Custom AI agents" },
+  { href: "/device-bridges-gateways", label: "Device bridges and gateways" },
+  { href: "/offline-ai-model-training", label: "Offline AI model training" },
+  { href: "/multilingual-voice-calling-agents", label: "Multilingual voice calling agents" },
   { href: "/work", label: "Selected work" },
   { href: "/start-project", label: "Project inquiry" },
   { href: "/about", label: "About the studio" },

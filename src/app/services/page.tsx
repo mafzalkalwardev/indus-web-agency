@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { href } from "@/lib/paths";
 import { ServicesPageContent } from "@/components/agency/ServicesPageContent";
 import { FeaturedServiceBand } from "@/components/services/ServiceLanding";
+import { AiAgentClusterBand } from "@/components/services/AiAgentClusterLanding";
 import { FaqSection } from "@/components/seo/FaqSection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { AGENCY_SERVICES, SERVICE_FAQS } from "@/lib/agency-services";
@@ -37,6 +38,10 @@ export const metadata: Metadata = {
       "phone number verification",
       "freight dispatch software",
       "SEO AEO GEO",
+      "custom AI agents",
+      "device bridges and gateways",
+      "offline AI model training",
+      "multilingual voice calling agents",
     ],
   }),
 };
@@ -86,6 +91,7 @@ export default function ServicesPage() {
         </div>
       </section>
       <FeaturedServiceBand />
+      <AiAgentClusterBand />
       <ServicesPageContent />
       <section className="mx-auto max-w-7xl px-5 pb-20 sm:px-8">
         <FaqSection faqs={[...SERVICE_FAQS]} />

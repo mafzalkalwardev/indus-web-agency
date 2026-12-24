@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import { href } from "@/lib/paths";
 import { ServiceCardsGrid, PortfolioPreviewGrid } from "@/components/agency/HomeMotionBlocks";
 import { FeaturedServiceBand } from "@/components/services/ServiceLanding";
+import { AiAgentClusterBand } from "@/components/services/AiAgentClusterLanding";
 import type { Metadata } from "next";
 import { selfReferencingMeta } from "@/lib/seo-meta";
 
@@ -74,6 +75,10 @@ export default function HomePage() {
 
       <section className="border-t border-line bg-paper-sunk/40">
         <FeaturedServiceBand />
+      </section>
+
+      <section className="border-t border-line bg-paper">
+        <AiAgentClusterBand />
       </section>
 
       {/* Selected work — dark section */}

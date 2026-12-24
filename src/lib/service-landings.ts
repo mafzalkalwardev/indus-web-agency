@@ -595,6 +595,16 @@ export const VOICE_AI_TTS_PAGE: ServiceLanding = {
       title: "Custom dialer and CRM process",
       body: "How a licensed dialer and a custom CRM are scoped, including the timeline already published for that work.",
     },
+    {
+      href: "/multilingual-voice-calling-agents",
+      title: "Multilingual voice calling agents",
+      body: "The conversational page for agents that speak in your own language, live talk reply, and calling intelligent agents. This TTS page stays the engine and audio-route page.",
+    },
+    {
+      href: "/ai-agents",
+      title: "Custom AI agents",
+      body: "DWS agents, automation agents, gateways, and online or offline chatbots from the same studio.",
+    },
   ],
   faqs: [
     {

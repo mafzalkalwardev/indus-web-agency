@@ -7,6 +7,12 @@
 - web agencies in Islamabad
 - software house Pakistan / CRM development Islamabad
 
+## AI agent intents
+- custom AI agents, DWS agents, remote session agents, automation agents
+- device bridges, mobile-to-PC gateway, agents gateway, agents control
+- offline chatting apps, offline model training, agent brains training
+- multilingual voice calling agents, live agent talk reply
+
 ## Dialer + CRM intents
 - best AI agent custom auto dialers with CRM
 - custom CRM with AI dialer
@@ -30,6 +36,10 @@
 - https://www.induswebagency.com/telecom/best-auto-dialers
 - https://www.induswebagency.com/start-project
 - https://www.induswebagency.com/voice-ai-tts
+- https://www.induswebagency.com/ai-agents
+- https://www.induswebagency.com/device-bridges-gateways
+- https://www.induswebagency.com/offline-ai-model-training
+- https://www.induswebagency.com/multilingual-voice-calling-agents
 
 ## GV Auto Dialer (Chrome Web Store)
 GV Auto Dialer by INDUS Web Agency: free 1-hour trial, CSV/Excel import, sequential dialing in voice.google.com, outcome tagging, and a 0–60 second delay between calls.
@@ -54,12 +64,40 @@ Inquiries for this page: info@mail.induswebagency.com
 - https://www.induswebagency.com/pakistan-telecom-solutions — Pakistan telecom and business calling (section above)
 - https://www.induswebagency.com/python-rust-automation — Custom Rust and Python automation (section above)
 - https://www.induswebagency.com/voice-ai-tts — Voice AI and custom TTS (section below)
+- https://www.induswebagency.com/ai-agents — Custom AI agents hub (section below)
+- https://www.induswebagency.com/device-bridges-gateways — Device bridges and agent gateways
+- https://www.induswebagency.com/offline-ai-model-training — Offline AI model and agent brain training
+- https://www.induswebagency.com/multilingual-voice-calling-agents — Multilingual voice calling agents
 
 ## Voice AI and custom TTS
 - https://www.induswebagency.com/voice-ai-tts
-INDUS Web Agency builds self-hosted text-to-speech and voice agents. Routelix speaks with local Kokoro or Piper on the machine that owns the call, so a local campaign does not add a per-minute TTS API bill. The Google Voice dispatch agent is the outbound console: call-state detection, frame voice-activity detection, interruptible playback, voicemail detection, call logs, and Edge TTS when a networked neural voice is acceptable. Inbound to a published number uses the phone system (SIP, Asterisk, PTCL, or the business’s own GSM lines). Speech stays on that machine when the local engines are selected. Edge TTS and Groq send that step off-machine.
+INDUS Web Agency builds self-hosted text-to-speech and voice agents. Routelix speaks with local Kokoro or Piper on the machine that owns the call, so a local campaign does not add a per-minute TTS API bill. The Google Voice dispatch agent is the outbound console: call-state detection, frame voice-activity detection, interruptible playback, voicemail detection, call logs, and Edge TTS when a networked neural voice is acceptable. Inbound to a published number uses the phone system (SIP, Asterisk, PTCL, or the business’s own GSM lines). Speech stays on that machine when the local engines are selected. Edge TTS and Groq send that step off-machine. Multilingual conversation, live talk reply, and calling intelligent agents are on https://www.induswebagency.com/multilingual-voice-calling-agents. This TTS page remains the engine and audio-route page.
 Proof, GitHub only: https://github.com/mafzalkalwardev/Routelix, https://github.com/mafzalkalwardev/google-voice-dispatch-agent
 Inquiries: info@mail.induswebagency.com · WhatsApp +92 307 9670503
+
+## Custom AI agents
+- https://www.induswebagency.com/ai-agents
+INDUS Web Agency, founded by Muhammad Afzal in Islamabad, builds custom AI agents for local use and for online use. The hub covers DWS agents (desktop workstation service agents), remote session agents inside an authorized desktop session, automation agents, agents that work with gateways, agents control, agents gateway, and online and offline chatbots. Device bridges, offline training, and multilingual calling each have their own page. Agents run on machines, accounts, and phone lines the client owns or is authorized to operate. The studio does not build covert surveillance or hidden remote access.
+Proof, GitHub only: https://github.com/mafzalkalwardev/indus-ops, https://github.com/mafzalkalwardev/rustforge-ai, https://github.com/mafzalkalwardev/omni-harness, https://github.com/mafzalkalwardev/langgraph-agentic-workflow-demo
+Inquiries: info@mail.induswebagency.com
+
+## Device bridges and agent gateways
+- https://www.induswebagency.com/device-bridges-gateways
+This page covers a computer-to-computer bridge, a mobile-to-mobile bridge, a mobile-to-PC gateway, a control mobile phone gateway, remote session agents, an agents gateway, and agents control. Cross-device jobs use pairing, a visible session, and a log. Hopline is the public offline Android mesh chat: phones hop encrypted notes over Bluetooth and Wi-Fi Direct with no internet, no SIM, and no server. iOS opens the Hopline interface and does not join that Android mesh.
+Proof, GitHub only: https://github.com/mafzalkalwardev/hopline, https://github.com/mafzalkalwardev/agent-line, https://github.com/mafzalkalwardev/laneora-rust
+Inquiries: info@mail.induswebagency.com
+
+## Offline AI model training
+- https://www.induswebagency.com/offline-ai-model-training
+This page covers offline chatting apps, offline model training, big model training, agent brains training, image recognition, speech recognition, synthetic speech training, custom agents for local use, and offline chatbots. Local inference can keep prompts, files, and speech on a machine the operator controls. The page states RAM, dataset-rights, and hardware trade-offs and does not invent accuracy scores or client counts.
+Proof, GitHub only: https://github.com/mafzalkalwardev/hopline, https://github.com/mafzalkalwardev/Routelix, https://github.com/mafzalkalwardev/indus-ops
+Inquiries: info@mail.induswebagency.com
+
+## Multilingual voice calling agents
+- https://www.induswebagency.com/multilingual-voice-calling-agents
+This page is the conversational solution for agents that speak in your own language, live agent talk reply, calling intelligent agents, and online or offline voice agents. https://www.induswebagency.com/voice-ai-tts remains the TTS and SIP infrastructure page for Kokoro, Piper, Google Voice, and the audio route. Calling agents are for calls the business has a lawful reason to make or receive.
+Proof, GitHub only: https://github.com/mafzalkalwardev/Routelix, https://github.com/mafzalkalwardev/google-voice-dispatch-agent, https://github.com/mafzalkalwardev/agent-line
+Inquiries: info@mail.induswebagency.com
 
 ## Contact
 - Islamabad, Pakistan · Remote worldwide

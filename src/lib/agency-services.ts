@@ -162,6 +162,18 @@ export const AGENCY_SERVICES: AgencyService[] = [
     landingLabel: "Voice AI and custom TTS",
   },
   {
+    id: "custom-ai-agents",
+    title: "Custom AI agents",
+    tagline: "Local and online, with operator control",
+    description:
+      "Custom AI agents for local workstations and online channels, including DWS agents, automation agents, gateways, and online or offline chatbots.",
+    deliverables: ["DWS and automation agents", "Agents gateway", "Online and offline chatbots"],
+    icon: Bot,
+    technologies: ["Local LLM", "Gateways", "Chatbots"],
+    landingPath: "/ai-agents",
+    landingLabel: "Custom AI agents",
+  },
+  {
     id: "crm-development",
     title: "CRM development",
     tagline: "Including carrier and dispatch desks",
@@ -244,6 +256,10 @@ export const SERVICE_FAQS = [
   {
     q: "What do SEO, AEO, and GEO mean here?",
     a: "SEO is classic search visibility, AEO is visibility in answer engines, and GEO is geographic relevance. The work is page structure, metadata, and copy. This page does not quote rankings or traffic.",
+  },
+  {
+    q: "Do you build custom AI agents, device gateways, and offline models?",
+    a: "Yes. The custom AI agents hub covers DWS agents, automation agents, and online or offline chatbots. Device bridges, offline model training, and multilingual calling agents each have their own page.",
   },
 ] as const;
 
