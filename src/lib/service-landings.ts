@@ -624,6 +624,11 @@ export const VOICE_AI_TTS_PAGE: ServiceLanding = {
       title: "Self-hosted TTS vs cloud voice APIs",
       body: "Cost structure, latency path, voice files, privacy, and operations for Kokoro or Piper versus cloud TTS.",
     },
+    {
+      href: "/blog/voxyrn-parallel-ai-voice-lines-benchmark",
+      title: "Voxyrn parallel AI voice lines benchmark",
+      body: "Logged local WebRTC load-test numbers for 1 to 10 parallel lines on an 8-logical-processor, 16 GiB Windows PC running Zipformer, Piper, and Qwen 2.5 1.5B.",
+    },
   ],
   directAnswers: [
     {

@@ -221,6 +221,11 @@ export const CALLING_SMS_GATEWAYS_PAGE: ClusterPage = {
       title: "Agency services",
       body: "The full studio catalog, including AI calling and custom software.",
     },
+    {
+      href: "/blog/voxyrn-parallel-ai-voice-lines-benchmark",
+      title: "Voxyrn parallel AI voice lines benchmark",
+      body: "Local WebRTC concurrency numbers and the pre-dial compliance guardrails that still apply before any production calling gateway.",
+    },
   ],
   faqs: [
     {
@@ -713,6 +718,11 @@ export const WEB_SCRAPING_PAGE: ClusterPage = {
       href: "/autonomous-agents-synchronized-systems",
       title: "Autonomous agents and synchronized systems",
       body: "Workflow agents that consume a cleaned table. Collection rules stay on this page.",
+    },
+    {
+      href: "/blog/nested-feed-web-scraping-reliability-teardown",
+      title: "Nested-feed scraping reliability teardown",
+      body: "Seven silent nested-feed failure modes and the fail-closed checks that keep parent identity, timestamps, and comment counts from being invented.",
     },
   ],
   faqs: [

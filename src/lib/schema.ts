@@ -62,6 +62,43 @@ export function articleJsonLd(opts: {
   };
 }
 
+/** Engineering write-ups: Person author, Organization publisher, TechArticle type. */
+export function techArticleJsonLd(opts: {
+  title: string;
+  description: string;
+  path: string;
+  publishedAt: string;
+  modifiedAt?: string;
+  keywords?: string[];
+}) {
+  const url = absoluteCanonical(opts.path);
+  return {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    headline: opts.title,
+    description: opts.description,
+    datePublished: opts.publishedAt,
+    dateModified: opts.modifiedAt || opts.publishedAt,
+    author: {
+      "@type": "Person",
+      name: "Muhammad Afzal Kalwar",
+      url: "https://github.com/mafzalkalwardev",
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "INDUS Web Agency",
+      url: SITE_CONTACT.siteUrl,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_CONTACT.siteUrl}/images/logo-trimmed.png`,
+      },
+    },
+    mainEntityOfPage: url,
+    url,
+    ...(opts.keywords?.length ? { keywords: opts.keywords.join(", ") } : {}),
+  };
+}
+
 export function softwareItemListJsonLd(opts: {
   name: string;
   path: string;

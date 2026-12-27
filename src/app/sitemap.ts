@@ -3,6 +3,7 @@ import { PRODUCTS } from "@/lib/products";
 import { PORTFOLIO } from "@/lib/portfolio";
 import { GUIDES } from "@/lib/guides";
 import { COMPARISONS } from "@/lib/comparisons";
+import { BLOG_POSTS } from "@/lib/blog";
 import { TELECOM_CRM_TYPES } from "@/lib/telecom-crm";
 import { TELECOM_USE_CASES } from "@/lib/telecom-usecases";
 import { TELECOM_MARKETS } from "@/lib/telecom-markets";
@@ -21,6 +22,7 @@ function latestContentDate(isoDates: readonly string[]): Date {
 
 const guideLastModified = latestContentDate(GUIDES.map((guide) => guide.modifiedAt || guide.publishedAt));
 const comparisonLastModified = latestContentDate(COMPARISONS.map((comparison) => comparison.publishedAt));
+const blogLastModified = latestContentDate(BLOG_POSTS.map((post) => post.publishedAt));
 
 const staticRoutes: {
   path: string;
@@ -63,6 +65,7 @@ const staticRoutes: {
   { path: "/compare", priority: 0.85, changeFrequency: "monthly", lastModified: comparisonLastModified },
   { path: "/demos", priority: 0.75, changeFrequency: "monthly" as const },
   { path: "/guides", priority: 0.8, changeFrequency: "weekly", lastModified: guideLastModified },
+  { path: "/blog", priority: 0.8, changeFrequency: "weekly", lastModified: blogLastModified },
   { path: "/tools/dialer-calculator", priority: 0.85, changeFrequency: "monthly" as const },
   { path: "/resources/dialer-guide", priority: 0.7, changeFrequency: "monthly" as const },
   { path: "/resources/dialer-crm-checklist", priority: 0.85, changeFrequency: "weekly" as const },
@@ -111,6 +114,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: contentDate(guide.modifiedAt || guide.publishedAt),
       changeFrequency: "monthly" as const,
       priority: 0.75,
+    })),
+    ...BLOG_POSTS.map((post) => ({
+      url: absoluteCanonical(post.path),
+      lastModified: contentDate(post.publishedAt),
+      changeFrequency: "monthly" as const,
+      priority: 0.78,
     })),
     ...PRODUCTS.map((product) => ({
       url: absoluteCanonical(`/products/${product.slug}`),

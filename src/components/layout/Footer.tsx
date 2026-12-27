@@ -161,6 +161,7 @@ export function Footer() {
               <li><Link href={href("/telecom/markets")} className="text-sm text-slate-300 transition hover:text-white">Global markets</Link></li>
               <li><Link href={href("/telecom/crm-types")} className="text-sm text-slate-300 transition hover:text-white">Telecom CRM types</Link></li>
               <li><Link href={href("/guides")} className="text-sm text-slate-300 transition hover:text-white">Guides & articles</Link></li>
+              <li><Link href={href("/blog")} className="text-sm text-slate-300 transition hover:text-white">Engineering blog</Link></li>
               <li><Link href={href("/tools/dialer-calculator")} className="text-sm text-slate-300 transition hover:text-white">Dialer calculator</Link></li>
               <li><Link href={href("/resources/dialer-guide")} className="text-sm text-slate-300 transition hover:text-white">Free comparison guide</Link></li>
               <li><Link href={href("/resources/dialer-comparison")} className="text-sm text-slate-300 transition hover:text-white">Printable comparison chart</Link></li>

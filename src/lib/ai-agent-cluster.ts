@@ -298,6 +298,11 @@ export const AI_AGENTS_PAGE: ClusterPage = {
       title: "Pricing",
       body: "Licensed dialer, email, and scraper plans. Custom agent builds are quoted from a project inquiry.",
     },
+    {
+      href: "/blog/nested-feed-web-scraping-reliability-teardown",
+      title: "Nested-feed scraping reliability teardown",
+      body: "How agents over semi-structured feeds fail closed on ambiguous parent cards, unknown timestamps, and partial LLM scans.",
+    },
   ],
   faqs: [
     {
@@ -1019,6 +1024,11 @@ export const MULTILINGUAL_VOICE_PAGE: ClusterPage = {
       href: "/pricing",
       title: "Pricing",
       body: "Licensed AI dialer plans. Custom multilingual calling agents are quoted from a project inquiry.",
+    },
+    {
+      href: "/blog/voxyrn-parallel-ai-voice-lines-benchmark",
+      title: "Voxyrn parallel AI voice lines benchmark",
+      body: "Series 2 ran local Qwen 2.5 1.5B with Zipformer and Piper. Model contention, not host CPU%, limited verified turns under 2 seconds.",
     },
   ],
   faqs: [
