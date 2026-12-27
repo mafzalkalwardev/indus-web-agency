@@ -56,6 +56,10 @@ export const ORGANIZATION_KNOWS_ABOUT = [
   "Synthetic speech training",
   "Multilingual live calling agents",
   "Online and offline chatbots",
+  "Calling and SMS gateways",
+  "Flutter and Android Studio app development",
+  "Web scraping and data mining",
+  "Autonomous AI agents and synchronized systems",
 ] as const;
 
 export const SITE_SEO = {

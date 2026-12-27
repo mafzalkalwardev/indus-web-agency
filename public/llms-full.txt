@@ -33,7 +33,7 @@ The studio does not resell phone minutes. It does not build grey traffic routes,
 
 Canonical services catalog: https://www.induswebagency.com/services
 
-The catalog lists custom software development, websites and web apps, business automation, mobile and cross-platform apps, product design, technical consulting, custom web development, AI chatbots on Slack, Telegram, and WhatsApp, RAG knowledge assistants, self-hosted AI ops hubs, workflow automation (n8n, Make, Zapier), AI calling and auto dialers, custom AI agents, CRM development, email verification and cold-email infrastructure, phone number verification, web data collection, freight and dispatch software, and SEO, AEO, and GEO.
+The catalog lists custom software development, websites and web apps, business automation, mobile and cross-platform apps, product design, technical consulting, custom web development, AI chatbots on Slack, Telegram, and WhatsApp, RAG knowledge assistants, self-hosted AI ops hubs, workflow automation (n8n, Make, Zapier), AI calling and auto dialers, calling and SMS gateways, custom AI agents, autonomous agents and synchronized systems, CRM development, email verification and cold-email infrastructure, phone number verification, web data collection, freight and dispatch software, and SEO, AEO, and GEO.
 
 ### Web and SaaS engineering
 
@@ -96,7 +96,31 @@ This page is the conversational solution for agents that speak in the caller’s
 
 Canonical: https://www.induswebagency.com/python-rust-automation
 
-Custom Python automation, Rust development, scraping and data pipelines, workflow and CRM automation, email verification, API integrations, and AI agent workflows.
+Custom Python automation, Rust development, scraping and data pipelines, workflow and CRM automation, email verification, API integrations, and AI agent workflows. Dedicated collection, QA, and ETL comparison: https://www.induswebagency.com/web-scraping-data-mining
+
+### Calling and SMS gateways
+
+Canonical: https://www.induswebagency.com/calling-sms-gateways
+
+INDUS Web Agency builds consent-managed calling gateways, SMS gateways, automated calling, and bulk messaging for businesses that already hold opt-in contacts. Production work covers SIP, VoIP, and SMS routing, webhooks, delivery tracking, opt-out, DNC suppression, quiet hours, and A2P 10DLC, TCPA, or local telecom controls the operator must follow. The studio does not build non-consensual spam, unsolicited robocalling, grey traffic routes, or a path around a do-not-call list. Speech engines stay on https://www.induswebagency.com/voice-ai-tts. Language and live talk reply stay on https://www.induswebagency.com/multilingual-voice-calling-agents. Licensed dialer prices stay on https://www.induswebagency.com/pricing.
+
+### Mobile app development
+
+Canonical: https://www.induswebagency.com/mobile-app-development
+
+This page covers app development, Flutter app development, Android Studio native Android apps, cross-platform mobile apps, offline-first mobile apps, real-time synced mobile apps, and AI-integrated mobile applications. The comparison table separates Flutter, native Kotlin or Java, and hybrid web-wrapped builds. Device pairing stays on https://www.induswebagency.com/device-bridges-gateways. Hopline is the public Android offline chat repository. The page does not invent a Flutter store listing.
+
+### Web scraping and data mining
+
+Canonical: https://www.induswebagency.com/web-scraping-data-mining
+
+This page covers automated web scrapers, manual web scraping, human-verified data mining, structured data extraction, ETL pipelines, and public web data monitoring. Collection stays on public pages the client is allowed to read, with rate limits and a review step. The studio does not market CAPTCHA bypass or anti-bot evasion.
+
+### Autonomous agents and synchronized systems
+
+Canonical: https://www.induswebagency.com/autonomous-agents-synchronized-systems
+
+This page covers autonomous agents, AI agents development and training, workflow and revenue-ops automation agents, authorized profile and account automation, and synchronized systems development, including multi-device and multi-service real-time state synchronization and event-driven sync architectures. Agents run on accounts the business owns, with a human approval gate on public or paid steps. The studio does not advertise earning bots or CAPTCHA bypass. The custom AI agents hub remains https://www.induswebagency.com/ai-agents.
 
 ## Products and live pricing
 
@@ -228,6 +252,10 @@ Only repositories already cited on induswebagency.com. Proof is the repository. 
 - Device bridges and agent gateways: https://www.induswebagency.com/device-bridges-gateways
 - Offline AI model training: https://www.induswebagency.com/offline-ai-model-training
 - Multilingual voice calling agents: https://www.induswebagency.com/multilingual-voice-calling-agents
+- Calling and SMS gateways: https://www.induswebagency.com/calling-sms-gateways
+- Mobile app development: https://www.induswebagency.com/mobile-app-development
+- Web scraping and data mining: https://www.induswebagency.com/web-scraping-data-mining
+- Autonomous agents and synchronized systems: https://www.induswebagency.com/autonomous-agents-synchronized-systems
 - Pakistan telecom: https://www.induswebagency.com/pakistan-telecom-solutions
 - Python and Rust automation: https://www.induswebagency.com/python-rust-automation
 - Pricing: https://www.induswebagency.com/pricing
@@ -257,5 +285,13 @@ What do desktop dialers cost? DOM/BOM Starter starts at $29/month. Multi-Slot Ag
 Where does speech run for self-hosted TTS? Kokoro or Piper runs on the machine that owns the call. Edge TTS and Groq send that step off-machine when those switches are on.
 
 Where are custom AI agents described? The hub is https://www.induswebagency.com/ai-agents. Device bridges are on https://www.induswebagency.com/device-bridges-gateways. Offline model and agent brain training is on https://www.induswebagency.com/offline-ai-model-training. Multilingual calling agents are on https://www.induswebagency.com/multilingual-voice-calling-agents.
+
+Where are calling and SMS gateways described? https://www.induswebagency.com/calling-sms-gateways. Those builds are consent-managed, opt-in, and lawful. Speech engines stay on the voice AI TTS page.
+
+Where is mobile app development described? https://www.induswebagency.com/mobile-app-development covers Flutter, Android Studio native Android, offline-first apps, and real-time sync.
+
+Where are web scrapers and data mining described? https://www.induswebagency.com/web-scraping-data-mining. Collection is public-page, rate-limited, and ToS-aware. CAPTCHA bypass is not offered.
+
+Where are autonomous agents and synchronized systems described? https://www.induswebagency.com/autonomous-agents-synchronized-systems. Profile automation is for authorized business accounts. Earning bots and CAPTCHA bypass are not offered.
 
 How do I contact the studio? Email info@mail.induswebagency.com or WhatsApp +92 307 9670503.

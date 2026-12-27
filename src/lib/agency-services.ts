@@ -75,7 +75,9 @@ export const AGENCY_SERVICES: AgencyService[] = [
       "Companion apps, field tools, and responsive experiences that sync with your backend and licensing systems.",
     deliverables: ["React Native / PWA", "Offline support", "Push notifications", "App store prep"],
     icon: Smartphone,
-    technologies: ["React Native", "PWA", "REST APIs", "Firebase"],
+    technologies: ["Flutter", "Android Studio", "Kotlin", "REST APIs"],
+    landingPath: "/mobile-app-development",
+    landingLabel: "Mobile app development",
   },
   {
     id: "design",
@@ -162,6 +164,19 @@ export const AGENCY_SERVICES: AgencyService[] = [
     landingLabel: "Voice AI and custom TTS",
   },
   {
+    id: "calling-sms-gateways",
+    title: "Calling and SMS gateways",
+    tagline: "Consent-managed calls and automatic messages",
+    description:
+      "Calling gateways, SMS gateways, automated calling, and bulk messaging for consent-managed, opt-in outreach, with opt-out, DNC suppression, quiet hours, and delivery tracking.",
+    deliverables: ["SIP, VoIP, and SMS routing", "Consent and opt-out controls", "Webhooks and delivery tracking"],
+    icon: PhoneCall,
+    technologies: ["SIP", "VoIP", "SMS", "Webhooks"],
+    relatedProductIds: ["routelix"],
+    landingPath: "/calling-sms-gateways",
+    landingLabel: "Calling and SMS gateways",
+  },
+  {
     id: "custom-ai-agents",
     title: "Custom AI agents",
     tagline: "Local and online, with operator control",
@@ -172,6 +187,18 @@ export const AGENCY_SERVICES: AgencyService[] = [
     technologies: ["Local LLM", "Gateways", "Chatbots"],
     landingPath: "/ai-agents",
     landingLabel: "Custom AI agents",
+  },
+  {
+    id: "autonomous-agents",
+    title: "Autonomous agents and synchronized systems",
+    tagline: "Authorized workflows, with a person on the gate",
+    description:
+      "Autonomous AI agents for workflow and revenue-ops automation, authorized profile and account automation, and real-time synchronized systems across devices and services.",
+    deliverables: ["Agent development and training", "Authorized account workflows", "Event-driven state sync"],
+    icon: Workflow,
+    technologies: ["Agents", "Sync", "Approval gates"],
+    landingPath: "/autonomous-agents-synchronized-systems",
+    landingLabel: "Autonomous agents and synchronized systems",
   },
   {
     id: "crm-development",
@@ -216,6 +243,8 @@ export const AGENCY_SERVICES: AgencyService[] = [
     icon: Database,
     technologies: ["Chrome extension", "CSV", "Excel"],
     relatedProductIds: ["carriersource"],
+    landingPath: "/web-scraping-data-mining",
+    landingLabel: "Web scraping and data mining",
   },
   {
     id: "freight-dispatch",
@@ -243,7 +272,7 @@ export const AGENCY_SERVICES: AgencyService[] = [
 export const SERVICE_DIRECT_ANSWERS = [
   {
     q: "What services does INDUS Web Agency offer?",
-    a: "INDUS Web Agency builds custom software, websites, AI chatbots, RAG assistants, workflow automation, auto dialers, CRMs, email and phone verification, data collection, freight software, and SEO, AEO, and GEO pages. Dedicated pages cover Pakistan business calling, Rust and Python automation, voice AI with custom text-to-speech, custom AI agents, device bridges, offline model training, and multilingual calling agents.",
+    a: "INDUS Web Agency builds custom software, websites, AI chatbots, RAG assistants, workflow automation, auto dialers, CRMs, email and phone verification, data collection, freight software, and SEO, AEO, and GEO pages. Dedicated pages cover Pakistan business calling, Rust and Python automation, voice AI with custom text-to-speech, custom AI agents, device bridges, offline model training, multilingual calling agents, calling and SMS gateways, mobile app development, web scraping and data mining, and autonomous agents with synchronized systems.",
   },
   {
     q: "Does INDUS build Google Voice automation and voice AI?",
@@ -274,7 +303,7 @@ export const SERVICE_FAQS = [
   },
   {
     q: "Do you build custom AI agents, device gateways, and offline models?",
-    a: "Yes. The custom AI agents hub covers DWS agents, automation agents, and online or offline chatbots. Device bridges, offline model training, and multilingual calling agents each have their own page.",
+    a: "Yes. The custom AI agents hub covers DWS agents, automation agents, and online or offline chatbots. Device bridges, offline model training, and multilingual calling agents each have their own page. Calling and SMS gateways, mobile apps, scraping, and autonomous synchronized systems also have dedicated pages.",
   },
 ] as const;
 

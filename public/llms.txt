@@ -14,6 +14,10 @@ Full machine-readable reference (services, live pricing, GitHub proof, canonical
 - device bridges, mobile-to-PC gateway, agents gateway, agents control
 - offline chatting apps, offline model training, agent brains training
 - multilingual voice calling agents, live agent talk reply
+- calling gateways, SMS gateways, consent-managed bulk calling and messaging
+- Flutter app development, Android Studio native Android apps
+- automated web scrapers, manual web scraping, human-verified data mining
+- autonomous agents, AI agents development and training, synchronized systems
 
 ## Dialer + CRM intents
 - best AI agent custom auto dialers with CRM
@@ -44,6 +48,10 @@ Full machine-readable reference (services, live pricing, GitHub proof, canonical
 - https://www.induswebagency.com/device-bridges-gateways
 - https://www.induswebagency.com/offline-ai-model-training
 - https://www.induswebagency.com/multilingual-voice-calling-agents
+- https://www.induswebagency.com/calling-sms-gateways
+- https://www.induswebagency.com/mobile-app-development
+- https://www.induswebagency.com/web-scraping-data-mining
+- https://www.induswebagency.com/autonomous-agents-synchronized-systems
 
 ## GV Auto Dialer (Chrome Web Store)
 GV Auto Dialer by INDUS Web Agency: free 1-hour trial, CSV/Excel import, sequential dialing in voice.google.com, outcome tagging, and a 0–60 second delay between calls.
@@ -74,6 +82,10 @@ Inquiries for this page: info@mail.induswebagency.com
 - https://www.induswebagency.com/device-bridges-gateways — Device bridges and agent gateways
 - https://www.induswebagency.com/offline-ai-model-training — Offline AI model and agent brain training
 - https://www.induswebagency.com/multilingual-voice-calling-agents — Multilingual voice calling agents
+- https://www.induswebagency.com/calling-sms-gateways — Calling and SMS gateways
+- https://www.induswebagency.com/mobile-app-development — Mobile app development
+- https://www.induswebagency.com/web-scraping-data-mining — Web scraping and data mining
+- https://www.induswebagency.com/autonomous-agents-synchronized-systems — Autonomous agents and synchronized systems
 
 ## Voice AI and custom TTS
 - https://www.induswebagency.com/voice-ai-tts
@@ -104,6 +116,30 @@ Inquiries: info@mail.induswebagency.com
 - https://www.induswebagency.com/multilingual-voice-calling-agents
 This page is the conversational solution for agents that speak in your own language, live agent talk reply, calling intelligent agents, and online or offline voice agents. https://www.induswebagency.com/voice-ai-tts remains the TTS and SIP infrastructure page for Kokoro, Piper, Google Voice, and the audio route. Calling agents are for calls the business has a lawful reason to make or receive.
 Proof, GitHub only: https://github.com/mafzalkalwardev/Routelix, https://github.com/mafzalkalwardev/google-voice-dispatch-agent, https://github.com/mafzalkalwardev/agent-line
+Inquiries: info@mail.induswebagency.com
+
+## Calling and SMS gateways
+- https://www.induswebagency.com/calling-sms-gateways
+INDUS Web Agency builds consent-managed calling gateways, SMS gateways, automated calling, and bulk messaging for businesses that already hold opt-in contacts. Production work covers SIP, VoIP, and SMS routing, webhooks, delivery tracking, opt-out, DNC suppression, and quiet hours. The studio does not build non-consensual spam, unsolicited robocalling, or a path around a do-not-call list. Speech engines stay on https://www.induswebagency.com/voice-ai-tts. Language and live talk reply stay on https://www.induswebagency.com/multilingual-voice-calling-agents. Licensed dialer prices stay on https://www.induswebagency.com/pricing.
+Proof, GitHub only: https://github.com/mafzalkalwardev/agent-line, https://github.com/mafzalkalwardev/Routelix, https://github.com/mafzalkalwardev/google-voice-dispatch-agent
+Inquiries: info@mail.induswebagency.com
+
+## Mobile app development
+- https://www.induswebagency.com/mobile-app-development
+This page covers app development, Flutter app development, Android Studio native Android apps, cross-platform mobile apps, offline-first mobile apps, real-time synced mobile apps, and AI-integrated mobile applications. The comparison table separates Flutter, native Kotlin or Java, and hybrid web-wrapped builds. Device pairing stays on https://www.induswebagency.com/device-bridges-gateways. Hopline is the public Android offline chat repository. The page does not invent a Flutter store listing.
+Proof, GitHub only: https://github.com/mafzalkalwardev/hopline
+Inquiries: info@mail.induswebagency.com
+
+## Web scraping and data mining
+- https://www.induswebagency.com/web-scraping-data-mining
+This page covers automated web scrapers, manual web scraping, human-verified data mining, structured data extraction, ETL pipelines, and public web data monitoring. Collection stays on public pages the client is allowed to read, with rate limits and a review step. The studio does not market CAPTCHA bypass or anti-bot evasion. Python and Rust automation remains on https://www.induswebagency.com/python-rust-automation.
+Proof, GitHub only: https://github.com/mafzalkalwardev/fmcsa-safer-scraper, https://github.com/mafzalkalwardev/playwright-website-scraper-pro
+Inquiries: info@mail.induswebagency.com
+
+## Autonomous agents and synchronized systems
+- https://www.induswebagency.com/autonomous-agents-synchronized-systems
+This page covers autonomous agents, AI agents development and training, workflow and revenue-ops automation agents, authorized profile and account automation, and synchronized systems development. Agents run on accounts the business owns, with a human approval gate on public or paid steps. The studio does not advertise earning bots or CAPTCHA bypass. The custom AI agents hub remains https://www.induswebagency.com/ai-agents. Device bridges remain https://www.induswebagency.com/device-bridges-gateways. Local model training remains https://www.induswebagency.com/offline-ai-model-training.
+Proof, GitHub only: https://github.com/mafzalkalwardev/indus-ops, https://github.com/mafzalkalwardev/omni-harness, https://github.com/mafzalkalwardev/langgraph-agentic-workflow-demo, https://github.com/mafzalkalwardev/laneora-rust
 Inquiries: info@mail.induswebagency.com
 
 ## Contact

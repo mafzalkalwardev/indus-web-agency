@@ -424,6 +424,13 @@ export const PYTHON_RUST_PAGE: ServiceLanding = {
     title: "Pakistan telecom and business calling",
     body: "Calling portals, PTCL and GSM lines, and SMS for teams operating in Pakistan are on the telecom page.",
   },
+  also: [
+    {
+      href: "/web-scraping-data-mining",
+      title: "Web scraping and data mining",
+      body: "Automated scrapers, human-verified manual collection, public-page monitoring, and ETL pipelines. This page stays the Python and Rust hub.",
+    },
+  ],
   faqs: [
     {
       q: "What does custom Python automation include?",
@@ -606,6 +613,11 @@ export const VOICE_AI_TTS_PAGE: ServiceLanding = {
       href: "/ai-agents",
       title: "Custom AI agents",
       body: "DWS agents, automation agents, gateways, and online or offline chatbots from the same studio.",
+    },
+    {
+      href: "/calling-sms-gateways",
+      title: "Calling and SMS gateways",
+      body: "Consent-managed calling gateways, SMS gateways, automated calling, and bulk messaging with delivery tracking.",
     },
     {
       href: "/compare/self-hosted-tts-vs-cloud-voice-apis",

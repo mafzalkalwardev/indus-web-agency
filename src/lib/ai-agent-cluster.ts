@@ -284,6 +284,16 @@ export const AI_AGENTS_PAGE: ClusterPage = {
       body: "Self-hosted Kokoro and Piper speech, SIP and Google Voice audio paths, and the TTS infrastructure page.",
     },
     {
+      href: "/autonomous-agents-synchronized-systems",
+      title: "Autonomous agents and synchronized systems",
+      body: "Autonomous runs, agent development and training, authorized account workflows, and real-time state sync.",
+    },
+    {
+      href: "/calling-sms-gateways",
+      title: "Calling and SMS gateways",
+      body: "Consent-managed calling gateways, SMS gateways, automated calling, and bulk messaging.",
+    },
+    {
       href: "/pricing",
       title: "Pricing",
       body: "Licensed dialer, email, and scraper plans. Custom agent builds are quoted from a project inquiry.",
@@ -515,6 +525,16 @@ export const DEVICE_BRIDGES_PAGE: ClusterPage = {
       href: "/pakistan-telecom-solutions",
       title: "Pakistan telecom and business calling",
       body: "GSM gateways, PTCL lines, and calling portals on the business’s own numbers.",
+    },
+    {
+      href: "/mobile-app-development",
+      title: "Mobile app development",
+      body: "Flutter and Android Studio apps that can sit on phones the business already pairs.",
+    },
+    {
+      href: "/autonomous-agents-synchronized-systems",
+      title: "Autonomous agents and synchronized systems",
+      body: "Shared state across devices and services once pairing and routing are in place.",
     },
     {
       href: "/services",
@@ -764,6 +784,11 @@ export const OFFLINE_AI_PAGE: ClusterPage = {
       body: "Kokoro, Piper, SIP, and the audio path. This offline page owns training and local inference trade-offs.",
     },
     {
+      href: "/autonomous-agents-synchronized-systems",
+      title: "Autonomous agents and synchronized systems",
+      body: "Agent development and training for autonomous runs. Hardware and dataset trade-offs stay on this page.",
+    },
+    {
       href: "/services",
       title: "Agency services",
       body: "RAG assistants, local LLM setups, and the rest of the studio catalog.",
@@ -964,6 +989,11 @@ export const MULTILINGUAL_VOICE_PAGE: ClusterPage = {
       href: "/voice-ai-tts",
       title: "Voice AI and custom TTS",
       body: "Kokoro, Piper, SIP, Google Voice, VAD, and the audio route. This calling page stays on language, talk reply, and the conversation.",
+    },
+    {
+      href: "/calling-sms-gateways",
+      title: "Calling and SMS gateways",
+      body: "Consent-managed calling gateways, SMS gateways, bulk messaging, and delivery tracking. This page stays on the conversation.",
     },
     {
       href: "/ai-agents",

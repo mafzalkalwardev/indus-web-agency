@@ -14,6 +14,7 @@ import {
   type ClusterPage,
   type ClusterTable,
 } from "@/lib/ai-agent-cluster";
+import { SERVICE_CLUSTER_PAGES } from "@/lib/service-cluster";
 
 function InquiryActions({ tone }: { tone: "dark" | "light" }) {
   const primary =
@@ -87,7 +88,15 @@ function ClusterTableBlock({ table }: { table: ClusterTable }) {
   );
 }
 
-export function AiAgentClusterLanding({ page }: { page: ClusterPage }) {
+export function AiAgentClusterLanding({
+  page,
+  clusterPages = AI_AGENT_CLUSTER_PAGES,
+  clusterNavLabel = "AI agent cluster",
+}: {
+  page: ClusterPage;
+  clusterPages?: readonly ClusterPage[];
+  clusterNavLabel?: string;
+}) {
   const bp = basePath();
 
   return (
@@ -110,8 +119,8 @@ export function AiAgentClusterLanding({ page }: { page: ClusterPage }) {
           <p className="text-sm font-medium text-[#0c2340]">INDUS Web Agency · Islamabad</p>
         </div>
 
-        <nav className="mt-8 flex flex-wrap gap-2" aria-label="AI agent cluster">
-          {AI_AGENT_CLUSTER_PAGES.map((item) => {
+        <nav className="mt-8 flex flex-wrap gap-2" aria-label={clusterNavLabel}>
+          {clusterPages.map((item) => {
             const current = item.path === page.path;
             return (
               <Link
@@ -236,19 +245,26 @@ export function AiAgentClusterLanding({ page }: { page: ClusterPage }) {
   );
 }
 
-export function AiAgentClusterBand() {
+function ClusterBand({
+  eyebrow,
+  heading,
+  intro,
+  pages,
+}: {
+  eyebrow: string;
+  heading: string;
+  intro: string;
+  pages: readonly ClusterPage[];
+}) {
   return (
     <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8">
-      <p className="eyebrow text-accent">AI agent cluster</p>
+      <p className="eyebrow text-accent">{eyebrow}</p>
       <h2 className="mt-4 max-w-2xl text-3xl font-bold tracking-tight text-[#0c2340] sm:text-4xl">
-        Custom agents, device gateways, offline training, and voice
+        {heading}
       </h2>
-      <p className="mt-3 max-w-2xl text-muted">
-        Four pages from the Islamabad studio: the custom AI agents hub, device bridges and gateways,
-        offline model and agent brain training, and multilingual calling agents.
-      </p>
+      <p className="mt-3 max-w-2xl text-muted">{intro}</p>
       <div className="mt-8 grid gap-4 md:grid-cols-2">
-        {AI_AGENT_CLUSTER_PAGES.map((page) => (
+        {pages.map((page) => (
           <Link
             key={page.path}
             href={href(page.path)}
@@ -263,5 +279,27 @@ export function AiAgentClusterBand() {
         ))}
       </div>
     </section>
+  );
+}
+
+export function AiAgentClusterBand() {
+  return (
+    <ClusterBand
+      eyebrow="AI agent cluster"
+      heading="Custom agents, device gateways, offline training, and voice"
+      intro="Four pages from the Islamabad studio: the custom AI agents hub, device bridges and gateways, offline model and agent brain training, and multilingual calling agents."
+      pages={AI_AGENT_CLUSTER_PAGES}
+    />
+  );
+}
+
+export function ServiceClusterBand() {
+  return (
+    <ClusterBand
+      eyebrow="Operations and build cluster"
+      heading="Calling and SMS gateways, mobile apps, scraping, and autonomous systems"
+      intro="Four pages from the Islamabad studio: consent-managed calling and SMS gateways, Flutter and Android Studio app development, public-web scraping and data mining, and autonomous agents with synchronized systems."
+      pages={SERVICE_CLUSTER_PAGES}
+    />
   );
 }
