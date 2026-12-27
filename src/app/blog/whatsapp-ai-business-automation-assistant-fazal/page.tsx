@@ -104,6 +104,8 @@ export default function FazalWhatsAppAssistantPage() {
         { href: "/ai-agents", label: "Custom AI agents" },
         { href: "/calling-sms-gateways", label: "Calling and SMS gateways" },
         { href: "/offline-ai-model-training", label: "Offline AI model training" },
+        { href: "/telecom", label: "Outbound telecom software" },
+        { href: "/products", label: "Licensed products" },
       ]}
     >
       <DirectAnswer>

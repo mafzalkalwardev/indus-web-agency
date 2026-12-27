@@ -66,9 +66,9 @@ export const SITE_SEO = {
   name: "INDUS Web Agency",
   legalName: "INDUS Web Agency",
   url: SITE_CONTACT.siteUrl,
-  title: "INDUS Web Agency | AI Dialers with CRM, Custom CRMs & Islamabad Web Agency",
+  title: "INDUS Web Agency | Google Voice Dialers, CRMs & Apps",
   description:
-    "AI agent custom auto dialers with CRMs, custom CRM development, and Google Voice cold-calling dialers—plus a web & software agency in Islamabad, serving clients worldwide.",
+    "INDUS licenses Google Voice auto dialers from $29/mo and builds custom CRMs and websites. Browse products, live demos, or start a project with the studio.",
   keywords: [
     "INDUS Web Agency",
     ...PRIMARY_FOCUS_KEYWORDS,

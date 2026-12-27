@@ -319,9 +319,9 @@ export const COMPARISONS: ComparisonPage[] = [
   {
     slug: "gv-auto-dialer-vs-desktop-dialer",
     title: "GV Auto Dialer vs Desktop DOM/BOM Starter and Multi-Slot Agent",
-    metaTitle: "GV Auto Dialer vs Desktop Dialer — Comparison",
+    metaTitle: "GV Auto Dialer vs DOM Starter & Multi-Slot | INDUS",
     description:
-      "Compare GV Auto Dialer Chrome Extension with Auto Dialer DOM/BOM Starter and Multi-Slot Agent: trial, pricing, parallel slots, and which Google Voice dialer to pick.",
+      "GV Auto Dialer is a Chrome trial for sequential Google Voice calls. Compare it with DOM/BOM Starter ($29/mo) and Multi-Slot Agent ($79/mo) before you license.",
     primaryKeyword: "GV Auto Dialer vs desktop dialer",
     secondaryKeywords: [
       "GV Auto Dialer Chrome extension",
@@ -386,6 +386,8 @@ export const COMPARISONS: ComparisonPage[] = [
       { href: "/products/dialer-starter-dom", label: "DOM/BOM Starter product page" },
       { href: "/products/dialer-multi-slot", label: "Multi-Slot Agent product page" },
       { href: "/compare", label: "All dialer plans" },
+      { href: "/telecom", label: "Outbound telecom software" },
+      { href: "/blog/voxyrn-parallel-ai-voice-lines-benchmark", label: "Parallel AI voice lines benchmark" },
     ],
     faqs: [
       {
@@ -434,9 +436,9 @@ export const COMPARISONS: ComparisonPage[] = [
   {
     slug: "self-hosted-tts-vs-cloud-voice-apis",
     title: "Self-Hosted TTS vs Cloud Voice APIs for Outbound Agents",
-    metaTitle: "Self-Hosted TTS vs Cloud Voice APIs",
+    metaTitle: "Self-Hosted TTS vs Cloud Voice APIs | INDUS Agency",
     description:
-      "Compare self-hosted Kokoro and Piper TTS with cloud TTS APIs for outbound voice agents: cost structure, latency path, voice files, privacy, and operations.",
+      "Compare self-hosted Kokoro and Piper TTS with cloud voice APIs: cost, latency path, privacy, and operations. Read the architecture, then start a voice project.",
     primaryKeyword: "self-hosted TTS vs cloud TTS",
     secondaryKeywords: [
       "Kokoro vs cloud TTS",
@@ -489,6 +491,8 @@ export const COMPARISONS: ComparisonPage[] = [
       { href: "/services", label: "Agency services" },
       { href: "/products/dialer-ai-agent", label: "AI Agent Solo" },
       { href: "/start-project", label: "Start a voice project" },
+      { href: "/blog/voxyrn-parallel-ai-voice-lines-benchmark", label: "Voxyrn parallel voice-lines benchmark" },
+      { href: "/telecom", label: "Outbound telecom software" },
     ],
     faqs: [
       {

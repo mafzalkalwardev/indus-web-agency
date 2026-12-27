@@ -1,11 +1,12 @@
 import type { FaqItem } from "@/lib/schema";
 
 export const TELECOM_PILLAR = {
-  title: "Outbound Telecommunications Software",
+  title: "Google Voice auto dialers and outbound CRMs",
+  metaTitle: "Google Voice Auto Dialers + CRM from $29/mo | INDUS",
   description:
-    "INDUS Web Agency builds and licenses the dialer + CRM stack for outbound telecom teams—Google Voice auto dialers, multi-slot and AI calling, and custom CRMs for sales, dispatch, and call centers.",
+    "License Google Voice auto dialers from $29/mo with multi-slot, AI calling, and CRM logs. Compare four INDUS plans or book a custom telecom CRM build.",
   answer:
-    "Outbound telecommunications software covers auto dialers, predictive multi-slot dialing, AI voice agents, and telecom CRMs that log dispositions, leads, and agent performance. INDUS Web Agency licenses ready-made Google Voice dialers and builds custom CRMs when your workflow is unique.",
+    "INDUS Web Agency licenses Google Voice auto dialers for outbound teams: DOM/BOM Starter from $29/mo, Multi-Slot Agent for parallel lines, and AI Agent plans that talk on connected calls. Higher tiers add CRM logs. Custom telecom CRMs are built when off-the-shelf fields do not fit.",
   keywords: [
     "outbound telecommunications software",
     "google voice auto dialer",
@@ -30,6 +31,10 @@ export const TELECOM_PILLAR = {
     {
       q: "Do you serve the United States and Canada?",
       a: "Yes. Google Voice dialers are popular with US outbound teams; Canada is a secondary market for dispatch and scraping-adjacent workflows. See our USA and Canada telecom hubs.",
+    },
+    {
+      q: "How much do INDUS Google Voice dialers cost?",
+      a: "Published starting prices are DOM/BOM Starter from $29/mo, Multi-Slot Agent from $79/mo, AI Agent Solo from $99/mo, and Enterprise AI Multi-Slot from $199/mo. Exact slot counts and CRM modules are listed on each product page and on /pricing.",
     },
   ] satisfies FaqItem[],
 };

@@ -25,12 +25,12 @@ export async function generateMetadata({
   const uc = getTelecomUseCase(slug);
   if (!uc) return { title: "Use case not found" };
   return {
-    title: uc.title,
+    title: uc.metaTitle ? { absolute: uc.metaTitle } : uc.title,
     description: uc.description,
     keywords: [uc.primaryKeyword, ...uc.secondaryKeywords, "INDUS Web Agency", "auto dialer"],
     alternates: { canonical: `/telecom/use-cases/${uc.slug}` },
     ...pageSocialMeta({
-      title: uc.title,
+      title: uc.metaTitle ?? uc.title,
       description: uc.description,
       path: `/telecom/use-cases/${uc.slug}`,
       keywords: [uc.primaryKeyword, ...uc.secondaryKeywords],

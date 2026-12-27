@@ -62,6 +62,8 @@ export default function VoxyrnBenchmarkPage() {
         { href: "/multilingual-voice-calling-agents", label: "Multilingual voice calling agents" },
         { href: "/calling-sms-gateways", label: "Calling and SMS gateways" },
         { href: "/compare/self-hosted-tts-vs-cloud-voice-apis", label: "Self-hosted TTS vs cloud APIs" },
+        { href: "/telecom", label: "Outbound telecom software" },
+        { href: "/products", label: "Licensed products" },
       ]}
     >
       <p>
