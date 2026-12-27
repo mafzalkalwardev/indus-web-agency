@@ -98,3 +98,40 @@ export function pageSocialMeta(opts: {
     },
   };
 }
+
+/** Open Graph article metadata plus Twitter card for a published write-up. */
+export function articleSocialMeta(opts: {
+  title: string;
+  description: string;
+  path: string;
+  publishedTime: string;
+  authors?: string[];
+  keywords?: string[];
+  imageAlt?: string;
+}): Pick<Metadata, "openGraph" | "twitter" | "keywords" | "alternates" | "authors"> {
+  const path = canonicalPath(opts.path);
+  const ogUrl = ogImageUrl(opts.title, opts.description.slice(0, 120));
+  const imageAlt = opts.imageAlt ?? opts.title;
+  const authors = opts.authors ?? ["Muhammad Afzal Kalwar"];
+  return {
+    keywords: opts.keywords,
+    authors: authors.map((name) => ({ name })),
+    alternates: { canonical: path },
+    openGraph: {
+      type: "article",
+      url: path,
+      siteName: SITE_SEO.name,
+      title: opts.title,
+      description: opts.description,
+      publishedTime: `${opts.publishedTime.slice(0, 10)}T00:00:00.000Z`,
+      authors,
+      images: [{ url: ogUrl, width: 1200, height: 630, alt: imageAlt }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: opts.title,
+      description: opts.description,
+      images: [{ url: ogUrl, alt: imageAlt }],
+    },
+  };
+}

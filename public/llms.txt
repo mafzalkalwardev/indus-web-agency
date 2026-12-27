@@ -52,6 +52,12 @@ Full machine-readable reference (services, live pricing, GitHub proof, canonical
 - https://www.induswebagency.com/mobile-app-development
 - https://www.induswebagency.com/web-scraping-data-mining
 - https://www.induswebagency.com/autonomous-agents-synchronized-systems
+- https://www.induswebagency.com/blog
+- https://www.induswebagency.com/blog/voxyrn-parallel-ai-voice-lines-benchmark
+- https://www.induswebagency.com/blog/nested-feed-web-scraping-reliability-teardown
+- https://www.induswebagency.com/blog/free-self-hosted-rdp-vpn-alternative-isolated-chromium
+- https://www.induswebagency.com/blog/ai-social-lead-generation-human-in-the-loop-outreach
+- https://www.induswebagency.com/blog/whatsapp-ai-business-automation-assistant-fazal
 
 ## GV Auto Dialer (Chrome Web Store)
 GV Auto Dialer by INDUS Web Agency: free 1-hour trial, CSV/Excel import, sequential dialing in voice.google.com, outcome tagging, and a 0–60 second delay between calls.
