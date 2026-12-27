@@ -303,6 +303,21 @@ export const AI_AGENTS_PAGE: ClusterPage = {
       title: "Nested-feed scraping reliability teardown",
       body: "How agents over semi-structured feeds fail closed on ambiguous parent cards, unknown timestamps, and partial LLM scans.",
     },
+    {
+      href: "/blog/ai-social-lead-generation-human-in-the-loop-outreach",
+      title: "Human-in-the-loop social lead generation",
+      body: "A local bilingual triage dashboard that drafts replies into an approval queue. Automated DMs are never sent.",
+    },
+    {
+      href: "/blog/whatsapp-ai-business-automation-assistant-fazal",
+      title: "Fazal WhatsApp AI business assistant",
+      body: "A Brain-and-adapter WhatsApp assistant with SQLite FTS5 memory, factuality-gated search, and red-light human handoff.",
+    },
+    {
+      href: "/blog/free-self-hosted-rdp-vpn-alternative-isolated-chromium",
+      title: "Isolated Chromium remote desktops",
+      body: "Persistent Chromium workspaces behind noVNC over HTTPS, with CDP bound to loopback so local agents can assist QA.",
+    },
   ],
   faqs: [
     {
@@ -550,6 +565,11 @@ export const DEVICE_BRIDGES_PAGE: ClusterPage = {
       href: "/pricing",
       title: "Pricing",
       body: "Licensed product plans. Custom bridge and gateway builds are quoted from a project inquiry.",
+    },
+    {
+      href: "/blog/free-self-hosted-rdp-vpn-alternative-isolated-chromium",
+      title: "Isolated Chromium remote desktops",
+      body: "Self-hosted multi-region Chromium workspaces over password-protected HTTPS, with loopback or Unix-socket internals and per-workspace WireGuard routing.",
     },
   ],
   faqs: [
@@ -802,6 +822,11 @@ export const OFFLINE_AI_PAGE: ClusterPage = {
       href: "/pricing",
       title: "Pricing",
       body: "Licensed product plans. Custom training and local model builds are quoted from a project inquiry.",
+    },
+    {
+      href: "/blog/whatsapp-ai-business-automation-assistant-fazal",
+      title: "Fazal WhatsApp AI business assistant",
+      body: "The same Brain can run on cloud APIs or private local models. Offline chatbots stay on this training page.",
     },
   ],
   faqs: [

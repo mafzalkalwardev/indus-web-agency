@@ -275,6 +275,9 @@ Only repositories already cited on induswebagency.com. Proof is the repository. 
 - Engineering blog: https://www.induswebagency.com/blog
 - Voxyrn parallel AI voice lines benchmark: https://www.induswebagency.com/blog/voxyrn-parallel-ai-voice-lines-benchmark
 - Nested-feed web scraping reliability teardown: https://www.induswebagency.com/blog/nested-feed-web-scraping-reliability-teardown
+- Isolated Chromium remote desktops: https://www.induswebagency.com/blog/free-self-hosted-rdp-vpn-alternative-isolated-chromium
+- Human-in-the-loop social lead generation: https://www.induswebagency.com/blog/ai-social-lead-generation-human-in-the-loop-outreach
+- Fazal WhatsApp AI business assistant: https://www.induswebagency.com/blog/whatsapp-ai-business-automation-assistant-fazal
 - Sitemap: https://www.induswebagency.com/sitemap.xml
 
 ## Engineering blog
@@ -298,6 +301,24 @@ Series 2 (Qwen 2.5 1.5B): 5 profiles / 1 s spacing verified 3/5 with 2 fallbacks
 Canonical: https://www.induswebagency.com/blog/nested-feed-web-scraping-reliability-teardown
 
 Seven fail-closed checks from hardening `indus-fb-agent`: isolate parent card identity from `comment_id=` replies and fail closed on multiple parent URLs; store unknown timestamps as null and never qualify those posts; clone the DOM so system notice roles take precedence over user-authored warning words; infer 0 comments only from one visible parent Comment/Comentar button with zero reply markers; coerce invalid LLM `available_date` values to null without dropping the classification; recover a stale `evaluating` flag only under a free shared lock; report partial scans with exact counts and a read-only Review queue. Source: mafzalkalwardev/indus-fb-agent.
+
+### Isolated Chromium remote desktops
+
+Canonical: https://www.induswebagency.com/blog/free-self-hosted-rdp-vpn-alternative-isolated-chromium
+
+Self-hosted alternative to paid RDP and VPN seats for browser-based QA and geo-testing. ThamesDesk (London) runs Chromium in Docker with `--network none`, ports 5900 and 6080 kept inside the container, WireGuard `ilon0`, and a fail-closed `GB` exit check. Cyberunity (Chicago) and Bayrange (San Francisco) use Linux network namespaces, displays `:97` and `:96`, WireGuard `wg1` and `wg2` with `Table=off`, and loopback-only CDP/VNC/noVNC. Access is noVNC over Let's Encrypt HTTPS with HTTP Basic Auth. The comparison table states $0 / month on a free-tier ARM64 VPS when the operator brings the tunnel config. Sources: mafzalkalwardev/thamesdesk, mafzalkalwardev/cyberunity, mafzalkalwardev/bayrange.
+
+### Human-in-the-loop social lead generation
+
+Canonical: https://www.induswebagency.com/blog/ai-social-lead-generation-human-in-the-loop-outreach
+
+`indus-fb-agent` is a local Windows dashboard (Python, Flask, SQLite on `127.0.0.1:8765`) that classifies permissioned English and Spanish community posts, drafts language-matched replies, and holds every outbound comment in an Approvals queue. Automated DMs are never sent. Outreach stays closed until ≥90% precision is measured separately on hand-labeled English and Spanish sets. Author cooldown is 14 days. Source: indus-fb-agent, built for Indus Transport LLC freight dispatch.
+
+### Fazal WhatsApp AI business assistant
+
+Canonical: https://www.induswebagency.com/blog/whatsapp-ai-business-automation-assistant-fazal
+
+Fazal is a TypeScript and Bun WhatsApp assistant that separates the Brain from the messaging adapter. It uses SQLite WAL plus FTS5 recall, a `looksFactual()` web-search gate (Tavily, then Brave, then DuckDuckGo), Groq inference with key rotation and model failover, Whisper for voice notes up to three minutes, and red-light silence before any LLM call when a chat involves grief, heated disputes, IBANs, addresses, or a request for space.
 
 ## Direct answers
 

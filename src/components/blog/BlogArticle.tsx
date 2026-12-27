@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/agency/PageHero";
@@ -27,6 +28,59 @@ export function ExtLink({ href: url, children }: { href: string; children: React
 export function Code({ children }: { children: React.ReactNode }) {
   return (
     <code className="rounded bg-paper-sunk px-1.5 py-0.5 font-mono text-[0.85em] text-[#0c2340]">{children}</code>
+  );
+}
+
+export function BlogFigure({
+  src,
+  alt,
+  width,
+  height,
+  scrollable = false,
+}: {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+  /** Keep wide diagrams readable by scrolling instead of shrinking labels away. */
+  scrollable?: boolean;
+}) {
+  return (
+    <figure className="overflow-hidden rounded-2xl border border-line bg-white">
+      {scrollable ? (
+        <p className="border-b border-line px-4 py-2 text-xs text-muted">Swipe sideways to read the full diagram.</p>
+      ) : null}
+      <div className={scrollable ? "overflow-x-auto" : undefined}>
+        <Image
+          src={src}
+          alt={alt}
+          width={width}
+          height={height}
+          className={scrollable ? "h-auto w-auto max-w-none min-w-[980px]" : "h-auto w-full"}
+        />
+      </div>
+      <figcaption className="border-t border-line px-4 py-3 text-sm text-muted">{alt}</figcaption>
+    </figure>
+  );
+}
+
+export function BlogPre({ children }: { children: string }) {
+  return (
+    <div>
+      <p className="mb-2 text-xs text-muted sm:hidden">Swipe sideways to read the full diagram.</p>
+      <pre className="overflow-x-auto rounded-2xl border border-line bg-[#0c2340] p-4 font-mono text-[0.72rem] leading-relaxed text-cyan-50 sm:text-xs">
+        {children}
+      </pre>
+    </div>
+  );
+}
+
+export function DirectAnswer({ children }: { children: React.ReactNode }) {
+  return (
+    <aside className="rounded-2xl border border-cyan-200 bg-cyan-50/70 p-5 text-[#0c2340]" aria-label="Direct answer">
+      <p className="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-cyan-700">Direct answer</p>
+      <div className="mt-2 leading-relaxed">{children}</div>
+    </aside>
   );
 }
 

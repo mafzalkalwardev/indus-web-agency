@@ -8,9 +8,9 @@ import { href } from "@/lib/paths";
 import { breadcrumbJsonLd } from "@/lib/schema";
 import { pageSocialMeta } from "@/lib/seo-meta";
 
-const title = "Engineering Blog — Voice AI Benchmarks and Scraping Reliability";
+const title = "Engineering Blog — Benchmarks, Reliability Checks, and Build Stories";
 const description =
-  "Proof-of-work engineering articles from INDUS Web Agency: local WebRTC voice-line load tests and nested-feed scraping reliability checks.";
+  "Proof-of-work engineering articles from INDUS Web Agency: voice-line load tests, nested-feed scraping checks, isolated Chromium desktops, human-in-the-loop lead triage, and the Fazal WhatsApp assistant.";
 
 export const metadata: Metadata = {
   title,
@@ -19,7 +19,14 @@ export const metadata: Metadata = {
     title,
     description,
     path: "/blog",
-    keywords: ["INDUS Web Agency blog", "voice AI benchmark", "web scraping reliability"],
+    keywords: [
+      "INDUS Web Agency blog",
+      "voice AI benchmark",
+      "web scraping reliability",
+      "self-hosted Chromium desktop",
+      "human-in-the-loop AI agents",
+      "WhatsApp AI assistant",
+    ],
   }),
 };
 
@@ -35,7 +42,7 @@ export default function BlogIndexPage() {
       <PageHero
         eyebrow="Engineering blog"
         title="Measured builds, logged limits"
-        description="Canonical write-ups of load tests and reliability checks from INDUS Web Agency. Numbers and stated limits are taken from the cited repositories."
+        description="Canonical write-ups of load tests, reliability checks, and production build stories from INDUS Web Agency. Numbers and stated limits are taken from the cited repositories."
       />
       <section className="mx-auto max-w-4xl px-5 py-16 sm:px-8">
         <div className="space-y-6">

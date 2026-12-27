@@ -226,6 +226,11 @@ export const CALLING_SMS_GATEWAYS_PAGE: ClusterPage = {
       title: "Voxyrn parallel AI voice lines benchmark",
       body: "Local WebRTC concurrency numbers and the pre-dial compliance guardrails that still apply before any production calling gateway.",
     },
+    {
+      href: "/blog/whatsapp-ai-business-automation-assistant-fazal",
+      title: "Fazal WhatsApp AI business assistant",
+      body: "A WhatsApp assistant that stays on the messaging channel. Calling and SMS gateways remain the telephony page.",
+    },
   ],
   faqs: [
     {
@@ -981,6 +986,16 @@ export const AUTONOMOUS_AGENTS_PAGE: ClusterPage = {
       href: "/services",
       title: "Agency services",
       body: "The full studio catalog, including workflow automation and custom software.",
+    },
+    {
+      href: "/blog/ai-social-lead-generation-human-in-the-loop-outreach",
+      title: "Human-in-the-loop social lead generation",
+      body: "Permissioned community monitoring with bilingual triage, owner approval, and a hard stop on platform warnings.",
+    },
+    {
+      href: "/blog/free-self-hosted-rdp-vpn-alternative-isolated-chromium",
+      title: "Isolated Chromium remote desktops",
+      body: "Loopback-only CDP on isolated Chromium workspaces so local agents can assist QA without exposing debug ports.",
     },
   ],
   faqs: [
