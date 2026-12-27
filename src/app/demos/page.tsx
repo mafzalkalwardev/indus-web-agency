@@ -8,12 +8,12 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/schema";
 import { absoluteCanonical, pageSocialMeta } from "@/lib/seo-meta";
 
-const title = "Live Demos";
+const title = "Live Demos of Google Voice Dialers | INDUS Web Agency";
 const description =
-  "Preview screenshots and demo videos of INDUS licensed automation tools before you subscribe.";
+  "Watch screenshots and demo videos of INDUS Google Voice dialers, MailForge, scrapers, and other licensed tools before you subscribe. Open a product page.";
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: title },
   description,
   ...pageSocialMeta({
     title,

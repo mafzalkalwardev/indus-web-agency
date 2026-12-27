@@ -87,6 +87,8 @@ export default function SocialLeadGenerationPage() {
         { href: "/autonomous-agents-synchronized-systems", label: "Autonomous agents and synchronized systems" },
         { href: "/web-scraping-data-mining", label: "Web scraping and data mining" },
         { href: "/blog/nested-feed-web-scraping-reliability-teardown", label: "Nested-feed scraping teardown" },
+        { href: "/telecom", label: "Outbound telecom software" },
+        { href: "/products", label: "Licensed products" },
       ]}
     >
       <section id="the-problem" className="scroll-mt-28">

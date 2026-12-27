@@ -1,31 +1,67 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/agency/PageHero";
+import { DirectAnswers } from "@/components/seo/DirectAnswers";
+import { EngineeringNotes } from "@/components/seo/EngineeringNotes";
 import { FaqSection } from "@/components/seo/FaqSection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { TelecomCta } from "@/components/telecom/TelecomCta";
 import { TELECOM_CRM_TYPES } from "@/lib/telecom-crm";
 import { TELECOM_PILLAR, DIALER_PRODUCT_CARDS } from "@/lib/telecom-seo";
-import { breadcrumbJsonLd, faqPageJsonLd } from "@/lib/schema";
+import { clusterPageJsonLd } from "@/lib/schema";
 import { href } from "@/lib/paths";
 import { ArrowRight, Phone, Database, MapPin, Mic } from "lucide-react";
-import { selfReferencingMeta } from "@/lib/seo-meta";
+import { pageSocialMeta } from "@/lib/seo-meta";
 
 export const metadata: Metadata = {
-  title: "Outbound Telecommunications Software — Dialers & CRMs",
+  title: { absolute: TELECOM_PILLAR.metaTitle },
   description: TELECOM_PILLAR.description,
   keywords: [...TELECOM_PILLAR.keywords],
-  ...selfReferencingMeta("/telecom"),
+  ...pageSocialMeta({
+    title: TELECOM_PILLAR.metaTitle,
+    description: TELECOM_PILLAR.description,
+    path: "/telecom",
+    keywords: [...TELECOM_PILLAR.keywords],
+  }),
 };
 
 export default function TelecomPillarPage() {
-  const jsonLd = [
-    breadcrumbJsonLd([
+  const jsonLd = clusterPageJsonLd({
+    serviceName: "Outbound telecommunications software",
+    description: TELECOM_PILLAR.description,
+    path: "/telecom",
+    serviceType: "Google Voice auto dialer and telecom CRM software",
+    knowsAbout: [
+      "Google Voice auto dialers",
+      "Multi-slot parallel dialing",
+      "AI voice agents",
+      "Outbound telecom CRM",
+      "Dispatch calling workflows",
+    ],
+    services: [
+      ...DIALER_PRODUCT_CARDS.map((card) => ({
+        name: card.name,
+        description: `${card.blurb} ${card.price}.`,
+      })),
+      {
+        name: "Custom telecom CRM development",
+        description:
+          "Studio builds for outbound, dispatch, and call-center CRMs when licensed dialer modules do not match the workflow.",
+      },
+    ],
+    breadcrumbs: [
       { name: "Home", path: "/" },
       { name: "Telecom", path: "/telecom" },
-    ]),
-    faqPageJsonLd(TELECOM_PILLAR.faqs),
-  ];
+    ],
+    faqs: TELECOM_PILLAR.faqs,
+    software: {
+      name: "INDUS Google Voice auto dialers",
+      description:
+        "Licensed Google Voice dialers from DOM/BOM Starter through Enterprise AI Multi-Slot, with CRM modules on higher plans.",
+      applicationCategory: "BusinessApplication",
+      operatingSystem: "Windows, Chrome",
+    },
+  });
 
   return (
     <div className="bg-paper">
@@ -35,7 +71,15 @@ export default function TelecomPillarPage() {
       </PageHero>
 
       <section className="mx-auto max-w-3xl px-5 py-12 sm:px-8">
-        <p className="text-lg leading-relaxed text-[#0c2340]">{TELECOM_PILLAR.answer}</p>
+        <DirectAnswers
+          className="mt-0"
+          items={[
+            {
+              q: "What outbound telecom software does INDUS license?",
+              a: TELECOM_PILLAR.answer,
+            },
+          ]}
+        />
       </section>
 
       <section className="border-y border-line bg-white py-16">
@@ -149,6 +193,33 @@ export default function TelecomPillarPage() {
           </div>
         </div>
       </section>
+
+      <EngineeringNotes
+        heading="Engineering notes for outbound calling"
+        intro="Measured write-ups behind the dialer, voice, and assistant work. These articles keep the same product facts as the catalog pages."
+        items={[
+          {
+            href: "/blog/voxyrn-parallel-ai-voice-lines-benchmark",
+            title: "Voxyrn parallel AI voice lines benchmark",
+            body: "Local WebRTC load-test numbers for 1 to 10 AI voice lines on one Windows PC, including where model contention—not CPU%—became the limit.",
+          },
+          {
+            href: "/blog/whatsapp-ai-business-automation-assistant-fazal",
+            title: "Fazal WhatsApp AI business assistant",
+            body: "How the WhatsApp assistant keeps replies short, recalls verified history, and hands grief, disputes, and sensitive logistics to a human.",
+          },
+          {
+            href: "/blog/ai-social-lead-generation-human-in-the-loop-outreach",
+            title: "Human-in-the-loop AI lead generation",
+            body: "A permissioned community-feed workflow that drafts replies for owner approval. Automated DMs are not sent.",
+          },
+          {
+            href: "/compare/gv-auto-dialer-vs-desktop-dialer",
+            title: "GV Auto Dialer vs desktop dialers",
+            body: "Chrome extension trial versus licensed Windows DOM/BOM Starter and Multi-Slot Agent plans.",
+          },
+        ]}
+      />
 
       <section className="mx-auto max-w-3xl px-5 py-16 sm:px-8">
         <FaqSection faqs={TELECOM_PILLAR.faqs} />

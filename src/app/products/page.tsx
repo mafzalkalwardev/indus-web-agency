@@ -10,13 +10,14 @@ import { breadcrumbJsonLd, faqPageJsonLd, softwareItemListJsonLd } from "@/lib/s
 import { pageSocialMeta } from "@/lib/seo-meta";
 import { href } from "@/lib/paths";
 import { GvAutoDialerCta } from "@/components/products/GvAutoDialerCta";
+import { EngineeringNotes } from "@/components/seo/EngineeringNotes";
 
-const title = "Products we publish";
+const title = "Licensed Google Voice Dialers and Tools | INDUS Web";
 const description =
-  "MailForge, Routelix, Laneora, Article Pulse, Bulk Phone Number Verifier, CarrierSource, Tapvio, Inkcadence, and PakOption (coming soon) from INDUS Web Agency.";
+  "Browse INDUS licensed products: Google Voice auto dialers from $29/mo, MailForge email tools, scrapers, and verifiers. Open a product page or subscribe.";
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: title },
   description,
   ...pageSocialMeta({
     title,
@@ -92,6 +93,33 @@ export default function ProductsPage() {
         </p>
         <FaqSection faqs={[...PRODUCT_FAQS]} />
       </section>
+
+      <EngineeringNotes
+        heading="Engineering notes behind the catalog"
+        intro="These teardowns explain how the published tools and related assistants were measured or built. Product prices and licenses stay on the catalog pages."
+        items={[
+          {
+            href: "/blog/voxyrn-parallel-ai-voice-lines-benchmark",
+            title: "Voxyrn parallel AI voice lines benchmark",
+            body: "Load-test results for parallel local AI voice lines on one Windows PC, useful context before sizing an AI dialer or voice agent.",
+          },
+          {
+            href: "/blog/whatsapp-ai-business-automation-assistant-fazal",
+            title: "Fazal WhatsApp AI business assistant",
+            body: "Architecture notes for a WhatsApp assistant with verified recall, short replies, and human handoff on sensitive chats.",
+          },
+          {
+            href: "/blog/nested-feed-web-scraping-reliability-teardown",
+            title: "Nested-feed web scraping reliability teardown",
+            body: "Seven silent parsing failures in nested feeds, and the fail-closed checks that keep structured data from writing plausible wrong rows.",
+          },
+          {
+            href: "/blog/free-self-hosted-rdp-vpn-alternative-isolated-chromium",
+            title: "Isolated Chromium desktops as an RDP alternative",
+            body: "Persistent browser workspaces over HTTPS/noVNC, with isolated profiles and no public VNC ports.",
+          },
+        ]}
+      />
 
       <ProductsClient />
     </div>

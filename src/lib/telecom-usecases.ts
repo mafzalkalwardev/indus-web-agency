@@ -6,6 +6,7 @@ export interface TelecomUseCase {
   primaryKeyword: string;
   secondaryKeywords: string[];
   title: string;
+  metaTitle?: string;
   description: string;
   answer: string;
   who: string;
@@ -136,9 +137,10 @@ export const TELECOM_USE_CASES: TelecomUseCase[] = [
       "parallel dialer for SDR",
       "sales development dialer",
     ],
-    title: "Best Sales Dialers for SDR & Outbound Teams",
+    title: "What Dialer Should Outbound SDR Teams Use in 2026?",
+    metaTitle: "What Dialer Should Outbound SDR Teams Use? | INDUS",
     description:
-      "Sales dialer software for SDR outbound—multi-slot parallel dialing, AMD, CRM dispositions, and optional AI from INDUS Web Agency.",
+      "Outbound SDR teams use parallel Google Voice dialers so agents only take picked calls. INDUS Multi-Slot starts at $79/mo with call logs. Compare plans.",
     answer:
       "SDR teams need more live conversations per hour. INDUS Multi-Slot Agent dials multiple Google Voice lines in parallel and shows only the picked call; CRM modules capture dispositions for coaching and pipeline follow-up.",
     who: "SDR/BDR teams, AE outbound blocks, and agencies running appointment-setting campaigns.",
@@ -167,9 +169,10 @@ export const TELECOM_USE_CASES: TelecomUseCase[] = [
       "meeting booking auto dialer",
       "calendar booking cold call dialer",
     ],
-    title: "Best Auto Dialers for Appointment Setting",
+    title: "Auto Dialers for Home Services Appointment Setting",
+    metaTitle: "Home Services Appointment Setting Dialers | INDUS Web",
     description:
-      "Auto dialers for appointment setters—multi-slot calling plus AI agents that book meetings and log CRM outcomes.",
+      "Home-services appointment teams can use INDUS multi-slot Google Voice dialers and AI booking scripts, then log meetings in CRM. Compare plans from $29/mo.",
     answer:
       "Appointment-setting dialers maximize connects and capture booked meetings as dispositions. INDUS dialers support high-volume calling; AI Agent tiers can run booking scripts before handing off to humans.",
     who: "Appointment-setting agencies, inside sales, and local-service lead follow-up teams.",
@@ -229,9 +232,10 @@ export const TELECOM_USE_CASES: TelecomUseCase[] = [
       "carrier sales dialer",
       "logistics cold calling dialer",
     ],
-    title: "Best Dialers for Dispatch & Freight Outbound",
+    title: "Dispatch Dialer Software for Freight and Carrier Sales",
+    metaTitle: "Dispatch Dialer Software for Freight Teams | INDUS",
     description:
-      "Dispatch dialer software for freight brokers and carrier sales—multi-slot calling, CRM, and FMCSA list building from INDUS.",
+      "Freight dispatch desks use INDUS multi-slot Google Voice dialers, CRM carrier history, and FMCSA list tools. Compare plans from $79/mo or request a custom CRM.",
     answer:
       "Dispatch teams live on the phone. INDUS Multi-Slot and AI dialers increase connects while CRM logs keep carrier/shipper history; FMCSA scrapers help build calling lists.",
     who: "Freight brokers, carrier sales, and logistics outbound desks worldwide (English ops).",
@@ -480,9 +484,10 @@ export const TELECOM_USE_CASES: TelecomUseCase[] = [
       "Google Voice CRM dialer",
       "Chrome Google Voice dialer",
     ],
-    title: "Best Google Voice Auto Dialers",
+    title: "Best Google Voice Auto Dialers — Plans from $29/mo",
+    metaTitle: "Best Google Voice Auto Dialers from $29/mo | INDUS",
     description:
-      "Google Voice auto dialer software—DOM automation, multi-slot parallel dialing, and AI agents from INDUS Web Agency.",
+      "Google Voice teams can license INDUS auto dialers from $29/mo: starter, multi-slot, and AI plans with CRM. Compare tiers or open the Chrome extension trial.",
     answer:
       "If your team already uses Google Voice, autodialers can automate that workflow instead of forcing a PBX migration. INDUS offers four tiers from solo DOM/BOM to enterprise AI multi-slot with CRM.",
     who: "Any outbound team on Google Voice worldwide (subject to Google Voice availability and terms).",

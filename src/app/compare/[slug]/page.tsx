@@ -25,7 +25,7 @@ export async function generateMetadata({
   const page = getComparison(slug);
   if (!page) return { title: "Comparison not found" };
   return {
-    title: page.metaTitle,
+    title: page.metaTitle.includes("INDUS") ? { absolute: page.metaTitle } : page.metaTitle,
     description: page.description,
     keywords: [page.primaryKeyword, ...page.secondaryKeywords, "INDUS Web Agency"],
     alternates: { canonical: `/compare/${page.slug}` },

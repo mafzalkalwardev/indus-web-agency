@@ -5,8 +5,9 @@ import { Mail, MessageCircle } from "lucide-react";
 import { selfReferencingMeta } from "@/lib/seo-meta";
 
 export const metadata = {
-  title: "Start a Project",
-  description: "Request custom software, a website, or automation project from INDUS Web Agency.",
+  title: { absolute: "Start a Custom Dialer, CRM, or Website Project Now" },
+  description:
+    "Tell INDUS what to build: a custom CRM, dialer workflow, website, or automation. Share the brief and get next steps plus a rough scope within 24 hours.",
   ...selfReferencingMeta("/start-project"),
 };
 

@@ -7,9 +7,9 @@ import { selfReferencingMeta } from "@/lib/seo-meta";
 import { href } from "@/lib/paths";
 
 export const metadata = {
-  title: "About Us & Team",
+  title: { absolute: "About INDUS Web Agency Engineers Behind the Dialers" },
   description:
-    "Meet the INDUS Web Agency team — a software studio building custom products, websites, and automation tools for operators worldwide.",
+    "Meet Muhammad Afzal and Muhammad Ahmed, the INDUS team behind Google Voice dialers, custom CRMs, and licensed tools. Read the studio story or start a project.",
   ...selfReferencingMeta("/about"),
 };
 

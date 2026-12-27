@@ -32,9 +32,9 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Best Auto Dialers for Cold Calling, Telecom & AI Sales (2026)",
+  title: { absolute: "Best Auto Dialer Service: Google Voice | INDUS Web" },
   description:
-    "Auto dialers for telecommunication, cold calling, and AI agents that qualify or close sales. Compare INDUS Google Voice multi-slot and AI dialers from $29/mo—global outbound teams.",
+    "Compare INDUS Google Voice auto dialers from $29/mo: multi-slot parallel lines, AI calling, and CRM logs. See which plan fits cold calling or dispatch.",
   keywords: [...PRIMARY_FOCUS_KEYWORDS],
   ...selfReferencingMeta("/telecom/best-auto-dialers"),
 };

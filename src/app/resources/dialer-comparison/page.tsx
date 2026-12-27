@@ -6,9 +6,9 @@ import { href } from "@/lib/paths";
 import { selfReferencingMeta } from "@/lib/seo-meta";
 
 export const metadata = {
-  title: "Auto Dialer Comparison Chart — Print & PDF",
+  title: { absolute: "Printable Google Voice Auto Dialer Chart | INDUS Web" },
   description:
-    "Full INDUS auto dialer comparison chart. Print or save as PDF — DOM starter, multi-slot, AI solo, and enterprise AI dispatch plans.",
+    "Print or save the INDUS auto dialer comparison chart: DOM starter from $29/mo, multi-slot, AI solo, and enterprise AI plans with CRM and admin features.",
   ...selfReferencingMeta("/resources/dialer-comparison"),
 };
 

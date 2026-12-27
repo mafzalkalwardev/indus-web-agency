@@ -64,6 +64,7 @@ export default function NestedFeedTeardownPage() {
         { href: "/web-scraping-data-mining", label: "Web scraping and data mining" },
         { href: "/ai-agents", label: "Custom AI agents" },
         { href: "/autonomous-agents-synchronized-systems", label: "Autonomous agents and synchronized systems" },
+        { href: "/products", label: "Licensed products" },
       ]}
     >
       <p>

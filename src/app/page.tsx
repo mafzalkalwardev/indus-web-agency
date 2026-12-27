@@ -13,8 +13,11 @@ import { FeaturedServiceBand } from "@/components/services/ServiceLanding";
 import { AiAgentClusterBand, ServiceClusterBand } from "@/components/services/AiAgentClusterLanding";
 import type { Metadata } from "next";
 import { selfReferencingMeta } from "@/lib/seo-meta";
+import { SITE_SEO } from "@/lib/site-config";
 
 export const metadata: Metadata = {
+  title: { absolute: SITE_SEO.title },
+  description: SITE_SEO.description,
   ...selfReferencingMeta("/"),
 };
 

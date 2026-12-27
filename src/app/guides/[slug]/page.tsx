@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const guide = getGuide(slug);
   if (!guide) return { title: "Guide not found" };
   return {
-    title: guide.title,
+    title: guide.metaTitle ? { absolute: guide.metaTitle } : guide.title,
     description: guide.description,
     ...selfReferencingMeta(`/guides/${guide.slug}`),
   };

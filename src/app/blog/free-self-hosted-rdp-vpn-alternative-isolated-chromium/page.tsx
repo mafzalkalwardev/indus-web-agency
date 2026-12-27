@@ -87,6 +87,7 @@ export default function IsolatedChromiumPage() {
         { href: "/device-bridges-gateways", label: "Device bridges and gateways" },
         { href: "/autonomous-agents-synchronized-systems", label: "Autonomous agents and synchronized systems" },
         { href: "/ai-agents", label: "Custom AI agents" },
+        { href: "/products", label: "Licensed products" },
       ]}
     >
       <DirectAnswer>

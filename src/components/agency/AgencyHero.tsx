@@ -47,8 +47,8 @@ export function AgencyHero() {
           </h1>
 
           <p className="mt-7 max-w-md text-lg leading-relaxed text-slate-200">
-            INDUS is a studio for custom software, considered websites, and automation —
-            from first sketch to shipped product. Plus a shelf of tools you can license today.
+            INDUS licenses Google Voice auto dialers and builds custom CRMs, websites, and
+            automation. Browse live products, watch demos, or start a studio project.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-3">
@@ -58,7 +58,7 @@ export function AgencyHero() {
               </Link>
             </Button>
             <Button asChild variant="outline" size="lg">
-              <Link href={href("/work")}>View our work</Link>
+              <Link href={href("/products")}>Browse products</Link>
             </Button>
           </div>
 

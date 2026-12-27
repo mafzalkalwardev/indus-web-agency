@@ -22,10 +22,22 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!product) return { title: "Product Not Found" };
 
   const category = CATEGORY_LABELS[product.category].toLowerCase();
-  const description = `${product.description} Available from INDUS Web Agency with secure subscription licensing, setup guidance, and professional support.`;
+  const dialerSeo: Record<string, { title: string; description: string }> = {
+    "dialer-ai-multi-slot": {
+      title: "Enterprise AI Google Voice Multi-Slot Dialer | INDUS",
+      description:
+        "AI talks on the picked Google Voice call while parallel slots keep dialing. Enterprise AI Multi-Slot starts at $199/mo. Review the demo and subscribe.",
+    },
+  };
+  const seo = dialerSeo[product.slug];
+  const title = seo?.title ?? `${product.name} ${category}`;
+  const metadataTitle = seo ? { absolute: seo.title } : title;
+  const description =
+    seo?.description ??
+    `${product.description} Available from INDUS Web Agency with secure subscription licensing, setup guidance, and professional support.`;
 
   return {
-    title: `${product.name} ${category}`,
+    title: metadataTitle,
     description,
     keywords: [
       product.name,

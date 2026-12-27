@@ -3,6 +3,7 @@ import type { FaqItem } from "@/lib/schema";
 export interface GuideArticle {
   slug: string;
   title: string;
+  metaTitle?: string;
   description: string;
   readMinutes: number;
   publishedAt: string;
@@ -446,9 +447,10 @@ export const GUIDES: GuideArticle[] = [
   },
   {
     slug: "best-auto-dialers-cold-calling-2026",
-    title: "Best Auto Dialers for Cold Calling (2026)",
+    title: "Best Auto Dialer Service for Cold Calling Teams 2026",
+    metaTitle: "Best Auto Dialer Service for Cold Calls | INDUS Web",
     description:
-      "What to look for in auto dialers for cold calling—power vs multi-slot/parallel, CRM logging, and when to add an AI agent. INDUS shortlist for SDR teams worldwide.",
+      "Looking for the best auto dialer service for cold calling? Compare multi-slot Google Voice plans, CRM logging, and AI agents. INDUS plans start at $29/mo.",
     readMinutes: 8,
     publishedAt: "2026-04-20",
     category: "telecom",
