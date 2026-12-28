@@ -3,7 +3,6 @@ import {
   BlogArticle,
   BlogTable,
   Code,
-  ExtLink,
   SiteLink,
 } from "@/components/blog/BlogArticle";
 import { getBlogPost, NESTED_FEED_FAQS } from "@/lib/blog";
@@ -279,7 +278,7 @@ export default function NestedFeedTeardownPage() {
         <p className="mt-6 text-sm">
           <em>
             Teardown by{" "}
-            <ExtLink href="https://github.com/mafzalkalwardev">Muhammad Afzal Kalwar</ExtLink>, Founder
+            <SiteLink href="/founder">Muhammad Afzal Kalwar</SiteLink>, Founder
             of INDUS Web Agency. Grounded in verified reliability fixes from{" "}
             <Code>mafzalkalwardev/indus-fb-agent</Code>.
           </em>

@@ -3,7 +3,6 @@ import {
   BlogArticle,
   BlogTable,
   Code,
-  ExtLink,
   SiteLink,
 } from "@/components/blog/BlogArticle";
 import { getBlogPost } from "@/lib/blog";
@@ -345,7 +344,7 @@ export default function VoxyrnBenchmarkPage() {
         <p className="mt-6 text-sm">
           <em>
             Benchmarked by{" "}
-            <ExtLink href="https://github.com/mafzalkalwardev">Muhammad Afzal Kalwar</ExtLink>, INDUS Web
+            <SiteLink href="/founder">Muhammad Afzal Kalwar</SiteLink>, INDUS Web
             Agency. Source: <Code>mafzalkalwardev/voxyrn</Code> (<Code>docs/WEBRTC_LOAD_TEST.md</Code>).
           </em>
         </p>

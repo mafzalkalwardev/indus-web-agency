@@ -32,6 +32,11 @@ export const ORGANIZATION_SAME_AS = [
   "https://linktr.ee/mafzalkalwardev",
   SITE_CONTACT.whatsappUrl,
   GV_AUTO_DIALER.url,
+  "https://clutch.co/profile/indus-web-agency",
+  "https://www.goodfirms.co/company/indus-web-agency",
+  "https://techbehemoths.com/company/indus-web-agency",
+  "https://www.sortlist.com/agency/indus-web-agency",
+  "https://themanifest.com/company/indus-web-agency",
 ] as const;
 
 /** Core capabilities for Organization knowsAbout. Not the keyword dump. */

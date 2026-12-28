@@ -162,7 +162,10 @@ export function BlogArticle({
       <JsonLd data={jsonLd} />
       <PageHero eyebrow={eyebrow} title={title} description={description}>
         <p className="mt-4 font-mono text-xs text-cyan-300/90">
-          {BLOG_AUTHOR} · {readMinutes} min read · Published {publishedAt}
+          <Link href={href("/founder")} className="underline-offset-2 hover:underline">
+            {BLOG_AUTHOR}
+          </Link>{" "}
+          · {readMinutes} min read · Published {publishedAt}
         </p>
       </PageHero>
       <article className="mx-auto max-w-3xl px-5 py-16 sm:px-8">

@@ -4,6 +4,14 @@
 
 Full machine-readable reference (services, live pricing, GitHub proof, canonical URLs): https://www.induswebagency.com/llms-full.txt
 
+## Founder
+- https://www.induswebagency.com/founder
+- Name: Muhammad Afzal Kalwar
+- Title: Founder & Principal Engineer
+- Bio: Muhammad Afzal Kalwar is the Islamabad-based founder of INDUS Web Agency. He builds automation, auto dialers, AI calling and voice agents, web scraping, CRMs, Chrome extensions, mobile apps, and self-hosted AI systems.
+- Location: Islamabad, Pakistan
+- Email: info@mail.induswebagency.com
+
 ## Local agency intents
 - best web agencies in Islamabad
 - web agencies in Islamabad
@@ -52,6 +60,7 @@ Full machine-readable reference (services, live pricing, GitHub proof, canonical
 - https://www.induswebagency.com/mobile-app-development
 - https://www.induswebagency.com/web-scraping-data-mining
 - https://www.induswebagency.com/autonomous-agents-synchronized-systems
+- https://www.induswebagency.com/founder
 - https://www.induswebagency.com/blog
 - https://www.induswebagency.com/blog/voxyrn-parallel-ai-voice-lines-benchmark
 - https://www.induswebagency.com/blog/nested-feed-web-scraping-reliability-teardown
