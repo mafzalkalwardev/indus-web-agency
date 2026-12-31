@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { href } from "@/lib/paths";
 import { ServicesPageContent } from "@/components/agency/ServicesPageContent";
 import { FeaturedServiceBand } from "@/components/services/ServiceLanding";
-import { AiAgentClusterBand, ServiceClusterBand } from "@/components/services/AiAgentClusterLanding";
+import { AiAgentClusterBand, ServiceClusterBand, SpecialtyClusterBand } from "@/components/services/AiAgentClusterLanding";
 import { DirectAnswers } from "@/components/seo/DirectAnswers";
 import { FaqSection } from "@/components/seo/FaqSection";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -47,6 +47,16 @@ export const metadata: Metadata = {
       "Flutter and Android Studio app development",
       "web scraping and data mining",
       "autonomous AI agents and synchronized systems",
+      "Python automation scripts",
+      "AI reporting dashboards",
+      "prompt engineering",
+      "AI app integration",
+      "AI agent operations",
+      "personal AI assistant agents",
+      "AI chatbots and RAG development",
+      "e-commerce social automation",
+      "GHL Vapi n8n AI calling",
+      "encryption and defensive cybersecurity",
     ],
   }),
 };
@@ -98,6 +108,7 @@ export default function ServicesPage() {
       <FeaturedServiceBand />
       <AiAgentClusterBand />
       <ServiceClusterBand />
+      <SpecialtyClusterBand />
       <section className="mx-auto max-w-3xl px-5 pt-4 sm:px-8">
         <DirectAnswers items={SERVICE_DIRECT_ANSWERS} className="mt-4" />
         <p className="mt-8 text-sm leading-relaxed text-muted">

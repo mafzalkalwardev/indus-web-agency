@@ -314,6 +314,11 @@ export const AI_AGENTS_PAGE: ClusterPage = {
       body: "A Brain-and-adapter WhatsApp assistant with SQLite FTS5 memory, factuality-gated search, and red-light human handoff.",
     },
     {
+      href: "/ai-chatbots-rag-development",
+      title: "AI chatbots and RAG development",
+      body: "Chatbots, RAG, vector databases, and Docker deployment. This hub stays the agent architecture page.",
+    },
+    {
       href: "/blog/free-self-hosted-rdp-vpn-alternative-isolated-chromium",
       title: "Isolated Chromium remote desktops",
       body: "Persistent Chromium workspaces behind noVNC over HTTPS, with CDP bound to loopback so local agents can assist QA.",

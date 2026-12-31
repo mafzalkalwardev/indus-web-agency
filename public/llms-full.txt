@@ -122,6 +122,66 @@ Canonical: https://www.induswebagency.com/autonomous-agents-synchronized-systems
 
 This page covers autonomous agents, AI agents development and training, workflow and revenue-ops automation agents, authorized profile and account automation, and synchronized systems development, including multi-device and multi-service real-time state synchronization and event-driven sync architectures. Agents run on accounts the business owns, with a human approval gate on public or paid steps. The studio does not advertise earning bots or CAPTCHA bypass. The custom AI agents hub remains https://www.induswebagency.com/ai-agents.
 
+### Python automation scripts
+
+Canonical: https://www.induswebagency.com/python-automation-scripts
+
+Python scripts that process CSV or Excel files, extract named fields, write a new CSV, run ETL, and run on a schedule. Offline Windows Python plus Ollama suites keep the model on a PC the operator controls when that is the brief. The Python and Rust hub remains https://www.induswebagency.com/python-rust-automation.
+
+### AI reporting dashboards
+
+Canonical: https://www.induswebagency.com/ai-reporting-dashboards
+
+AI-driven reporting automation, interactive dashboards, data visualization, and BI refresh jobs connected to existing data sources. AI commentary stays a draft until a person publishes it.
+
+### Prompt engineering
+
+Canonical: https://www.induswebagency.com/prompt-engineering
+
+Hand-written system prompts, evaluation sets, prompt optimization for accuracy and cost, and prompt libraries for teams.
+
+### AI app integration
+
+Canonical: https://www.induswebagency.com/ai-app-integration
+
+LLM API integration into existing websites and mobile apps, inspection-report analysis, personalized recommendation drafts, and CRM workflow automation with GoHighLevel, GorillaDesk, and HubSpot. Field service, pest control, and home services are example industries only. This page does not name a client company.
+
+### AI agent operations
+
+Canonical: https://www.induswebagency.com/ai-agent-operations
+
+Maintain and harden existing AI agents: scheduled routines, prompts, reusable skills, MCP connectors, repair of duplicate or broken automations, Notion ops wiki, Zapier, Make, or n8n, and integrations with Square, Shopify, Supabase, Firebase, and Vercel when those tools are already in the stack. Documentation and a weekly update are part of the engagement.
+
+### Personal AI assistant agents
+
+Canonical: https://www.induswebagency.com/personal-ai-assistant-agents
+
+Personal AI executive assistant and multi-agent business ecosystem: daily briefings, calendar, email triage, CRM, content drafts to WordPress, SEO monitoring, social repurposing, invoicing prep, travel planning, and computer-use agents. Architecture can use n8n, OpenAI, and Claude. The system is built incrementally. Sends, posts, and payments wait for a person.
+
+### AI chatbots and RAG development
+
+Canonical: https://www.induswebagency.com/ai-chatbots-rag-development
+
+Chatbots, RAG, vector databases (Pinecone, ChromaDB, FAISS), LangChain, LangGraph, CrewAI, AutoGen, memory, WhatsApp and website chatbots, voice AI, API and CRM integration, and Docker deployment. Related hub: https://www.induswebagency.com/ai-agents. WhatsApp write-up: https://www.induswebagency.com/blog/whatsapp-ai-business-automation-assistant-fazal
+
+### E-commerce social automation
+
+Canonical: https://www.induswebagency.com/ecommerce-social-automation
+
+eBay and e-commerce social automation: import sold listings through eBay APIs, approval dashboard, branded images and captions, scheduled publishing to Facebook, Instagram, Threads, and TikTok through official APIs or schedulers, duplicate prevention, and low-cost stacks such as Make, Google Sheets, Cloudinary, and Buffer. Accounts stay client-owned. Multi-brand and multi-client management uses team access and scheduling.
+
+### GHL, Vapi, and n8n AI calling
+
+Canonical: https://www.induswebagency.com/ghl-vapi-n8n-ai-calling
+
+Complete GoHighLevel, n8n, and Vapi AI calling setups: niche voice agents, public business-directory lead sourcing with compliance, decision-maker capture, follow-up email, and CRM pipelines. Builds follow consent, TCPA duties, DNC scrubbing, calling hours, opt-out, and B2B calling where permitted. Related pages: https://www.induswebagency.com/calling-sms-gateways, https://www.induswebagency.com/multilingual-voice-calling-agents, https://www.induswebagency.com/web-scraping-data-mining
+
+### Encryption and cybersecurity
+
+Canonical: https://www.induswebagency.com/encryption-cybersecurity
+
+Defensive security: encryption and decryption in apps and data pipelines the client owns, key management, Windows hardening and configuration, and security reviews of owned software. The studio does not offer cracking, decryption of third-party software, game bot clients, DRM or anti-cheat bypass, or unauthorized access.
+
 ## Products and live pricing
 
 Licensed downloads are monthly subscriptions. Admin approval is required before download. Prices below are the plan prices in the product catalog.
@@ -256,6 +316,16 @@ Only repositories already cited on induswebagency.com. Proof is the repository. 
 - Mobile app development: https://www.induswebagency.com/mobile-app-development
 - Web scraping and data mining: https://www.induswebagency.com/web-scraping-data-mining
 - Autonomous agents and synchronized systems: https://www.induswebagency.com/autonomous-agents-synchronized-systems
+- Python automation scripts: https://www.induswebagency.com/python-automation-scripts
+- AI reporting dashboards: https://www.induswebagency.com/ai-reporting-dashboards
+- Prompt engineering: https://www.induswebagency.com/prompt-engineering
+- AI app integration: https://www.induswebagency.com/ai-app-integration
+- AI agent operations: https://www.induswebagency.com/ai-agent-operations
+- Personal AI assistant agents: https://www.induswebagency.com/personal-ai-assistant-agents
+- AI chatbots and RAG development: https://www.induswebagency.com/ai-chatbots-rag-development
+- E-commerce social automation: https://www.induswebagency.com/ecommerce-social-automation
+- GHL, Vapi, and n8n AI calling: https://www.induswebagency.com/ghl-vapi-n8n-ai-calling
+- Encryption and cybersecurity: https://www.induswebagency.com/encryption-cybersecurity
 - Pakistan telecom: https://www.induswebagency.com/pakistan-telecom-solutions
 - Python and Rust automation: https://www.induswebagency.com/python-rust-automation
 - Pricing: https://www.induswebagency.com/pricing
@@ -339,5 +409,7 @@ Where is mobile app development described? https://www.induswebagency.com/mobile
 Where are web scrapers and data mining described? https://www.induswebagency.com/web-scraping-data-mining. Collection is public-page, rate-limited, and ToS-aware. CAPTCHA bypass is not offered.
 
 Where are autonomous agents and synchronized systems described? https://www.induswebagency.com/autonomous-agents-synchronized-systems. Profile automation is for authorized business accounts. Earning bots and CAPTCHA bypass are not offered.
+
+Where are the specialty service pages? Python automation scripts: https://www.induswebagency.com/python-automation-scripts. AI reporting dashboards: https://www.induswebagency.com/ai-reporting-dashboards. Prompt engineering: https://www.induswebagency.com/prompt-engineering. AI app integration: https://www.induswebagency.com/ai-app-integration. AI agent operations: https://www.induswebagency.com/ai-agent-operations. Personal AI assistant agents: https://www.induswebagency.com/personal-ai-assistant-agents. AI chatbots and RAG: https://www.induswebagency.com/ai-chatbots-rag-development. E-commerce social automation: https://www.induswebagency.com/ecommerce-social-automation. GHL, Vapi, and n8n AI calling: https://www.induswebagency.com/ghl-vapi-n8n-ai-calling. Encryption and cybersecurity: https://www.induswebagency.com/encryption-cybersecurity.
 
 How do I contact the studio? Email info@mail.induswebagency.com or WhatsApp +92 307 9670503.

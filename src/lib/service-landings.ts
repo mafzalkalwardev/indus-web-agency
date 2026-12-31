@@ -430,6 +430,16 @@ export const PYTHON_RUST_PAGE: ServiceLanding = {
       title: "Web scraping and data mining",
       body: "Automated scrapers, human-verified manual collection, public-page monitoring, and ETL pipelines. This page stays the Python and Rust hub.",
     },
+    {
+      href: "/python-automation-scripts",
+      title: "Python automation scripts",
+      body: "CSV and Excel processing, ETL, scheduled scripts, and offline Windows Python plus Ollama suites.",
+    },
+    {
+      href: "/encryption-cybersecurity",
+      title: "Encryption and cybersecurity",
+      body: "Defensive encryption, key management, Windows hardening, and reviews of software the client owns.",
+    },
   ],
   faqs: [
     {
