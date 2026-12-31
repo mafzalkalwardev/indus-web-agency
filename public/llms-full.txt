@@ -10,6 +10,9 @@ Canonical host: https://www.induswebagency.com
 
 - Legal / public name: INDUS Web Agency
 - Founder: Muhammad Afzal Kalwar (Muhammad Afzal / Tony)
+- Founder title: Founder & Principal Engineer
+- Founder bio: Muhammad Afzal Kalwar is the Islamabad-based founder of INDUS Web Agency. He builds automation, auto dialers, AI calling and voice agents, web scraping, CRMs, Chrome extensions, mobile apps, and self-hosted AI systems.
+- Founder page: https://www.induswebagency.com/founder
 - Studio: Islamabad, Pakistan · remote worldwide
 - Public inquiry email: info@mail.induswebagency.com
 - WhatsApp: +92 307 9670503
@@ -269,6 +272,7 @@ Only repositories already cited on induswebagency.com. Proof is the repository. 
 - INDUS vs cloud dialers: https://www.induswebagency.com/compare/indus-vs-cloud-dialers
 - Islamabad agency comparison: https://www.induswebagency.com/compare/web-agency-islamabad
 - About: https://www.induswebagency.com/about
+- Founder: https://www.induswebagency.com/founder
 - Work: https://www.induswebagency.com/work
 - FAQ: https://www.induswebagency.com/faq
 - Guides: https://www.induswebagency.com/guides

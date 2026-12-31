@@ -38,6 +38,9 @@ export default function AboutPage() {
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg">
+                <Link href={href("/founder")}>Founder profile</Link>
+              </Button>
+              <Button asChild variant="outline" size="lg">
                 <Link href={href("/contact")}>Contact the team</Link>
               </Button>
             </div>

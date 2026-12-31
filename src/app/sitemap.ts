@@ -45,6 +45,7 @@ const staticRoutes: {
   { path: "/autonomous-agents-synchronized-systems", priority: 0.9, changeFrequency: "weekly" as const },
   { path: "/work", priority: 0.9, changeFrequency: "weekly" as const },
   { path: "/about", priority: 0.85, changeFrequency: "monthly" as const },
+  { path: "/founder", priority: 0.86, changeFrequency: "monthly" as const },
   { path: "/contact", priority: 0.85, changeFrequency: "monthly" as const },
   { path: "/start-project", priority: 0.9, changeFrequency: "monthly" as const },
   { path: "/products", priority: 0.95, changeFrequency: "weekly" as const },
