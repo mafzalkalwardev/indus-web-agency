@@ -4,6 +4,8 @@ import { PageHero } from "@/components/agency/PageHero";
 import { DirectAnswers } from "@/components/seo/DirectAnswers";
 import { EngineeringNotes } from "@/components/seo/EngineeringNotes";
 import { FaqSection } from "@/components/seo/FaqSection";
+import { BuyerRequests } from "@/components/services/BuyerRequests";
+import { withBuyerFaqs } from "@/lib/buyer-coverage";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { TelecomCta } from "@/components/telecom/TelecomCta";
 import { TELECOM_CRM_TYPES } from "@/lib/telecom-crm";
@@ -204,6 +206,11 @@ export default function TelecomPillarPage() {
             body: "Local WebRTC load-test numbers for 1 to 10 AI voice lines on one Windows PC, including where model contention—not CPU%—became the limit.",
           },
           {
+            href: "/realtime-voice-ai-infrastructure",
+            title: "Real-time voice AI infrastructure",
+            body: "SIP, WebRTC, streaming speech, barge-in, and concurrent-line scaling. Licensed Google Voice dialers stay on this telecom hub.",
+          },
+          {
             href: "/blog/whatsapp-ai-business-automation-assistant-fazal",
             title: "Fazal WhatsApp AI business assistant",
             body: "How the WhatsApp assistant keeps replies short, recalls verified history, and hands grief, disputes, and sensitive logistics to a human.",
@@ -222,7 +229,8 @@ export default function TelecomPillarPage() {
       />
 
       <section className="mx-auto max-w-3xl px-5 py-16 sm:px-8">
-        <FaqSection faqs={TELECOM_PILLAR.faqs} />
+        <BuyerRequests path="/telecom" />
+        <FaqSection faqs={withBuyerFaqs("/telecom", TELECOM_PILLAR.faqs)} />
         <TelecomCta source="telecom_pillar_footer" />
       </section>
     </div>

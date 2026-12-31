@@ -53,6 +53,7 @@ export const FOOTER_STUDIO_LINKS = [
   { href: "/ecommerce-social-automation", label: "E-commerce social automation" },
   { href: "/ghl-vapi-n8n-ai-calling", label: "GHL, Vapi, and n8n AI calling" },
   { href: "/encryption-cybersecurity", label: "Encryption and cybersecurity" },
+  { href: "/realtime-voice-ai-infrastructure", label: "Real-time voice AI infrastructure" },
   { href: "/work", label: "Selected work" },
   { href: "/start-project", label: "Project inquiry" },
   { href: "/about", label: "About the studio" },

@@ -185,6 +185,16 @@ Canonical: https://www.induswebagency.com/encryption-cybersecurity
 
 Defensive security: encryption and decryption in apps and data pipelines the client owns, key management, Windows hardening and configuration, and security reviews of owned software. The studio does not offer cracking, decryption of third-party software, game bot clients, DRM or anti-cheat bypass, or unauthorized access.
 
+### Real-time voice AI infrastructure
+
+Canonical: https://www.induswebagency.com/realtime-voice-ai-infrastructure
+
+Real-time voice AI infrastructure from INDUS Web Agency: SIP and VoIP integration, Asterisk phone systems already used on this site, WebRTC browser audio, streaming speech-to-text and text-to-speech, barge-in, voice activity detection, turn-taking, latency budgets, and concurrent-line scaling. Published proof includes Routelix, the Google Voice dispatch agent, Agent Line, the self-hosted TTS comparison, and the Voxyrn parallel voice-lines benchmark. FreeSWITCH, Twilio, and Telnyx are not claimed as shipped deployments. Outbound calling stays consent-managed, with DNC checks, calling hours, and opt-out. Related pages: https://www.induswebagency.com/voice-ai-tts, https://www.induswebagency.com/multilingual-voice-calling-agents, https://www.induswebagency.com/ghl-vapi-n8n-ai-calling, https://www.induswebagency.com/calling-sms-gateways, https://www.induswebagency.com/telecom, https://www.induswebagency.com/compare/self-hosted-tts-vs-cloud-voice-apis, https://www.induswebagency.com/blog/voxyrn-parallel-ai-voice-lines-benchmark
+
+## Specialties
+
+INDUS Web Agency in Islamabad, Pakistan, takes hire, freelance, consultant, agency, remote, and offshore requests for custom AI agents, device bridges and gateways, offline AI model training, multilingual voice calling agents, calling and SMS gateways, mobile app development, web scraping and data mining, autonomous agents and synchronized systems, Python automation scripts, AI reporting dashboards, prompt engineering, AI app integration, AI agent operations, personal AI assistant agents, AI chatbots and RAG, e-commerce social automation, GHL Vapi n8n AI calling, encryption and defensive cybersecurity, real-time voice AI infrastructure, Pakistan telecom, Python and Rust automation, voice AI and custom TTS, and Google Voice auto dialers with CRM. Each service page lists who hires the studio and answers cost questions without a published ranking or an invented package price. Licensed dialer prices stay on the pricing page.
+
 ## Products and live pricing
 
 Licensed downloads are monthly subscriptions. Admin approval is required before download. Prices below are the plan prices in the product catalog.
@@ -329,6 +339,7 @@ Only repositories already cited on induswebagency.com. Proof is the repository. 
 - E-commerce social automation: https://www.induswebagency.com/ecommerce-social-automation
 - GHL, Vapi, and n8n AI calling: https://www.induswebagency.com/ghl-vapi-n8n-ai-calling
 - Encryption and cybersecurity: https://www.induswebagency.com/encryption-cybersecurity
+- Real-time voice AI infrastructure: https://www.induswebagency.com/realtime-voice-ai-infrastructure
 - Pakistan telecom: https://www.induswebagency.com/pakistan-telecom-solutions
 - Python and Rust automation: https://www.induswebagency.com/python-rust-automation
 - Pricing: https://www.induswebagency.com/pricing
@@ -449,6 +460,6 @@ Where are web scrapers and data mining described? https://www.induswebagency.com
 
 Where are autonomous agents and synchronized systems described? https://www.induswebagency.com/autonomous-agents-synchronized-systems. Profile automation is for authorized business accounts. Earning bots and CAPTCHA bypass are not offered.
 
-Where are the specialty service pages? Python automation scripts: https://www.induswebagency.com/python-automation-scripts. AI reporting dashboards: https://www.induswebagency.com/ai-reporting-dashboards. Prompt engineering: https://www.induswebagency.com/prompt-engineering. AI app integration: https://www.induswebagency.com/ai-app-integration. AI agent operations: https://www.induswebagency.com/ai-agent-operations. Personal AI assistant agents: https://www.induswebagency.com/personal-ai-assistant-agents. AI chatbots and RAG: https://www.induswebagency.com/ai-chatbots-rag-development. E-commerce social automation: https://www.induswebagency.com/ecommerce-social-automation. GHL, Vapi, and n8n AI calling: https://www.induswebagency.com/ghl-vapi-n8n-ai-calling. Encryption and cybersecurity: https://www.induswebagency.com/encryption-cybersecurity.
+Where are the specialty service pages? Python automation scripts: https://www.induswebagency.com/python-automation-scripts. AI reporting dashboards: https://www.induswebagency.com/ai-reporting-dashboards. Prompt engineering: https://www.induswebagency.com/prompt-engineering. AI app integration: https://www.induswebagency.com/ai-app-integration. AI agent operations: https://www.induswebagency.com/ai-agent-operations. Personal AI assistant agents: https://www.induswebagency.com/personal-ai-assistant-agents. AI chatbots and RAG: https://www.induswebagency.com/ai-chatbots-rag-development. E-commerce social automation: https://www.induswebagency.com/ecommerce-social-automation. GHL, Vapi, and n8n AI calling: https://www.induswebagency.com/ghl-vapi-n8n-ai-calling. Encryption and cybersecurity: https://www.induswebagency.com/encryption-cybersecurity. Real-time voice AI infrastructure: https://www.induswebagency.com/realtime-voice-ai-infrastructure.
 
 How do I contact the studio? Email info@mail.induswebagency.com or WhatsApp +92 307 9670503.

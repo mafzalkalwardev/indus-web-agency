@@ -50,7 +50,7 @@ export const PAKISTAN_TELECOM_PAGE: ServiceLanding = {
   path: "/pakistan-telecom-solutions",
   title: "Pakistan Telecom and Business Calling",
   description:
-    "Auto dialer, call center software, PTCL dialer, and GSM gateway setups for businesses calling in Pakistan. Built by INDUS Web Agency in Islamabad.",
+    "Auto dialer, call center software, PTCL dialer, and GSM gateway setups for businesses calling in Pakistan. Built by INDUS Web Agency in Islamabad. Remote setup is available.",
   imageAlt:
     "Open Graph card for INDUS Web Agency Pakistan telecom solutions, covering auto dialers, PTCL dialers, GSM gateways, and business phone systems.",
   logoAlt:
@@ -267,7 +267,7 @@ export const PYTHON_RUST_PAGE: ServiceLanding = {
   path: "/python-rust-automation",
   title: "Custom Python and Rust Automation",
   description:
-    "Custom Python automation, Rust development, web scraping, and workflow automation from INDUS Web Agency in Islamabad. Muhammad Afzal leads the work.",
+    "Custom Python automation, Rust development, web scraping, and workflow automation from INDUS Web Agency in Islamabad. Hire a remote or local team. Muhammad Afzal leads the work.",
   imageAlt:
     "Open Graph card for INDUS Web Agency custom Python and Rust automation, including web scraping, workflow automation, and AI agent workflows.",
   logoAlt:
@@ -489,7 +489,7 @@ export const VOICE_AI_TTS_PAGE: ServiceLanding = {
   path: "/voice-ai-tts",
   title: "Voice AI and Custom TTS",
   description:
-    "Self-hosted Kokoro and Piper text-to-speech, brand voice files, and AI agents for Google Voice, SIP, and CRM.",
+    "Self-hosted Kokoro and Piper text-to-speech, brand voice files, and AI agents for Google Voice, SIP, and CRM. Hire a voice AI developer in Islamabad or remotely.",
   imageAlt:
     "Open Graph card for INDUS Web Agency voice AI and custom text-to-speech, covering self-hosted Kokoro and Piper voices and Google Voice agents.",
   logoAlt: "INDUS Web Agency logo on the voice AI and custom text-to-speech page.",
@@ -638,6 +638,11 @@ export const VOICE_AI_TTS_PAGE: ServiceLanding = {
       href: "/blog/voxyrn-parallel-ai-voice-lines-benchmark",
       title: "Voxyrn parallel AI voice lines benchmark",
       body: "Logged local WebRTC load-test numbers for 1 to 10 parallel lines on an 8-logical-processor, 16 GiB Windows PC running Zipformer, Piper, and Qwen 2.5 1.5B.",
+    },
+    {
+      href: "/realtime-voice-ai-infrastructure",
+      title: "Real-time voice AI infrastructure",
+      body: "SIP and VoIP paths, streaming speech, barge-in, VAD, and concurrent-line scaling. This TTS page stays the engine and audio-route page.",
     },
   ],
   directAnswers: [

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { buyerKeywordsFor } from "@/lib/buyer-coverage";
 import { SITE_CONTACT, SITE_SEO } from "@/lib/site-config";
 
 /**
@@ -79,8 +80,12 @@ export function pageSocialMeta(opts: {
   const path = canonicalPath(opts.path);
   const ogUrl = ogImageUrl(opts.title, opts.description.slice(0, 120));
   const imageAlt = opts.imageAlt ?? opts.title;
+  const extraKeywords = buyerKeywordsFor(opts.path).filter(
+    (keyword) => !opts.keywords?.includes(keyword),
+  );
+  const keywords = opts.keywords ? [...opts.keywords, ...extraKeywords] : extraKeywords.length ? extraKeywords : opts.keywords;
   return {
-    keywords: opts.keywords,
+    keywords,
     alternates: { canonical: path },
     openGraph: {
       type: "website",

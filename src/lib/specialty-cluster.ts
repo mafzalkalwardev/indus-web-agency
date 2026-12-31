@@ -2146,6 +2146,11 @@ export const GHL_VAPI_N8N_AI_CALLING_PAGE: ClusterPage = {
       body: "Speech engines and the audio route.",
     },
     {
+      href: "/realtime-voice-ai-infrastructure",
+      title: "Real-time voice AI infrastructure",
+      body: "SIP, WebRTC, streaming speech, barge-in, and concurrent-line scaling. This page stays on GHL, Vapi, and n8n completion.",
+    },
+    {
       href: "/ai-app-integration",
       title: "AI app integration",
       body: "GoHighLevel sync for websites and apps. This page stays on AI calling completion.",
@@ -2423,6 +2428,268 @@ export const ENCRYPTION_CYBERSECURITY_PAGE: ClusterPage = {
   breadcrumbName: "Encryption and cybersecurity",
 };
 
+export const REALTIME_VOICE_AI_PAGE: ClusterPage = {
+  path: "/realtime-voice-ai-infrastructure",
+  title: "Best Real-Time Voice AI Infrastructure from an Expert Developer",
+  description:
+    "Hire an experienced voice AI agency in Islamabad, Pakistan, for real-time voice infrastructure: SIP and VoIP, Asterisk, WebRTC, streaming STT and TTS, barge-in, VAD, and concurrent-line scaling. Remote delivery.",
+  imageAlt:
+    "Open Graph card for INDUS Web Agency real-time voice AI infrastructure, covering SIP and VoIP, streaming speech, barge-in, and concurrent voice lines.",
+  logoAlt: "INDUS Web Agency logo on the real-time voice AI infrastructure page.",
+  eyebrow: "Islamabad · Real-time voice AI infrastructure",
+  h1: "Expert real-time voice AI infrastructure, SIP integration, and low-latency speech",
+  hero:
+    "SIP and VoIP paths, streaming speech, barge-in, VAD, and a latency budget sized from logged local WebRTC tests rather than a guessed line count.",
+  summary:
+    "INDUS Web Agency builds real-time voice AI infrastructure for teams that already place or answer business calls. The work covers SIP and VoIP integration, Asterisk phone systems already used on this site, WebRTC audio, streaming speech-to-text and text-to-speech, barge-in, voice activity detection, turn-taking, and concurrent-line scaling. Published proof includes Routelix, the Google Voice dispatch agent, Agent Line, the self-hosted TTS comparison, and the Voxyrn parallel voice-lines benchmark. Outbound calling stays consent-managed. Muhammad Afzal leads this from Islamabad for local and remote clients.",
+  cardTitle: "Real-time voice AI infrastructure",
+  cardBlurb:
+    "SIP and VoIP integration, streaming speech, barge-in, VAD, and concurrent-line scaling from logged local tests.",
+  keywords: [
+    "real-time voice AI infrastructure",
+    "SIP VoIP integration",
+    "Asterisk voice AI",
+    "WebRTC voice agent",
+    "streaming STT TTS",
+    "barge-in VAD turn-taking",
+    "hire voice AI developer Islamabad",
+    "voice AI agency Pakistan",
+    "remote voice infrastructure",
+  ],
+  serviceType: "Real-time voice AI infrastructure",
+  knowsAbout: [
+    "Real-time voice AI infrastructure",
+    "SIP and VoIP integration",
+    "Streaming speech-to-text and text-to-speech",
+    "Barge-in, VAD, and turn-taking",
+    "Concurrent voice-line scaling",
+  ],
+  software: {
+    name: "INDUS real-time voice AI infrastructure",
+    description:
+      "SIP, WebRTC, and streaming speech infrastructure for voice agents, with VAD, barge-in, and concurrent-line sizing from logged local tests.",
+    applicationCategory: "BusinessApplication",
+    operatingSystem: "Windows, Linux",
+  },
+  aeo: [
+    {
+      id: "what-is-realtime-voice-ai-infrastructure",
+      question: "What is real-time voice AI infrastructure?",
+      answer:
+        "Real-time voice AI infrastructure is the path that carries live call audio to speech recognition, a reply model, and speech synthesis, then back to the caller. INDUS Web Agency builds that path with a latency budget, a log, and a person who can pause the line. It is for calls the business has a lawful reason to make or receive.",
+      paragraphs: [
+        "The voice AI and custom TTS page owns Kokoro, Piper, and the speech engines. This page owns the live path: SIP or WebRTC audio, streaming, interruption, and how many lines a host can hold.",
+        "The multilingual calling page owns language choice and live talk reply.",
+      ],
+    },
+    {
+      id: "sip-voip-asterisk-webrtc",
+      question: "How do SIP, VoIP, Asterisk, and WebRTC fit?",
+      answer:
+        "SIP is the language a phone system uses to set up a call. VoIP carries that call on an IP path. Asterisk is the phone system already used by Agent Line and Rabtelo. WebRTC carries browser-phone audio. A SIP trunk or carrier account is scoped only when the business already operates that line.",
+      paragraphs: [
+        "Agent Line is the public inbound portal: a browser phone, Asterisk, and a 10-SIM GSM gateway on SIMs registered to the business. Pakistan GSM and PTCL detail stays on the Pakistan telecom page.",
+        "The public repository does not name a FreeSWITCH, Twilio, or Telnyx deployment. If a brief names a SIP PBX or a carrier account the business operates, that path is scoped after the account is named. This page does not invent a carrier integration.",
+      ],
+    },
+    {
+      id: "streaming-stt-tts-barge-in-vad",
+      question: "How do streaming STT, TTS, barge-in, VAD, and turn-taking work?",
+      answer:
+        "Streaming speech captures caller audio in frames, transcribes it, and plays a reply without waiting for a finished recording. Voice activity detection marks speech and silence. Barge-in stops playback when the caller talks over the agent. Turn-taking waits for the caller to finish, then answers. The dispatch agent already uses frame VAD and an immediate playback stop.",
+      paragraphs: [
+        "On the voice AI TTS page, VAD is a speech-frame count and a silence-frame count. Playback can stop immediately so the caller can interrupt the current sentence.",
+        "Routelix can transcribe with local faster-whisper and speak with Kokoro or Piper. The dispatch agent can use Groq speech-to-text and Edge TTS when a network voice is acceptable.",
+      ],
+    },
+    {
+      id: "latency-budgets-from-voxyrn",
+      question: "What latency budget should a real-time voice stack plan for?",
+      answer:
+        "Plan from a logged test on the host that will run the lines, not from a slogan. The Voxyrn benchmark used an 8-logical-processor, 16 GiB Windows PC, local WebRTC, Zipformer, Piper, and a 2.00 second first-audible-reply target. One and two lines met that target. Five simultaneous deterministic prompts hit 100.0 percent mean CPU.",
+      paragraphs: [
+        "Series 1: 1 line 1.59 s; 2 lines together 1.57 s median and 1.75 s slowest; 5 simultaneous prompts 2.00 s median and 2.08 s slowest, with 2 of 5 under 2 s; 10 lines staggered over 9.016 seconds, 10 of 10 under 2 s, median 1.53 s, slowest 1.90 s.",
+        "Series 2 with local Qwen 2.5 1.5B: the final 5-profile run at 2 s spacing verified 5 of 5, median 1.77 s, slowest 2.16 s. The 10-line stage did not use an LLM. Zero external phone numbers were dialed. The compare page does not publish a millisecond service level.",
+      ],
+    },
+    {
+      id: "gpu-cpu-self-hosting-and-scaling",
+      question: "How do CPU or GPU self-hosting and concurrent-line scaling work?",
+      answer:
+        "Self-hosting keeps speech on a machine the operator controls. Routelix can run Kokoro or Piper on a Windows PC, a Linux host, or a GPU the business already has. The Voxyrn test ran on CPU and did not benchmark a CUDA GPU. Above 5 concurrent local-LLM lines, that article says to add GPU capacity or more workers, then retest.",
+      paragraphs: [
+        "Voxyrn’s scheduler treats model contention and free RAM as gates beside CPU percent. New local-LLM dials start at least 2 seconds apart. CPU at 80 percent or free RAM under 1.25 GiB lowers the slot limit.",
+        "Google Voice personal accounts prohibit automated concurrent calling under their acceptable-use policy. Multi-line production scale belongs on registered carrier infrastructure, as the Voxyrn article states.",
+      ],
+    },
+    {
+      id: "hire-realtime-voice-infrastructure",
+      question: "How do I hire a studio for real-time voice AI infrastructure?",
+      answer:
+        "Hire INDUS Web Agency in Islamabad, or remotely, by naming the phone line, whether speech must stay local, the concurrent-line target, and whether callers may interrupt. Email info@mail.induswebagency.com or WhatsApp +92 307 9670503. Outbound campaigns still need consent, DNC checks, calling hours, and opt-out.",
+      paragraphs: [
+        "A freelance-style job fits one host and one line path. An agency engagement fits SIP or Asterisk, streaming speech, and a concurrency retest.",
+        "Licensed Google Voice dialer prices stay on the pricing page. A custom infrastructure build is quoted from a project inquiry.",
+      ],
+    },
+  ],
+  matrix: {
+    id: "voice-infrastructure-matrix",
+    heading: "Real-time voice infrastructure matrix",
+    caption: "What each piece carries, the control, and the page that holds the deeper speech, language, or consent detail.",
+    columns: ["Piece", "What it carries", "Control", "Deeper page"],
+    rows: [
+      ["SIP and Asterisk", "Call setup on a business phone system", "Named line and call log", "This page"],
+      ["WebRTC", "Browser-phone or local test audio", "Separate audio path per line", "This page"],
+      ["Streaming STT and TTS", "Live transcription and speech", "Local or network engine named in the brief", "Voice AI and TTS"],
+      ["VAD, barge-in, turn-taking", "Speech frames, interruption, reply timing", "Immediate playback stop", "Voice AI and TTS"],
+      ["Concurrent lines", "Parallel WebRTC or carrier lines", "Logged host test and pacing", "Voxyrn benchmark"],
+      ["Outbound campaign", "A call the business may place", "Consent, DNC, hours, opt-out", "Calling and SMS gateways"],
+    ],
+  },
+  extraTables: [
+    {
+      id: "voxyrn-sizing",
+      heading: "Logged Voxyrn sizing notes",
+      caption: "Figures below are the logged results already published on the Voxyrn benchmark article. They are not a service-level promise.",
+      columns: ["Run", "Result already published", "What it does not prove"],
+      rows: [
+        ["1 line, deterministic", "1.59 s, 1/1 under 2 s", "A live multi-turn caller"],
+        ["2 lines together", "1.57 s median, 1.75 s slowest", "A SIP carrier path"],
+        ["5 simultaneous prompts", "100.0% mean CPU, 2/5 under 2 s", "Headroom for more simultaneous starts"],
+        ["10 lines, 1 s apart", "10/10 under 2 s, median 1.53 s", "Ten simultaneous LLM turns"],
+        ["5 local-LLM profiles, 2 s spacing", "5/5 verified, median 1.77 s, slowest 2.16 s", "A GPU result; no CUDA GPU was benchmarked"],
+      ],
+    },
+  ],
+  useCases: [
+    {
+      title: "Browser phone on Asterisk",
+      body: "An inbound desk answers on a WebRTC browser phone. Asterisk sets up the call. Agent Line is the public reference for that shape.",
+    },
+    {
+      title: "Local streaming speech on one PC",
+      body: "Zipformer or faster-whisper transcribes, and Piper or Kokoro speaks, on the machine that owns the call.",
+    },
+    {
+      title: "Caller interrupts the agent",
+      body: "VAD sees the caller’s speech and playback stops, so the current sentence does not finish over the caller.",
+    },
+    {
+      title: "Size concurrent lines from a log",
+      body: "A host is load-tested before more lines are added. The Voxyrn article is the published CPU example.",
+    },
+  ],
+  compliance: {
+    title: "Lawful calls, registered lines, and what this infrastructure is not",
+    body: "Real-time voice AI infrastructure from INDUS Web Agency is for calls the business has a lawful reason to make or receive. Outbound AI calling stays consent-managed, with DNC suppression, calling hours, AI disclosure, and opt-out. The studio does not resell minutes, build grey traffic routes, or treat a personal Google Voice account as a multi-line production carrier. The Voxyrn benchmark dialed zero external phone numbers.",
+  },
+  projectsIntro:
+    "Proof is the public repository and the published benchmark. Routelix is the self-hosted speech console. The dispatch agent is the outbound Google Voice console. Agent Line is the Asterisk and WebRTC inbound portal. Voxyrn is the local WebRTC load-test source cited on the benchmark article.",
+  projects: [
+    {
+      id: "routelix",
+      heading: "Routelix",
+      paragraphs: [
+        "Routelix speaks with local Kokoro or Piper, can transcribe with faster-whisper, and can answer with a local GGUF model on the machine that owns the call.",
+      ],
+      repoUrl: "https://github.com/mafzalkalwardev/Routelix",
+      repoName: "mafzalkalwardev/Routelix",
+    },
+    {
+      id: "google-voice-dispatch-agent",
+      heading: "Google Voice dispatch agent",
+      paragraphs: [
+        "The dispatch agent is the outbound Google Voice console: call-state detection, frame voice activity detection, and interruptible playback after the call connects.",
+      ],
+      repoUrl: "https://github.com/mafzalkalwardev/google-voice-dispatch-agent",
+      repoName: "mafzalkalwardev/google-voice-dispatch-agent",
+    },
+    {
+      id: "agent-line",
+      heading: "Agent Line",
+      paragraphs: [
+        "Agent Line is a multi-agent calling portal with a browser phone, Asterisk, and a GSM gateway on the office network.",
+      ],
+      repoUrl: "https://github.com/mafzalkalwardev/agent-line",
+      repoName: "mafzalkalwardev/agent-line",
+    },
+    {
+      id: "voxyrn",
+      heading: "Voxyrn",
+      paragraphs: [
+        "Voxyrn is the source cited by the parallel voice-lines benchmark: local WebRTC load tests on an 8-logical-processor, 16 GiB Windows PC. The logged numbers stay on that article.",
+      ],
+      repoUrl: "https://github.com/mafzalkalwardev/voxyrn",
+      repoName: "mafzalkalwardev/voxyrn",
+    },
+  ],
+  related: [
+    {
+      href: "/voice-ai-tts",
+      title: "Voice AI and custom TTS",
+      body: "Kokoro, Piper, SIP audio, VAD, and the speech route. This page stays on live infrastructure and concurrency.",
+    },
+    {
+      href: "/multilingual-voice-calling-agents",
+      title: "Multilingual voice calling agents",
+      body: "Language choice, live talk reply, and calling intelligent agents.",
+    },
+    {
+      href: "/ghl-vapi-n8n-ai-calling",
+      title: "GHL, Vapi, and n8n AI calling",
+      body: "Consent-managed GoHighLevel, n8n, and Vapi calling setups.",
+    },
+    {
+      href: "/calling-sms-gateways",
+      title: "Calling and SMS gateways",
+      body: "Consent-managed calling gateways, SMS gateways, opt-out, DNC, and quiet hours.",
+    },
+    {
+      href: "/telecom",
+      title: "Outbound telecom software",
+      body: "Google Voice dialers, CRMs, and the outbound telecom hub.",
+    },
+    {
+      href: "/compare/self-hosted-tts-vs-cloud-voice-apis",
+      title: "Self-hosted TTS vs cloud voice APIs",
+      body: "Cost, latency path, privacy, and operations for Kokoro or Piper versus cloud TTS.",
+    },
+    {
+      href: "/blog/voxyrn-parallel-ai-voice-lines-benchmark",
+      title: "Voxyrn parallel AI voice lines benchmark",
+      body: "Logged local WebRTC numbers for 1 to 10 lines, and the pre-dial compliance guardrails.",
+    },
+  ],
+  faqs: [
+    {
+      q: "Do you integrate SIP, Asterisk, and WebRTC?",
+      a: "Yes. SIP and Asterisk are already used on this site for business phone systems. WebRTC carries browser-phone audio. A carrier trunk is scoped when the business already operates that line.",
+    },
+    {
+      q: "Do you publish a FreeSWITCH, Twilio, or Telnyx deployment?",
+      a: "No. Those names are not in the public repository. A brief that names a SIP PBX or a carrier account the business operates is scoped after that account is named.",
+    },
+    {
+      q: "Where are the concurrent-line numbers?",
+      a: "On the Voxyrn parallel voice lines benchmark. That test used local WebRTC and dialed zero external phone numbers.",
+    },
+    {
+      q: "Can callers interrupt the agent?",
+      a: "Yes. The dispatch agent can stop playback immediately when frame voice activity detection hears the caller.",
+    },
+    {
+      q: "Is outbound calling included?",
+      a: "Only when the business has a lawful reason to call, with consent, DNC, calling hours, and opt-out. This page does not offer unsolicited calling.",
+    },
+    {
+      q: "How do I hire INDUS for real-time voice AI infrastructure?",
+      a: HIRE,
+    },
+  ],
+  breadcrumbName: "Real-time voice AI infrastructure",
+};
+
 export const SPECIALTY_CLUSTER_PAGES = [
   PYTHON_AUTOMATION_SCRIPTS_PAGE,
   AI_REPORTING_DASHBOARDS_PAGE,
@@ -2434,4 +2701,5 @@ export const SPECIALTY_CLUSTER_PAGES = [
   ECOMMERCE_SOCIAL_AUTOMATION_PAGE,
   GHL_VAPI_N8N_AI_CALLING_PAGE,
   ENCRYPTION_CYBERSECURITY_PAGE,
+  REALTIME_VOICE_AI_PAGE,
 ] as const;

@@ -4,7 +4,7 @@ export const TELECOM_PILLAR = {
   title: "Google Voice auto dialers and outbound CRMs",
   metaTitle: "Google Voice Auto Dialers + CRM from $29/mo | INDUS",
   description:
-    "License Google Voice auto dialers from $29/mo with multi-slot, AI calling, and CRM logs. Compare four INDUS plans or book a custom telecom CRM build.",
+    "License Google Voice auto dialers from $29/mo with multi-slot, AI calling, and CRM logs. Compare four INDUS plans or book a custom telecom CRM build. Remote and Islamabad delivery.",
   answer:
     "INDUS Web Agency licenses Google Voice auto dialers for outbound teams: DOM/BOM Starter from $29/mo, Multi-Slot Agent for parallel lines, and AI Agent plans that talk on connected calls. Higher tiers add CRM logs. Custom telecom CRMs are built when off-the-shelf fields do not fit.",
   keywords: [
