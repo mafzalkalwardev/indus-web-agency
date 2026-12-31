@@ -15,6 +15,7 @@ import {
   type ClusterTable,
 } from "@/lib/ai-agent-cluster";
 import { SERVICE_CLUSTER_PAGES } from "@/lib/service-cluster";
+import { SPECIALTY_CLUSTER_PAGES } from "@/lib/specialty-cluster";
 
 function InquiryActions({ tone }: { tone: "dark" | "light" }) {
   const primary =
@@ -300,6 +301,17 @@ export function ServiceClusterBand() {
       heading="Calling and SMS gateways, mobile apps, scraping, and autonomous systems"
       intro="Four pages from the Islamabad studio: consent-managed calling and SMS gateways, Flutter and Android Studio app development, public-web scraping and data mining, and autonomous agents with synchronized systems."
       pages={SERVICE_CLUSTER_PAGES}
+    />
+  );
+}
+
+export function SpecialtyClusterBand() {
+  return (
+    <ClusterBand
+      eyebrow="Specialty services cluster"
+      heading="Python scripts, dashboards, prompts, agents, chatbots, and defensive security"
+      intro="Ten specialty pages from the Islamabad studio: Python automation scripts, AI reporting dashboards, prompt engineering, AI app integration, agent operations, personal assistant agents, chatbots and RAG, e-commerce social automation, GHL Vapi n8n calling, and encryption with defensive security."
+      pages={SPECIALTY_CLUSTER_PAGES}
     />
   );
 }

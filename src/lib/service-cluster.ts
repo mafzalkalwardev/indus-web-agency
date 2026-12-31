@@ -231,6 +231,11 @@ export const CALLING_SMS_GATEWAYS_PAGE: ClusterPage = {
       title: "Fazal WhatsApp AI business assistant",
       body: "A WhatsApp assistant that stays on the messaging channel. Calling and SMS gateways remain the telephony page.",
     },
+    {
+      href: "/ghl-vapi-n8n-ai-calling",
+      title: "GHL, Vapi, and n8n AI calling",
+      body: "Complete GoHighLevel, n8n, and Vapi calling setups with consent, DNC, and CRM pipelines.",
+    },
   ],
   faqs: [
     {
@@ -469,6 +474,11 @@ export const MOBILE_APP_PAGE: ClusterPage = {
       body: "Agents that can sit behind a mobile client the business already operates.",
     },
     {
+      href: "/ai-app-integration",
+      title: "AI app integration",
+      body: "LLM features added to a website or mobile app that already exists.",
+    },
+    {
       href: "/pricing",
       title: "Pricing",
       body: "Licensed product plans. Custom mobile apps are quoted from a project inquiry.",
@@ -698,6 +708,16 @@ export const WEB_SCRAPING_PAGE: ClusterPage = {
       href: "/python-rust-automation",
       title: "Python and Rust automation",
       body: "The language and pipeline hub. This scraping page owns collection, QA, and the comparison with APIs.",
+    },
+    {
+      href: "/python-automation-scripts",
+      title: "Python automation scripts",
+      body: "CSV and Excel transforms, ETL, and scheduled scripts after a table exists.",
+    },
+    {
+      href: "/ghl-vapi-n8n-ai-calling",
+      title: "GHL, Vapi, and n8n AI calling",
+      body: "Consent-managed calling after a public-directory row exists. Collection rules stay on this page.",
     },
     {
       href: "/products?cat=scraper",

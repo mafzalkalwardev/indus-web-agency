@@ -103,7 +103,173 @@ export const FAZAL_FAQS: FaqItem[] = [
   },
 ];
 
+export const CSV_OLLAMA_FAQS: FaqItem[] = [
+  {
+    q: "Should I use the csv module or pandas?",
+    a: "Use the csv module for simple streaming jobs and small deployments with few dependencies. Use pandas when you need grouping, joins, or analysis, and read those files in chunks if they are too large to fit comfortably in memory.",
+  },
+  {
+    q: "Can Python and Ollama run completely offline on Windows?",
+    a: "Yes. Once Python, the required packages, Ollama, and a local model are installed, the pipeline can run from a local folder on a schedule through Windows Task Scheduler without internet access.",
+  },
+  {
+    q: "Will the same CSV always produce the same AI classifications?",
+    a: "Not necessarily. Model updates, prompt changes, and hardware differences can change outputs. Pin the model version, cache results, and retest against labeled examples before upgrading.",
+  },
+  {
+    q: "What should I send a developer to get an estimate?",
+    a: "Send a sample input file with sensitive data removed, an example of the desired output, the rules for transforming the data, and how often the job should run. Mention any requirement to keep processing offline.",
+  },
+];
+
+export const AGENT_OPS_FAQS: FaqItem[] = [
+  {
+    q: "Do I need to rebuild all my AI agents to make them reliable?",
+    a: "Usually not. Start by documenting the current setup and fixing the workflows with the greatest business impact. Replace only the pieces that cannot be made dependable or maintained safely.",
+  },
+  {
+    q: "What is the difference between a routine, a skill, and an MCP connector?",
+    a: "A routine defines when work happens. A skill describes how to perform a task. An MCP connector gives the agent access to an external tool or data source. Keeping these responsibilities separate makes each one easier to change.",
+  },
+  {
+    q: "How do I know an agent has stopped working if it sends no error?",
+    a: "Use heartbeat monitoring. Each routine records its completion, and a separate check alerts the owner when an expected completion is missing.",
+  },
+  {
+    q: "Should AI agents have write access to business systems?",
+    a: "Only where the task requires it. Begin in read-only or draft mode, review the results, and grant narrow write permissions after testing. Keep high-impact actions behind human approval.",
+  },
+];
+
+export const EXECUTIVE_ASSISTANT_FAQS: FaqItem[] = [
+  {
+    q: "Can n8n orchestrate both OpenAI and Claude?",
+    a: "Yes. n8n can call either provider through available AI nodes or HTTP requests to their APIs. Keep tasks and approval rules in your own workflow so changing a model does not require rebuilding the whole system.",
+  },
+  {
+    q: "Can an AI assistant publish directly to WordPress?",
+    a: "Yes, through the WordPress REST API with suitable permissions. Saving drafts first is safer because the founder can review accuracy, formatting, and SEO settings before anything becomes public.",
+  },
+  {
+    q: "Should every business area have its own agent?",
+    a: "No. Start with shared coordinator functions and add specialists only when tools, data, or approval requirements differ. Separating permissions between businesses is more important than creating many agent names.",
+  },
+  {
+    q: "Will the assistant send emails automatically?",
+    a: "Only if you explicitly enable that behavior for a limited category. The recommended starting point is draft-only email, with the founder approving each message before it is sent.",
+  },
+];
+
+export const GHL_VAPI_FAQS: FaqItem[] = [
+  {
+    q: "Can I use an AI voice agent to call scraped phone numbers?",
+    a: "Not on the basis that the numbers are public. AI voice marketing calls generally require prior express written consent in the US. Exclude scraped numbers unless separate, valid consent for your business is documented.",
+  },
+  {
+    q: "Does checking the Do Not Call Registry make a call legal?",
+    a: "No. DNC scrubbing is one check among several. It does not replace consent, calling-hour limits, identification, or opt-out handling.",
+  },
+  {
+    q: "Do different niche agents need different compliance workflows?",
+    a: "No. Keep one central compliance gate for every niche agent. Separate only the conversation content, qualification questions, and routing rules.",
+  },
+  {
+    q: "What happens if the compliance check service is down?",
+    a: "The workflow should stop and hold the affected contacts. Retrying the check is acceptable; bypassing it to keep the campaign running is not.",
+  },
+];
+
+export const EBAY_SOCIAL_FAQS: FaqItem[] = [
+  {
+    q: "Can I publish eBay sales to all four platforms without a paid scheduler?",
+    a: "Yes, if your applications have the required official API access and you host the workflow yourself. You still need to account for hosting, storage, token maintenance, and any optional AI usage.",
+  },
+  {
+    q: "Can the system import my past 90 days of eBay sales?",
+    a: "Yes. The seller can authorize an initial backfill through eBay's order APIs. Retrieve and store listing photos during that import, and filter out canceled transactions.",
+  },
+  {
+    q: "What happens if publishing succeeds on Instagram but fails on TikTok?",
+    a: "Track each platform separately. The Instagram post remains marked as published, and only the TikTok post is retried after confirming that it did not already go live.",
+  },
+  {
+    q: "Does the seller have to approve every post?",
+    a: "That is the recommended design. Approval lets the seller control which sales and prices become public, while automation handles importing, design, and scheduling.",
+  },
+];
+
+export const WAVE4_PUBLISHED_AT = "2026-12-31";
+
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "automate-csv-data-processing-python-ollama",
+    path: "/blog/automate-csv-data-processing-python-ollama",
+    title: "How to Automate CSV Data Processing with Python (and When to Run It Offline with Ollama)",
+    description:
+      "Learn how to build a reliable Python CSV automation pipeline, and when to add a local Ollama model for private, offline data processing.",
+    summary:
+      "Validate the input CSV, apply written transformation rules, and write clean rows and rejected rows to separate files. Add a local Ollama model only when free-text columns need classification and the data must stay on your machine.",
+    tags: ["python", "csv", "ollama", "automation"],
+    publishedAt: WAVE4_PUBLISHED_AT,
+    readMinutes: 9,
+    faqs: CSV_OLLAMA_FAQS,
+  },
+  {
+    slug: "reliable-ai-agent-operations-routines-mcp-skills",
+    path: "/blog/reliable-ai-agent-operations-routines-mcp-skills",
+    title:
+      "Turning an AI Agent Pile Into a Reliable Operations System: Routines, MCP Connectors, Skills and Monitoring",
+    description:
+      "Audit duplicate AI agents, fix unreliable routines, secure MCP connectors, and add monitoring to turn scattered automations into one reliable system.",
+    summary:
+      "Inventory every agent and routine, remove duplicates, share skills, limit MCP permissions, and monitor both failures and missing runs.",
+    tags: ["aiagents", "mcp", "automation", "operations"],
+    publishedAt: WAVE4_PUBLISHED_AT,
+    readMinutes: 8,
+    faqs: AGENT_OPS_FAQS,
+  },
+  {
+    slug: "multi-agent-ai-executive-assistant-n8n-architecture",
+    path: "/blog/multi-agent-ai-executive-assistant-n8n-architecture",
+    title:
+      "Building a Multi-Agent AI Executive Assistant for a Founder: Architecture With n8n, OpenAI or Claude, Email, Calendar, CRM and WordPress",
+    description:
+      "A practical architecture for a founder's multi-agent AI executive assistant using n8n, OpenAI or Claude, email, calendars, a CRM, and WordPress.",
+    summary:
+      "One coordinator delegates to a few specialists. n8n connects email, calendars, the CRM, and WordPress, and the founder approves sending, publishing, and important record changes.",
+    tags: ["aiagents", "n8n", "automation", "wordpress"],
+    publishedAt: WAVE4_PUBLISHED_AT,
+    readMinutes: 8,
+    faqs: EXECUTIVE_ASSISTANT_FAQS,
+  },
+  {
+    slug: "compliant-gohighlevel-n8n-vapi-ai-calling",
+    path: "/blog/compliant-gohighlevel-n8n-vapi-ai-calling",
+    title:
+      "Completing a GoHighLevel, n8n and Vapi AI Calling Setup the Compliant Way: Niche Agents, Lead Sourcing and Follow-Ups",
+    description:
+      "Connect GoHighLevel, n8n and Vapi for consent-based AI calling, with niche agents, DNC scrubbing, calling-hour checks, opt-outs and compliant follow-ups.",
+    summary:
+      "Keep consent in GoHighLevel, enforce eligibility in n8n, and let Vapi handle approved conversations. Call only with valid consent, scrub DNC lists, respect calling hours, and honor every opt-out.",
+    tags: ["aiagents", "n8n", "telephony", "compliance"],
+    publishedAt: WAVE4_PUBLISHED_AT,
+    readMinutes: 8,
+    faqs: GHL_VAPI_FAQS,
+  },
+  {
+    slug: "auto-publish-ebay-sold-listings-social-media",
+    path: "/blog/auto-publish-ebay-sold-listings-social-media",
+    title:
+      "How to Auto-Publish eBay Sold Listings to Instagram, Facebook, Threads and TikTok on a Low Budget",
+    description:
+      "Build a low-cost, approval-based workflow that turns your eBay sales into branded posts for Instagram, Facebook, Threads and TikTok using official APIs.",
+    summary:
+      "Import the seller's own orders through eBay's official API, approve items in a dashboard, generate branded images and captions, and publish through official social APIs or an authorized scheduler.",
+    tags: ["ecommerce", "ebay", "automation", "socialmedia"],
+    publishedAt: WAVE4_PUBLISHED_AT,
+    readMinutes: 8,
+    faqs: EBAY_SOCIAL_FAQS,
+  },
   {
     slug: "voxyrn-parallel-ai-voice-lines-benchmark",
     path: "/blog/voxyrn-parallel-ai-voice-lines-benchmark",

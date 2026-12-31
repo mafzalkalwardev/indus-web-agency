@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 import { href } from "@/lib/paths";
 import { ServiceCardsGrid, PortfolioPreviewGrid } from "@/components/agency/HomeMotionBlocks";
 import { FeaturedServiceBand } from "@/components/services/ServiceLanding";
-import { AiAgentClusterBand, ServiceClusterBand } from "@/components/services/AiAgentClusterLanding";
+import { AiAgentClusterBand, ServiceClusterBand, SpecialtyClusterBand } from "@/components/services/AiAgentClusterLanding";
 import type { Metadata } from "next";
 import { selfReferencingMeta } from "@/lib/seo-meta";
 import { SITE_SEO } from "@/lib/site-config";
@@ -86,6 +86,10 @@ export default function HomePage() {
 
       <section className="border-t border-line bg-paper-sunk/40">
         <ServiceClusterBand />
+      </section>
+
+      <section className="border-t border-line bg-paper">
+        <SpecialtyClusterBand />
       </section>
 
       {/* Selected work — dark section */}

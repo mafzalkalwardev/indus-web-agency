@@ -247,6 +247,126 @@ export const AGENCY_SERVICES: AgencyService[] = [
     landingLabel: "Web scraping and data mining",
   },
   {
+    id: "python-automation-scripts",
+    title: "Python automation scripts",
+    tagline: "CSV, Excel, ETL, and scheduled jobs",
+    description:
+      "Python automation scripts that extract and transform CSV or Excel data, run on a schedule, and can call a local Ollama model on Windows.",
+    deliverables: ["CSV and Excel processing", "ETL and scheduled scripts", "Offline Windows plus Ollama suites"],
+    icon: Code2,
+    technologies: ["Python", "CSV", "Excel", "Ollama"],
+    landingPath: "/python-automation-scripts",
+    landingLabel: "Python automation scripts",
+  },
+  {
+    id: "ai-reporting-dashboards",
+    title: "AI reporting dashboards",
+    tagline: "Interactive reports on sources you already run",
+    description:
+      "AI-driven reporting automation and interactive dashboards connected to existing data sources, with visualization and BI refresh jobs.",
+    deliverables: ["Source connections", "Interactive dashboards", "Draft AI commentary"],
+    icon: LineChart,
+    technologies: ["Dashboards", "BI", "APIs"],
+    landingPath: "/ai-reporting-dashboards",
+    landingLabel: "AI reporting dashboards",
+  },
+  {
+    id: "prompt-engineering",
+    title: "Prompt engineering",
+    tagline: "Hand-written prompts, tested on named cases",
+    description:
+      "Expert prompt engineering: hand-written system prompts, evaluation, optimization for accuracy and cost, and prompt libraries for teams.",
+    deliverables: ["System prompts", "Evaluation sets", "Team prompt libraries"],
+    icon: Brain,
+    technologies: ["System prompts", "Evaluation"],
+    landingPath: "/prompt-engineering",
+    landingLabel: "Prompt engineering",
+  },
+  {
+    id: "ai-app-integration",
+    title: "AI app integration",
+    tagline: "LLM features in products you already run",
+    description:
+      "Integrate AI and LLM APIs into existing websites and mobile apps, including field-report analysis and CRM workflow automation.",
+    deliverables: ["LLM API integration", "Report analysis drafts", "GoHighLevel, GorillaDesk, HubSpot"],
+    icon: AppWindow,
+    technologies: ["LLM APIs", "GoHighLevel", "HubSpot"],
+    landingPath: "/ai-app-integration",
+    landingLabel: "AI app integration",
+  },
+  {
+    id: "ai-agent-operations",
+    title: "AI agent operations",
+    tagline: "Maintain and harden agents you already run",
+    description:
+      "Maintain existing AI agents: scheduled routines, prompts, MCP connectors, workflow repair, Notion ops notes, and weekly updates.",
+    deliverables: ["Routine and connector repair", "Notion ops wiki", "Weekly updates"],
+    icon: Workflow,
+    technologies: ["MCP", "n8n", "Notion"],
+    landingPath: "/ai-agent-operations",
+    landingLabel: "AI agent operations",
+  },
+  {
+    id: "personal-ai-assistant-agents",
+    title: "Personal AI assistant agents",
+    tagline: "An executive assistant, built incrementally",
+    description:
+      "A personal AI executive assistant and multi-agent business ecosystem for briefings, email triage, CRM, content, and admin, with a person on every send.",
+    deliverables: ["Daily briefings", "Email triage drafts", "Specialist agents"],
+    icon: Bot,
+    technologies: ["n8n", "OpenAI", "Claude"],
+    landingPath: "/personal-ai-assistant-agents",
+    landingLabel: "Personal AI assistant agents",
+  },
+  {
+    id: "ai-chatbots-rag-development",
+    title: "AI chatbots and RAG development",
+    tagline: "Retrieval, memory, and channel bots",
+    description:
+      "AI chatbot and RAG development with vector databases, multi-agent libraries, WhatsApp and website channels, and Docker deployment.",
+    deliverables: ["RAG and vector search", "WhatsApp and website bots", "Docker deployment"],
+    icon: MessageSquare,
+    technologies: ["RAG", "LangGraph", "WhatsApp"],
+    landingPath: "/ai-chatbots-rag-development",
+    landingLabel: "AI chatbots and RAG development",
+  },
+  {
+    id: "ecommerce-social-automation",
+    title: "E-commerce social automation",
+    tagline: "Sold listings to approved social posts",
+    description:
+      "eBay and e-commerce social automation: API import, approval dashboards, branded images, and scheduled publishing through official APIs on client-owned accounts.",
+    deliverables: ["eBay API import", "Approval dashboard", "Official-API scheduling"],
+    icon: Globe,
+    technologies: ["eBay APIs", "Make", "Buffer"],
+    landingPath: "/ecommerce-social-automation",
+    landingLabel: "E-commerce social automation",
+  },
+  {
+    id: "ghl-vapi-n8n-ai-calling",
+    title: "GHL, Vapi, and n8n AI calling",
+    tagline: "Consent-managed calling setups, completed",
+    description:
+      "Complete GoHighLevel, n8n, and Vapi AI calling setups with niche voice agents, CRM pipelines, and consent, DNC, calling-hour, and opt-out checks.",
+    deliverables: ["Niche Vapi agents", "GHL pipelines", "Consent and DNC checks"],
+    icon: PhoneCall,
+    technologies: ["GoHighLevel", "Vapi", "n8n"],
+    landingPath: "/ghl-vapi-n8n-ai-calling",
+    landingLabel: "GHL, Vapi, and n8n AI calling",
+  },
+  {
+    id: "encryption-cybersecurity",
+    title: "Encryption and cybersecurity",
+    tagline: "Defensive work on software you own",
+    description:
+      "Defensive security: encryption in your own apps and pipelines, key management, Windows hardening, and security reviews of software you operate.",
+    deliverables: ["App and pipeline encryption", "Key management", "Windows hardening and reviews"],
+    icon: Server,
+    technologies: ["Encryption", "Key management", "Windows"],
+    landingPath: "/encryption-cybersecurity",
+    landingLabel: "Encryption and cybersecurity",
+  },
+  {
     id: "freight-dispatch",
     title: "Freight and dispatch software",
     tagline: "Shared boards for US dispatchers",
@@ -272,7 +392,7 @@ export const AGENCY_SERVICES: AgencyService[] = [
 export const SERVICE_DIRECT_ANSWERS = [
   {
     q: "What services does INDUS Web Agency offer?",
-    a: "INDUS Web Agency builds custom software, websites, AI chatbots, RAG assistants, workflow automation, auto dialers, CRMs, email and phone verification, data collection, freight software, and SEO, AEO, and GEO pages. Dedicated pages cover Pakistan business calling, Rust and Python automation, voice AI with custom text-to-speech, custom AI agents, device bridges, offline model training, multilingual calling agents, calling and SMS gateways, mobile app development, web scraping and data mining, and autonomous agents with synchronized systems.",
+    a: "INDUS Web Agency builds custom software, websites, AI chatbots, RAG assistants, workflow automation, auto dialers, CRMs, email and phone verification, data collection, freight software, and SEO, AEO, and GEO pages. Dedicated pages cover Pakistan business calling, Rust and Python automation, voice AI with custom text-to-speech, custom AI agents, device bridges, offline model training, multilingual calling agents, calling and SMS gateways, mobile app development, web scraping and data mining, autonomous agents with synchronized systems, and specialty pages for Python scripts, dashboards, prompts, AI integration, agent operations, personal assistants, chatbots and RAG, e-commerce social automation, GHL calling, and defensive security.",
   },
   {
     q: "Does INDUS build Google Voice automation and voice AI?",
@@ -303,7 +423,7 @@ export const SERVICE_FAQS = [
   },
   {
     q: "Do you build custom AI agents, device gateways, and offline models?",
-    a: "Yes. The custom AI agents hub covers DWS agents, automation agents, and online or offline chatbots. Device bridges, offline model training, and multilingual calling agents each have their own page. Calling and SMS gateways, mobile apps, scraping, and autonomous synchronized systems also have dedicated pages.",
+    a: "Yes. The custom AI agents hub covers DWS agents, automation agents, and online or offline chatbots. Device bridges, offline model training, and multilingual calling agents each have their own page. Calling and SMS gateways, mobile apps, scraping, autonomous synchronized systems, and the specialty cluster for scripts, dashboards, prompts, RAG, and defensive security also have dedicated pages.",
   },
 ] as const;
 
