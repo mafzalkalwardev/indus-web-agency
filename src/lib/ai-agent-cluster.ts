@@ -66,7 +66,7 @@ export const AI_AGENTS_PAGE: ClusterPage = {
   path: "/ai-agents",
   title: "Best Custom AI Agents from an Expert Developer",
   description:
-    "Best custom AI agents from an expert, advanced-level developer: DWS agents, remote session agents, automation agents, gateways, and online or offline chatbots.",
+    "Best custom AI agents from an expert, advanced-level developer: DWS agents, remote session agents, automation agents, gateways, and online or offline chatbots. Hire a remote or Islamabad team.",
   imageAlt:
     "Open Graph card for INDUS Web Agency custom AI agents, covering DWS agents, remote session agents, automation agents, and agent gateways.",
   logoAlt: "INDUS Web Agency logo on the custom AI agents page.",
@@ -353,7 +353,7 @@ export const DEVICE_BRIDGES_PAGE: ClusterPage = {
   path: "/device-bridges-gateways",
   title: "Device Bridges and Agent Gateways from an Expert Developer",
   description:
-    "Best device bridges from an expert, advanced-level developer: computer-to-computer bridge, mobile-to-mobile bridge, mobile-to-PC gateway, and agents control.",
+    "Best device bridges from an expert, advanced-level developer: computer-to-computer bridge, mobile-to-mobile bridge, mobile-to-PC gateway, and agents control. Remote and Islamabad delivery.",
   imageAlt:
     "Open Graph card for INDUS Web Agency device bridges and agent gateways, covering computer, mobile, and remote session routing.",
   logoAlt: "INDUS Web Agency logo on the device bridges and agent gateways page.",
@@ -606,7 +606,7 @@ export const OFFLINE_AI_PAGE: ClusterPage = {
   path: "/offline-ai-model-training",
   title: "Offline AI Model Training from an Expert Developer",
   description:
-    "Best offline model training from an expert, advanced-level developer: offline chatting apps, agent brains training, image recognition, and speech recognition.",
+    "Best offline model training from an expert, advanced-level developer: offline chatting apps, agent brains training, image recognition, and speech recognition. Hire a remote or Islamabad team.",
   imageAlt:
     "Open Graph card for INDUS Web Agency offline AI model training, covering local inference, agent brain training, vision, and speech.",
   logoAlt: "INDUS Web Agency logo on the offline AI model training page.",
@@ -863,7 +863,7 @@ export const MULTILINGUAL_VOICE_PAGE: ClusterPage = {
   path: "/multilingual-voice-calling-agents",
   title: "Multilingual Voice Calling Agents from an Expert Developer",
   description:
-    "Best multilingual calling agents from an expert, advanced-level developer: speak in your own language, live agent talk reply, and intelligent calling agents.",
+    "Best multilingual calling agents from an expert, advanced-level developer: speak in your own language, live agent talk reply, and intelligent calling agents. Remote and Islamabad delivery.",
   imageAlt:
     "Open Graph card for INDUS Web Agency multilingual voice calling agents, covering live talk reply and intelligent calling.",
   logoAlt: "INDUS Web Agency logo on the multilingual voice calling agents page.",
@@ -1059,6 +1059,11 @@ export const MULTILINGUAL_VOICE_PAGE: ClusterPage = {
       href: "/blog/voxyrn-parallel-ai-voice-lines-benchmark",
       title: "Voxyrn parallel AI voice lines benchmark",
       body: "Series 2 ran local Qwen 2.5 1.5B with Zipformer and Piper. Model contention, not host CPU%, limited verified turns under 2 seconds.",
+    },
+    {
+      href: "/realtime-voice-ai-infrastructure",
+      title: "Real-time voice AI infrastructure",
+      body: "SIP, WebRTC, streaming speech, barge-in, and concurrent-line scaling. This page stays on language choice and live talk reply.",
     },
   ],
   faqs: [

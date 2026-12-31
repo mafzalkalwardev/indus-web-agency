@@ -62,6 +62,7 @@ export default function VoxyrnBenchmarkPage() {
         { href: "/calling-sms-gateways", label: "Calling and SMS gateways" },
         { href: "/compare/self-hosted-tts-vs-cloud-voice-apis", label: "Self-hosted TTS vs cloud APIs" },
         { href: "/telecom", label: "Outbound telecom software" },
+        { href: "/realtime-voice-ai-infrastructure", label: "Real-time voice AI infrastructure" },
         { href: "/products", label: "Licensed products" },
       ]}
     >

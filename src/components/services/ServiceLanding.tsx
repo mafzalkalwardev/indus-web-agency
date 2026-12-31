@@ -3,7 +3,9 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { PageHero } from "@/components/agency/PageHero";
 import { DirectAnswers } from "@/components/seo/DirectAnswers";
+import { BuyerRequests } from "@/components/services/BuyerRequests";
 import { FaqSection } from "@/components/seo/FaqSection";
+import { withBuyerFaqs } from "@/lib/buyer-coverage";
 import { basePath, href } from "@/lib/paths";
 import { SITE_CONTACT } from "@/lib/site-config";
 import {
@@ -139,7 +141,9 @@ export function ServiceLanding({ page }: { page: ServiceLandingContent }) {
           ))}
         </section>
 
-        <FaqSection faqs={page.faqs} />
+        <BuyerRequests path={page.path} />
+
+        <FaqSection faqs={withBuyerFaqs(page.path, page.faqs)} />
 
         <div className="mt-10 rounded-2xl border border-cyan-200 bg-cyan-50/60 p-6">
           <h2 className="text-xl font-bold text-[#0c2340]">Talk to the studio</h2>

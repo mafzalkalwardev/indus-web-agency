@@ -57,6 +57,7 @@ export const metadata: Metadata = {
       "e-commerce social automation",
       "GHL Vapi n8n AI calling",
       "encryption and defensive cybersecurity",
+      "real-time voice AI infrastructure",
     ],
   }),
 };

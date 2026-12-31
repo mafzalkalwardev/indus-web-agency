@@ -2,7 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { PageHero } from "@/components/agency/PageHero";
+import { BuyerRequests } from "@/components/services/BuyerRequests";
 import { FaqSection } from "@/components/seo/FaqSection";
+import { withBuyerFaqs } from "@/lib/buyer-coverage";
 import { basePath, href } from "@/lib/paths";
 import { SITE_CONTACT } from "@/lib/site-config";
 import {
@@ -164,7 +166,7 @@ export function AiAgentClusterLanding({
         ))}
 
         <section className="mt-12 scroll-mt-40" id="use-cases">
-          <h2 className="text-2xl font-bold text-[#0c2340]">Use cases</h2>
+          <h2 className="text-2xl font-bold text-[#0c2340]">Use cases and project shapes</h2>
           <div className="mt-6 grid gap-4">
             {page.useCases.map((item) => (
               <article key={item.title} className="rounded-xl border border-line bg-white p-5">
@@ -229,7 +231,9 @@ export function AiAgentClusterLanding({
           ))}
         </section>
 
-        <FaqSection faqs={page.faqs} />
+        <BuyerRequests path={page.path} />
+
+        <FaqSection faqs={withBuyerFaqs(page.path, page.faqs)} />
 
         <div className="mt-10 rounded-2xl border border-cyan-200 bg-cyan-50/60 p-6">
           <h2 className="text-xl font-bold text-[#0c2340]">Talk to the studio</h2>
@@ -309,8 +313,8 @@ export function SpecialtyClusterBand() {
   return (
     <ClusterBand
       eyebrow="Specialty services cluster"
-      heading="Python scripts, dashboards, prompts, agents, chatbots, and defensive security"
-      intro="Ten specialty pages from the Islamabad studio: Python automation scripts, AI reporting dashboards, prompt engineering, AI app integration, agent operations, personal assistant agents, chatbots and RAG, e-commerce social automation, GHL Vapi n8n calling, and encryption with defensive security."
+      heading="Python scripts, dashboards, prompts, agents, chatbots, voice infrastructure, and defensive security"
+      intro="Eleven specialty pages from the Islamabad studio: Python automation scripts, AI reporting dashboards, prompt engineering, AI app integration, agent operations, personal assistant agents, chatbots and RAG, e-commerce social automation, GHL Vapi n8n calling, encryption with defensive security, and real-time voice AI infrastructure."
       pages={SPECIALTY_CLUSTER_PAGES}
     />
   );

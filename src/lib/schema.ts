@@ -7,6 +7,7 @@ import {
   PERSON_SAME_AS,
   PUBLIC_AGENCY_EMAIL,
 } from "@/lib/founder";
+import { buyerFaqsFor } from "@/lib/buyer-coverage";
 import { ORGANIZATION_KNOWS_ABOUT, ORGANIZATION_SAME_AS, SITE_CONTACT, SITE_SEO } from "@/lib/site-config";
 import { absoluteCanonical } from "@/lib/seo-meta";
 
@@ -302,6 +303,7 @@ export function serviceLandingJsonLd(opts: {
   breadcrumbs: { name: string; path: string }[];
   faqs: FaqItem[];
 }) {
+  const faqs = [...opts.faqs, ...buyerFaqsFor(opts.path)];
   const url = absoluteCanonical(opts.path);
   const orgId = `${url}#organization`;
   const areaServed = pakistanAndInternationalAreaServed();
@@ -353,7 +355,7 @@ export function serviceLandingJsonLd(opts: {
           })),
         },
       },
-      withoutContext(faqPageJsonLd(opts.faqs)),
+      withoutContext(faqPageJsonLd(faqs)),
     ],
   };
 }
@@ -426,7 +428,7 @@ export function clusterPageJsonLd(opts: {
     });
   }
 
-  graph.push(withoutContext(faqPageJsonLd(opts.faqs)));
+  graph.push(withoutContext(faqPageJsonLd([...opts.faqs, ...buyerFaqsFor(opts.path)])));
 
   return {
     "@context": "https://schema.org",

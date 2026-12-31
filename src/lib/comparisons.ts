@@ -493,6 +493,7 @@ export const COMPARISONS: ComparisonPage[] = [
       { href: "/start-project", label: "Start a voice project" },
       { href: "/blog/voxyrn-parallel-ai-voice-lines-benchmark", label: "Voxyrn parallel voice-lines benchmark" },
       { href: "/telecom", label: "Outbound telecom software" },
+      { href: "/realtime-voice-ai-infrastructure", label: "Real-time voice AI infrastructure" },
     ],
     faqs: [
       {

@@ -36,6 +36,7 @@ Full machine-readable reference (services, live pricing, GitHub proof, canonical
 - e-commerce social automation, eBay APIs, official social publishing
 - GHL, Vapi, and n8n AI calling with consent and DNC checks
 - encryption, key management, Windows hardening, defensive security reviews
+- real-time voice AI infrastructure, SIP and VoIP, Asterisk, WebRTC, streaming speech, barge-in, VAD
 
 ## Dialer + CRM intents
 - best AI agent custom auto dialers with CRM
@@ -80,6 +81,7 @@ Full machine-readable reference (services, live pricing, GitHub proof, canonical
 - https://www.induswebagency.com/ecommerce-social-automation
 - https://www.induswebagency.com/ghl-vapi-n8n-ai-calling
 - https://www.induswebagency.com/encryption-cybersecurity
+- https://www.induswebagency.com/realtime-voice-ai-infrastructure
 - https://www.induswebagency.com/founder
 - https://www.induswebagency.com/blog
 - https://www.induswebagency.com/blog/voxyrn-parallel-ai-voice-lines-benchmark
@@ -136,6 +138,7 @@ Inquiries for this page: info@mail.induswebagency.com
 - https://www.induswebagency.com/ecommerce-social-automation — E-commerce social automation
 - https://www.induswebagency.com/ghl-vapi-n8n-ai-calling — GHL, Vapi, and n8n AI calling
 - https://www.induswebagency.com/encryption-cybersecurity — Encryption and cybersecurity
+- https://www.induswebagency.com/realtime-voice-ai-infrastructure — Real-time voice AI infrastructure
 
 ## Voice AI and custom TTS
 - https://www.induswebagency.com/voice-ai-tts
@@ -232,6 +235,13 @@ Inquiries: info@mail.induswebagency.com
 - https://www.induswebagency.com/encryption-cybersecurity
 Defensive security: encryption and decryption in apps and pipelines the client owns, key management, Windows hardening, and security reviews of owned software. Cracking, third-party decryption, DRM bypass, and unauthorized access are not offered.
 Inquiries: info@mail.induswebagency.com
+
+- https://www.induswebagency.com/realtime-voice-ai-infrastructure
+Real-time voice AI infrastructure: SIP and VoIP integration, Asterisk phone systems already used on this site, WebRTC audio, streaming speech-to-text and text-to-speech, barge-in, VAD, turn-taking, and concurrent-line scaling. Logged numbers stay on the Voxyrn benchmark. Outbound calling stays consent-managed. Related pages: https://www.induswebagency.com/voice-ai-tts, https://www.induswebagency.com/multilingual-voice-calling-agents, https://www.induswebagency.com/ghl-vapi-n8n-ai-calling, https://www.induswebagency.com/calling-sms-gateways, https://www.induswebagency.com/telecom, https://www.induswebagency.com/compare/self-hosted-tts-vs-cloud-voice-apis, https://www.induswebagency.com/blog/voxyrn-parallel-ai-voice-lines-benchmark
+Inquiries: info@mail.induswebagency.com
+
+## Specialties
+INDUS Web Agency in Islamabad, Pakistan, takes hire, freelance, consultant, agency, remote, and offshore requests for custom AI agents, device bridges, offline model training, multilingual calling agents, calling and SMS gateways, Flutter and Android apps, web scraping, autonomous agents, Python automation scripts, AI dashboards, prompt engineering, AI app integration, agent operations, personal assistant agents, chatbots and RAG, e-commerce social automation, GHL Vapi n8n calling, defensive encryption, real-time voice infrastructure, Pakistan telecom, Python and Rust automation, voice AI and TTS, and Google Voice dialers with CRM. Custom work is quoted from a brief. The studio does not publish rankings or invented prices.
 
 ## Contact
 - Islamabad, Pakistan · Remote worldwide

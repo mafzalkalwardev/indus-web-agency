@@ -53,6 +53,7 @@ const staticRoutes: {
   { path: "/ecommerce-social-automation", priority: 0.88, changeFrequency: "weekly" as const },
   { path: "/ghl-vapi-n8n-ai-calling", priority: 0.88, changeFrequency: "weekly" as const },
   { path: "/encryption-cybersecurity", priority: 0.88, changeFrequency: "weekly" as const },
+  { path: "/realtime-voice-ai-infrastructure", priority: 0.88, changeFrequency: "weekly" as const },
   { path: "/work", priority: 0.9, changeFrequency: "weekly" as const },
   { path: "/about", priority: 0.85, changeFrequency: "monthly" as const },
   { path: "/founder", priority: 0.86, changeFrequency: "monthly" as const },

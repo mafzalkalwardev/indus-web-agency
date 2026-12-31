@@ -367,6 +367,18 @@ export const AGENCY_SERVICES: AgencyService[] = [
     landingLabel: "Encryption and cybersecurity",
   },
   {
+    id: "realtime-voice-ai-infrastructure",
+    title: "Real-time voice AI infrastructure",
+    tagline: "SIP, streaming speech, and concurrent lines",
+    description:
+      "Real-time voice AI infrastructure: SIP and VoIP integration, Asterisk and WebRTC, streaming speech, barge-in, VAD, and concurrent-line scaling from logged local tests.",
+    deliverables: ["SIP and WebRTC paths", "Streaming speech with barge-in", "Concurrent-line sizing"],
+    icon: PhoneCall,
+    technologies: ["SIP", "Asterisk", "WebRTC", "Kokoro", "Piper"],
+    landingPath: "/realtime-voice-ai-infrastructure",
+    landingLabel: "Real-time voice AI infrastructure",
+  },
+  {
     id: "freight-dispatch",
     title: "Freight and dispatch software",
     tagline: "Shared boards for US dispatchers",

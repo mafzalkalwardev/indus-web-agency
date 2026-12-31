@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ServiceLanding } from "@/components/services/ServiceLanding";
 import { serviceLandingJsonLd } from "@/lib/schema";
+import { buyerKeywordsFor } from "@/lib/buyer-coverage";
 import { ogImageUrl, selfReferencingMeta } from "@/lib/seo-meta";
 import { SERVICE_INQUIRY_EMAIL, VOICE_AI_TTS_PAGE } from "@/lib/service-landings";
 
@@ -17,7 +18,7 @@ const ogImage = {
 export const metadata: Metadata = {
   title: page.title,
   description: page.description,
-  keywords: page.keywords,
+  keywords: [...page.keywords, ...buyerKeywordsFor(page.path)],
   ...selfReferencingMeta(page.path),
   openGraph: {
     ...selfReferencingMeta(page.path).openGraph,

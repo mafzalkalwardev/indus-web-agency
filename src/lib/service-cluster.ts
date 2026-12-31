@@ -4,7 +4,7 @@ export const CALLING_SMS_GATEWAYS_PAGE: ClusterPage = {
   path: "/calling-sms-gateways",
   title: "Best Calling and SMS Gateways from an Expert Developer",
   description:
-    "Best calling gateway and SMS gateway builds from an expert, advanced-level developer: consent-managed bulk calling, automated calling, bulk messaging, SIP, VoIP, and delivery tracking.",
+    "Best calling gateway and SMS gateway builds from an expert, advanced-level developer: consent-managed bulk calling, automated calling, bulk messaging, SIP, VoIP, and delivery tracking. Hire a remote or Islamabad team.",
   imageAlt:
     "Open Graph card for INDUS Web Agency calling and SMS gateways, covering consent-managed outreach, SIP and SMS routing, and delivery tracking.",
   logoAlt: "INDUS Web Agency logo on the calling and SMS gateways page.",
@@ -236,6 +236,11 @@ export const CALLING_SMS_GATEWAYS_PAGE: ClusterPage = {
       title: "GHL, Vapi, and n8n AI calling",
       body: "Complete GoHighLevel, n8n, and Vapi calling setups with consent, DNC, and CRM pipelines.",
     },
+    {
+      href: "/realtime-voice-ai-infrastructure",
+      title: "Real-time voice AI infrastructure",
+      body: "SIP, WebRTC, streaming speech, barge-in, and concurrent-line scaling for live voice agents.",
+    },
   ],
   faqs: [
     {
@@ -270,7 +275,7 @@ export const MOBILE_APP_PAGE: ClusterPage = {
   path: "/mobile-app-development",
   title: "Best App Development from an Expert Flutter and Android Studio Developer",
   description:
-    "Best app development from an expert, advanced-level developer: Flutter app development, Android Studio native Android apps, offline-first mobile apps, and AI-integrated applications.",
+    "Best app development from an expert, advanced-level developer: Flutter app development, Android Studio native Android apps, offline-first mobile apps, and AI-integrated applications. Hire a remote or Islamabad team.",
   imageAlt:
     "Open Graph card for INDUS Web Agency mobile app development, covering Flutter, Android Studio native Android, and offline-first synced apps.",
   logoAlt: "INDUS Web Agency logo on the mobile app development page.",
@@ -517,7 +522,7 @@ export const WEB_SCRAPING_PAGE: ClusterPage = {
   path: "/web-scraping-data-mining",
   title: "Best Web Scraping and Data Mining from an Expert Developer",
   description:
-    "Best web scrapers from an expert, advanced-level developer: automated web scraping, manual web scraping, human-verified data mining, structured extraction, and ETL pipelines.",
+    "Best web scrapers from an expert, advanced-level developer: automated web scraping, manual web scraping, human-verified data mining, structured extraction, and ETL pipelines. Remote and Islamabad delivery.",
   imageAlt:
     "Open Graph card for INDUS Web Agency web scraping and data mining, covering automated scrapers, human-verified collection, and ETL pipelines.",
   logoAlt: "INDUS Web Agency logo on the web scraping and data mining page.",
@@ -783,7 +788,7 @@ export const AUTONOMOUS_AGENTS_PAGE: ClusterPage = {
   path: "/autonomous-agents-synchronized-systems",
   title: "Best Autonomous AI Agents and Synchronized Systems from an Expert Developer",
   description:
-    "Best autonomous agents from an expert, advanced-level developer: AI agents development and training, workflow and revenue-ops automation, authorized profile automation, and synchronized systems.",
+    "Best autonomous agents from an expert, advanced-level developer: AI agents development and training, workflow and revenue-ops automation, authorized profile automation, and synchronized systems. Hire a remote or Islamabad team.",
   imageAlt:
     "Open Graph card for INDUS Web Agency autonomous agents and synchronized systems, covering agent training, authorized workflow automation, and real-time state sync.",
   logoAlt: "INDUS Web Agency logo on the autonomous agents and synchronized systems page.",
