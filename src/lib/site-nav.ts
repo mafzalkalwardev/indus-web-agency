@@ -56,6 +56,7 @@ export const FOOTER_STUDIO_LINKS = [
   { href: "/work", label: "Selected work" },
   { href: "/start-project", label: "Project inquiry" },
   { href: "/about", label: "About the studio" },
+  { href: "/founder", label: "Founder" },
 ] as const;
 
 export const PRODUCT_CATEGORIES = [

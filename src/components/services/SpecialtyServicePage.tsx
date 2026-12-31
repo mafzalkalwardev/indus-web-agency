@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { AiAgentClusterLanding } from "@/components/services/AiAgentClusterLanding";
 import type { ClusterPage } from "@/lib/ai-agent-cluster";
+import { clusterPageJsonLd } from "@/lib/schema";
 import { pageSocialMeta } from "@/lib/seo-meta";
 import { SPECIALTY_CLUSTER_PAGES } from "@/lib/specialty-cluster";
-import { specialtyPageJsonLd } from "@/lib/specialty-schema";
 
 export function specialtyMetadata(page: ClusterPage): Metadata {
   return {
@@ -21,7 +21,7 @@ export function specialtyMetadata(page: ClusterPage): Metadata {
 }
 
 export function SpecialtyServicePage({ page }: { page: ClusterPage }) {
-  const jsonLd = specialtyPageJsonLd({
+  const jsonLd = clusterPageJsonLd({
     serviceName: page.h1,
     description: page.summary,
     path: page.path,

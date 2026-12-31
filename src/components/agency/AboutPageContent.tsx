@@ -4,6 +4,7 @@ import { ArrowUpRight } from "lucide-react";
 import { COMPANY_STORY, STUDIO_CAPABILITIES, FOUNDER, TEAM } from "@/lib/about";
 import { TEAM_MARQUEE_ITEMS } from "@/lib/team-marquee";
 import { FadeIn } from "@/components/agency/FadeIn";
+import { href } from "@/lib/paths";
 
 export function AboutPageContent() {
   const marqueeTrack = [...TEAM_MARQUEE_ITEMS, ...TEAM_MARQUEE_ITEMS];
@@ -95,6 +96,15 @@ export function AboutPageContent() {
                 ))}
               </div>
               <div className="mt-5 flex flex-wrap gap-4 border-t border-line pt-4">
+                {member.id === "founder" && (
+                  <Link
+                    href={href("/founder")}
+                    className="group inline-flex items-center gap-1.5 text-sm font-medium text-ink"
+                  >
+                    <span className="link-underline">Founder profile</span>
+                    <ArrowUpRight className="h-4 w-4 text-accent transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </Link>
+                )}
                 {member.portfolio && (
                   <Link
                     href={member.portfolio}

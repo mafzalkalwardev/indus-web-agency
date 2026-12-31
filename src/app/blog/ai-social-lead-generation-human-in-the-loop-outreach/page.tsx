@@ -133,7 +133,7 @@ export default function SocialLeadGenerationPage() {
       <section id="the-solution" className="scroll-mt-28">
         <h2>The Solution: Local, Human-Approved Social Lead Generation AI</h2>
         <p className="mt-3">
-          <strong>Muhammad Afzal Kalwar</strong> at <SiteLink href="/ai-agents">INDUS Web Agency</SiteLink>{" "}
+          <SiteLink href="/founder">Muhammad Afzal Kalwar</SiteLink> at <SiteLink href="/ai-agents">INDUS Web Agency</SiteLink>{" "}
           engineered <Code>indus-fb-agent</Code>—a local Windows dashboard (Python, Flask, and SQLite
           bound to <Code>127.0.0.1:8765</Code>, protected by local access and CSRF tokens) built for
           compliant <strong>social lead generation AI</strong>.

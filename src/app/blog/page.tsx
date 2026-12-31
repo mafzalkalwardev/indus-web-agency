@@ -10,7 +10,7 @@ import { pageSocialMeta } from "@/lib/seo-meta";
 
 const title = "Engineering Blog — Benchmarks, Reliability Checks, and Build Stories";
 const description =
-  "Proof-of-work engineering articles from INDUS Web Agency: voice-line load tests, nested-feed scraping checks, isolated Chromium desktops, human-in-the-loop lead triage, and the Fazal WhatsApp assistant.";
+  "Proof-of-work engineering articles from INDUS Web Agency: voice-line load tests, nested-feed scraping checks, isolated Chromium desktops, human-in-the-loop lead triage, the Fazal WhatsApp assistant, CSV and Ollama pipelines, AI agent operations, executive-assistant architecture, consent-managed GHL calling, and eBay social publishing.";
 
 export const metadata: Metadata = {
   title,
@@ -26,6 +26,11 @@ export const metadata: Metadata = {
       "self-hosted Chromium desktop",
       "human-in-the-loop AI agents",
       "WhatsApp AI assistant",
+      "Python CSV automation",
+      "AI agent operations",
+      "AI executive assistant",
+      "GoHighLevel Vapi n8n calling",
+      "eBay social publishing",
     ],
   }),
 };

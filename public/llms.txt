@@ -4,6 +4,14 @@
 
 Full machine-readable reference (services, live pricing, GitHub proof, canonical URLs): https://www.induswebagency.com/llms-full.txt
 
+## Founder
+- https://www.induswebagency.com/founder
+- Name: Muhammad Afzal Kalwar
+- Title: Founder & Principal Engineer
+- Bio: Muhammad Afzal Kalwar is the Islamabad-based founder of INDUS Web Agency. He builds automation, auto dialers, AI calling and voice agents, web scraping, CRMs, Chrome extensions, mobile apps, and self-hosted AI systems.
+- Location: Islamabad, Pakistan
+- Email: info@mail.induswebagency.com
+
 ## Local agency intents
 - best web agencies in Islamabad
 - web agencies in Islamabad
@@ -72,12 +80,18 @@ Full machine-readable reference (services, live pricing, GitHub proof, canonical
 - https://www.induswebagency.com/ecommerce-social-automation
 - https://www.induswebagency.com/ghl-vapi-n8n-ai-calling
 - https://www.induswebagency.com/encryption-cybersecurity
+- https://www.induswebagency.com/founder
 - https://www.induswebagency.com/blog
 - https://www.induswebagency.com/blog/voxyrn-parallel-ai-voice-lines-benchmark
 - https://www.induswebagency.com/blog/nested-feed-web-scraping-reliability-teardown
 - https://www.induswebagency.com/blog/free-self-hosted-rdp-vpn-alternative-isolated-chromium
 - https://www.induswebagency.com/blog/ai-social-lead-generation-human-in-the-loop-outreach
 - https://www.induswebagency.com/blog/whatsapp-ai-business-automation-assistant-fazal
+- https://www.induswebagency.com/blog/automate-csv-data-processing-python-ollama
+- https://www.induswebagency.com/blog/reliable-ai-agent-operations-routines-mcp-skills
+- https://www.induswebagency.com/blog/multi-agent-ai-executive-assistant-n8n-architecture
+- https://www.induswebagency.com/blog/compliant-gohighlevel-n8n-vapi-ai-calling
+- https://www.induswebagency.com/blog/auto-publish-ebay-sold-listings-social-media
 
 ## GV Auto Dialer (Chrome Web Store)
 GV Auto Dialer by INDUS Web Agency: free 1-hour trial, CSV/Excel import, sequential dialing in voice.google.com, outcome tagging, and a 0–60 second delay between calls.

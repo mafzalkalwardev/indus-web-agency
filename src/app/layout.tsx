@@ -5,7 +5,8 @@ import { Footer } from "@/components/layout/Footer";
 import { SessionProvider } from "@/components/auth/SessionProvider";
 import { Analytics } from "@/components/analytics/Analytics";
 import { defaultOgImage, siteOpenGraph } from "@/lib/seo-meta";
-import { ORGANIZATION_KNOWS_ABOUT, ORGANIZATION_SAME_AS, SITE_CONTACT, SITE_SEO } from "@/lib/site-config";
+import { organizationJsonLd } from "@/lib/schema";
+import { SITE_CONTACT, SITE_SEO } from "@/lib/site-config";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -65,28 +66,9 @@ export const metadata: Metadata = {
   },
 };
 
-const organizationJsonLd = {
+const organizationLd = {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  name: SITE_SEO.name,
-  legalName: SITE_SEO.legalName,
-  url: SITE_CONTACT.siteUrl,
-  logo: `${SITE_CONTACT.siteUrl}/images/logo-trimmed.png`,
-  email: SITE_CONTACT.email,
-  telephone: SITE_CONTACT.whatsapp,
-  sameAs: [...ORGANIZATION_SAME_AS],
-  contactPoint: [
-    {
-      "@type": "ContactPoint",
-      contactType: "customer support",
-      email: SITE_CONTACT.email,
-      telephone: SITE_CONTACT.whatsapp,
-      availableLanguage: ["en"],
-    },
-  ],
-  knowsAbout: [...ORGANIZATION_KNOWS_ABOUT],
-  areaServed: "Worldwide",
-  knowsLanguage: ["en"],
+  ...organizationJsonLd(),
 };
 
 const websiteJsonLd = {
@@ -108,7 +90,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col bg-slate-50 text-[#0c2340]">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify([organizationJsonLd, websiteJsonLd]) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify([organizationLd, websiteJsonLd]) }}
         />
         <SessionProvider>
           <SiteChrome footer={<Footer />}>{children}</SiteChrome>

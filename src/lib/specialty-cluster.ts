@@ -212,6 +212,11 @@ export const PYTHON_AUTOMATION_SCRIPTS_PAGE: ClusterPage = {
       body: "Interactive dashboards when the cleaned table must become a live report.",
     },
     {
+      href: "/blog/automate-csv-data-processing-python-ollama",
+      title: "Automate CSV data processing with Python",
+      body: "A CSV pipeline with validation, rejected-row files, and optional offline Ollama classification.",
+    },
+    {
       href: "/services",
       title: "Agency services",
       body: "The full studio catalog, including workflow automation and custom software.",
@@ -1155,6 +1160,11 @@ export const AI_AGENT_OPERATIONS_PAGE: ClusterPage = {
       body: "Autonomous runs and shared state across devices and services.",
     },
     {
+      href: "/blog/reliable-ai-agent-operations-routines-mcp-skills",
+      title: "Reliable AI agent operations",
+      body: "Inventory, shared skills, MCP permissions, and monitoring for agents a company already runs.",
+    },
+    {
       href: "/services",
       title: "Agency services",
       body: "The full studio catalog, including n8n, Make, and Zapier workflow automation.",
@@ -1393,6 +1403,11 @@ export const PERSONAL_AI_ASSISTANT_AGENTS_PAGE: ClusterPage = {
       href: "/ai-chatbots-rag-development",
       title: "AI chatbots and RAG development",
       body: "Retrieval and chat channels when the assistant must answer from documents.",
+    },
+    {
+      href: "/blog/multi-agent-ai-executive-assistant-n8n-architecture",
+      title: "Multi-agent AI executive assistant architecture",
+      body: "n8n, OpenAI or Claude, email, calendar, CRM, and WordPress, with a founder approval queue.",
     },
     {
       href: "/services",
@@ -1853,6 +1868,11 @@ export const ECOMMERCE_SOCIAL_AUTOMATION_PAGE: ClusterPage = {
   ],
   related: [
     {
+      href: "/blog/auto-publish-ebay-sold-listings-social-media",
+      title: "Auto-publish eBay sold listings",
+      body: "Official eBay and social APIs, an approval dashboard, and duplicate prevention on client-owned accounts.",
+    },
+    {
       href: "/blog/ai-social-lead-generation-human-in-the-loop-outreach",
       title: "Human-in-the-loop social lead generation",
       body: "Permissioned monitoring with an approval queue. Automated DMs are never sent.",
@@ -2100,6 +2120,11 @@ export const GHL_VAPI_N8N_AI_CALLING_PAGE: ClusterPage = {
     },
   ],
   related: [
+    {
+      href: "/blog/compliant-gohighlevel-n8n-vapi-ai-calling",
+      title: "Compliant GHL, n8n, and Vapi AI calling",
+      body: "Consent, DNC scrubbing, calling hours, niche agents, and opt-out handling.",
+    },
     {
       href: "/calling-sms-gateways",
       title: "Calling and SMS gateways",

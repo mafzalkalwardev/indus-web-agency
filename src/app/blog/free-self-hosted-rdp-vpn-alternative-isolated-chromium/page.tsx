@@ -133,7 +133,7 @@ export default function IsolatedChromiumPage() {
           any phone or laptop.
         </p>
         <p className="mt-3">
-          Muhammad Afzal Kalwar (<Code>@mafzalkalwardev</Code>) engineered a{" "}
+          <SiteLink href="/founder">Muhammad Afzal Kalwar</SiteLink> (<Code>@mafzalkalwardev</Code>) engineered a{" "}
           <strong>self-hosted remote browser</strong> architecture across three verified GitHub
           repositories—combining <strong>Docker Chromium remote desktop</strong> containers, Linux network
           namespaces, and encrypted <strong>noVNC over HTTPS</strong>.

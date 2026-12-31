@@ -1,5 +1,97 @@
-import { SITE_CONTACT, SITE_SEO } from "@/lib/site-config";
+import {
+  FOUNDER_FAQS,
+  FOUNDER_PAGE_URL,
+  FOUNDER_PUBLIC,
+  ORGANIZATION_ID,
+  PERSON_ID,
+  PERSON_SAME_AS,
+  PUBLIC_AGENCY_EMAIL,
+} from "@/lib/founder";
+import { ORGANIZATION_KNOWS_ABOUT, ORGANIZATION_SAME_AS, SITE_CONTACT, SITE_SEO } from "@/lib/site-config";
 import { absoluteCanonical } from "@/lib/seo-meta";
+
+export function personRef() {
+  return { "@id": PERSON_ID };
+}
+
+export function organizationRef() {
+  return { "@id": ORGANIZATION_ID };
+}
+
+/** Canonical Person node. Other graphs should point at PERSON_ID rather than inventing a second Person. */
+export function personJsonLd() {
+  return {
+    "@type": "Person",
+    "@id": PERSON_ID,
+    name: FOUNDER_PUBLIC.name,
+    alternateName: [...FOUNDER_PUBLIC.alternateName],
+    jobTitle: FOUNDER_PUBLIC.title,
+    description: FOUNDER_PUBLIC.bio,
+    url: FOUNDER_PAGE_URL,
+    email: PUBLIC_AGENCY_EMAIL,
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Islamabad",
+      addressCountry: "PK",
+    },
+    worksFor: organizationRef(),
+    sameAs: [...PERSON_SAME_AS],
+  };
+}
+
+/** Canonical Organization node used in the root layout and on /founder. */
+export function organizationJsonLd() {
+  return {
+    "@type": "Organization",
+    "@id": ORGANIZATION_ID,
+    name: SITE_SEO.name,
+    legalName: SITE_SEO.legalName,
+    url: SITE_CONTACT.siteUrl,
+    logo: `${SITE_CONTACT.siteUrl}/images/logo-trimmed.png`,
+    email: PUBLIC_AGENCY_EMAIL,
+    telephone: SITE_CONTACT.whatsapp,
+    founder: personRef(),
+    sameAs: [...ORGANIZATION_SAME_AS],
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        contactType: "customer support",
+        email: PUBLIC_AGENCY_EMAIL,
+        telephone: SITE_CONTACT.whatsapp,
+        availableLanguage: ["en"],
+      },
+    ],
+    knowsAbout: [...ORGANIZATION_KNOWS_ABOUT],
+    areaServed: "Worldwide",
+    knowsLanguage: ["en"],
+  };
+}
+
+export function founderProfileJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      withoutContext(
+        breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Founder", path: "/founder" },
+        ]),
+      ),
+      {
+        "@type": "ProfilePage",
+        "@id": `${FOUNDER_PAGE_URL}#profile`,
+        url: FOUNDER_PAGE_URL,
+        name: FOUNDER_PUBLIC.pageTitle,
+        description: FOUNDER_PUBLIC.pageDescription,
+        mainEntity: personRef(),
+        about: personRef(),
+      },
+      personJsonLd(),
+      organizationJsonLd(),
+      withoutContext(faqPageJsonLd(FOUNDER_FAQS)),
+    ],
+  };
+}
 
 export type FaqItem = { q: string; a: string };
 
@@ -52,7 +144,9 @@ export function articleJsonLd(opts: {
     },
     publisher: {
       "@type": "Organization",
+      "@id": ORGANIZATION_ID,
       name: SITE_SEO.name,
+      url: SITE_CONTACT.siteUrl,
       logo: {
         "@type": "ImageObject",
         url: `${SITE_CONTACT.siteUrl}/images/logo-trimmed.png`,
@@ -81,12 +175,14 @@ export function techArticleJsonLd(opts: {
     dateModified: opts.modifiedAt || opts.publishedAt,
     author: {
       "@type": "Person",
-      name: "Muhammad Afzal Kalwar",
-      url: "https://github.com/mafzalkalwardev",
+      "@id": PERSON_ID,
+      name: FOUNDER_PUBLIC.name,
+      url: FOUNDER_PAGE_URL,
     },
     publisher: {
       "@type": "Organization",
-      name: "INDUS Web Agency",
+      "@id": ORGANIZATION_ID,
+      name: SITE_SEO.name,
       url: SITE_CONTACT.siteUrl,
       logo: {
         "@type": "ImageObject",
@@ -130,6 +226,7 @@ export function softwareItemListJsonLd(opts: {
         ...(item.operatingSystem ? { operatingSystem: item.operatingSystem } : {}),
         provider: {
           "@type": "Organization",
+          "@id": ORGANIZATION_ID,
           name: SITE_SEO.name,
           url: SITE_CONTACT.siteUrl,
         },
@@ -152,6 +249,7 @@ export function serviceOfferCatalogJsonLd(opts: {
     url: absoluteCanonical(opts.path),
     provider: {
       "@type": "Organization",
+      "@id": ORGANIZATION_ID,
       name: SITE_SEO.name,
       url: SITE_CONTACT.siteUrl,
     },
@@ -223,13 +321,7 @@ export function serviceLandingJsonLd(opts: {
         image: logo,
         logo,
         email: opts.email,
-        founder: {
-          "@type": "Person",
-          name: "Muhammad Afzal",
-          alternateName: "Tony",
-          jobTitle: "Rust & Python Automation Engineer",
-          url: "https://github.com/mafzalkalwardev",
-        },
+        founder: personRef(),
         address: {
           "@type": "PostalAddress",
           addressLocality: "Islamabad",
@@ -237,11 +329,7 @@ export function serviceLandingJsonLd(opts: {
         },
         areaServed,
         knowsAbout: opts.knowsAbout,
-        parentOrganization: {
-          "@type": "Organization",
-          name: SITE_SEO.name,
-          url: SITE_CONTACT.siteUrl,
-        },
+        parentOrganization: organizationRef(),
       },
       {
         "@type": "Service",
@@ -300,6 +388,7 @@ export function clusterPageJsonLd(opts: {
       areaServed: pakistanAndInternationalAreaServed(),
       provider: {
         "@type": "Organization",
+        "@id": ORGANIZATION_ID,
         name: SITE_SEO.name,
         url: SITE_CONTACT.siteUrl,
       },
@@ -330,6 +419,7 @@ export function clusterPageJsonLd(opts: {
       operatingSystem: opts.software.operatingSystem,
       provider: {
         "@type": "Organization",
+        "@id": ORGANIZATION_ID,
         name: SITE_SEO.name,
         url: SITE_CONTACT.siteUrl,
       },

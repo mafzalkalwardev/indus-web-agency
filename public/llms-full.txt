@@ -10,6 +10,9 @@ Canonical host: https://www.induswebagency.com
 
 - Legal / public name: INDUS Web Agency
 - Founder: Muhammad Afzal Kalwar (Muhammad Afzal / Tony)
+- Founder title: Founder & Principal Engineer
+- Founder bio: Muhammad Afzal Kalwar is the Islamabad-based founder of INDUS Web Agency. He builds automation, auto dialers, AI calling and voice agents, web scraping, CRMs, Chrome extensions, mobile apps, and self-hosted AI systems.
+- Founder page: https://www.induswebagency.com/founder
 - Studio: Islamabad, Pakistan · remote worldwide
 - Public inquiry email: info@mail.induswebagency.com
 - WhatsApp: +92 307 9670503
@@ -339,6 +342,7 @@ Only repositories already cited on induswebagency.com. Proof is the repository. 
 - INDUS vs cloud dialers: https://www.induswebagency.com/compare/indus-vs-cloud-dialers
 - Islamabad agency comparison: https://www.induswebagency.com/compare/web-agency-islamabad
 - About: https://www.induswebagency.com/about
+- Founder: https://www.induswebagency.com/founder
 - Work: https://www.induswebagency.com/work
 - FAQ: https://www.induswebagency.com/faq
 - Guides: https://www.induswebagency.com/guides
@@ -348,6 +352,11 @@ Only repositories already cited on induswebagency.com. Proof is the repository. 
 - Isolated Chromium remote desktops: https://www.induswebagency.com/blog/free-self-hosted-rdp-vpn-alternative-isolated-chromium
 - Human-in-the-loop social lead generation: https://www.induswebagency.com/blog/ai-social-lead-generation-human-in-the-loop-outreach
 - Fazal WhatsApp AI business assistant: https://www.induswebagency.com/blog/whatsapp-ai-business-automation-assistant-fazal
+- Automate CSV data processing with Python and Ollama: https://www.induswebagency.com/blog/automate-csv-data-processing-python-ollama
+- Reliable AI agent operations: https://www.induswebagency.com/blog/reliable-ai-agent-operations-routines-mcp-skills
+- Multi-agent AI executive assistant architecture: https://www.induswebagency.com/blog/multi-agent-ai-executive-assistant-n8n-architecture
+- Compliant GoHighLevel, n8n, and Vapi AI calling: https://www.induswebagency.com/blog/compliant-gohighlevel-n8n-vapi-ai-calling
+- Auto-publish eBay sold listings to social media: https://www.induswebagency.com/blog/auto-publish-ebay-sold-listings-social-media
 - Sitemap: https://www.induswebagency.com/sitemap.xml
 
 ## Engineering blog
@@ -389,6 +398,36 @@ Canonical: https://www.induswebagency.com/blog/ai-social-lead-generation-human-i
 Canonical: https://www.induswebagency.com/blog/whatsapp-ai-business-automation-assistant-fazal
 
 Fazal is a TypeScript and Bun WhatsApp assistant that separates the Brain from the messaging adapter. It uses SQLite WAL plus FTS5 recall, a `looksFactual()` web-search gate (Tavily, then Brave, then DuckDuckGo), Groq inference with key rotation and model failover, Whisper for voice notes up to three minutes, and red-light silence before any LLM call when a chat involves grief, heated disputes, IBANs, addresses, or a request for space.
+
+### Automate CSV data processing with Python and Ollama
+
+Canonical: https://www.induswebagency.com/blog/automate-csv-data-processing-python-ollama
+
+Published 2026-12-31 by Muhammad Afzal Kalwar. A Python CSV pipeline validates the input, applies written transformation rules, and writes clean rows and rejected rows to separate files. A local Ollama model is added only when free-text columns need classification and the data must stay on the operator’s machine. Related service page: https://www.induswebagency.com/python-automation-scripts
+
+### Reliable AI agent operations
+
+Canonical: https://www.induswebagency.com/blog/reliable-ai-agent-operations-routines-mcp-skills
+
+Published 2026-12-31 by Muhammad Afzal Kalwar. Inventory agents and routines, remove duplicates, share skills, limit MCP connector permissions, and monitor failures and missing runs. Related service page: https://www.induswebagency.com/ai-agent-operations
+
+### Multi-agent AI executive assistant architecture
+
+Canonical: https://www.induswebagency.com/blog/multi-agent-ai-executive-assistant-n8n-architecture
+
+Published 2026-12-31 by Muhammad Afzal Kalwar. One coordinator delegates to specialist agents. n8n connects email, calendars, the CRM, and WordPress. OpenAI or Claude handles language tasks. The founder approves sending, publishing, and important record changes. Related service page: https://www.induswebagency.com/personal-ai-assistant-agents
+
+### Compliant GoHighLevel, n8n, and Vapi AI calling
+
+Canonical: https://www.induswebagency.com/blog/compliant-gohighlevel-n8n-vapi-ai-calling
+
+Published 2026-12-31 by Muhammad Afzal Kalwar. GoHighLevel stores consent and contact history, n8n enforces eligibility checks, and Vapi handles approved conversations. Calls require valid consent, DNC scrubbing, calling hours, and immediate opt-out handling. Related service page: https://www.induswebagency.com/ghl-vapi-n8n-ai-calling
+
+### Auto-publish eBay sold listings to social media
+
+Canonical: https://www.induswebagency.com/blog/auto-publish-ebay-sold-listings-social-media
+
+Published 2026-12-31 by Muhammad Afzal Kalwar. Import the seller’s own orders through eBay’s official API, approve items in a dashboard, generate branded images and captions, and publish through official social APIs or an authorized scheduler. Related service page: https://www.induswebagency.com/ecommerce-social-automation
 
 ## Direct answers
 
